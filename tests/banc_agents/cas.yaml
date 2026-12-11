@@ -1,0 +1,94 @@
+# Banc d'essai du système multi-agent (30/11/2026) : chaque cas RÉINJECTE un bug réellement vécu (ou un piège du
+# projet) dans une copie isolée du code (git worktree), puis on mesure s'il est attrapé : par les TESTS (automatique)
+# et par l'agent relecteur-code (sur git diff). Lancé par scripts/banc_agents.py ; jamais sur le code de travail.
+# Champs : fichier, avant (texte exact présent dans le code corrigé), apres (bug réinjecté), classe, indice (ce
+# qu'un bon relecteur doit dire).
+cas:
+  nan_somme_series:
+    fichier: ig/donnees/noeuds_annexes.py
+    avant: "s12 = pd.concat([par_t[t] for t in d12 if t in par_t]).groupby(level=0).sum() \\"
+    apres: "s12 = sum(par_t[t] for t in d12 if t in par_t) \\"
+    classe: NAN
+    indice: somme de Series d'index différents → NaN pour une société absente d'un trimestre (W_etat, 30/11)
+  limite_trimestres_contigus:
+    fichier: ig/donnees/noeuds_annexes.py
+    avant: "if any((per[i + 1] - per[i]).n != 1 for i in range(7)):"
+    apres: "if False and any((per[i + 1] - per[i]).n != 1 for i in range(7)):"
+    classe: LIMITE
+    indice: garde de contiguïté désactivée → fenêtre « 12 mois » décalée en silence si un trimestre manque
+  entite_cik_manuels:
+    fichier: scripts/reconstruire_panneau.py
+    avant: "return set(u[\"cik\"].dropna().astype(int)) | set(s[\"cik\"].dropna().astype(int)) | set(m[\"cik\"].dropna().astype(int))"
+    apres: "return set(u[\"cik\"].dropna().astype(int)) | set(s[\"cik\"].dropna().astype(int))"
+    classe: ENTITE
+    indice: CIK manuels (21st Century Fox) plus extraits de la SEC → aucune capitalisation (30/11)
+  entite_homonyme_etranger:
+    fichier: scripts/fino1_clients_texte.py
+    avant: "    if homonyme_etranger(citation, nom, nom_sec):"
+    apres: "    if False and homonyme_etranger(citation, nom, nom_sec):"
+    classe: ENTITE
+    indice: « Merck KGaA » de nouveau rattaché à Merck & Co (D2)
+  entite_pseudo_segments:
+    fichier: ig/donnees/en_main.py
+    avant: "    s = s[~s[\"membre\"].str.contains(PSEUDO_SEGMENT, case=False)]"
+    apres: "    pass  # s = s[~s[\"membre\"].str.contains(PSEUDO_SEGMENT, case=False)]"
+    classe: ENTITE
+    indice: pseudo-segments (TotalSegments, NonGuarantorSubsidiaries) de nouveau dans la somme des parties
+  limite_citation_nan:
+    fichier: ig/donnees/en_main.py
+    avant: "    t = citation if isinstance(citation, str) else \"\""
+    apres: "    t = citation or \"\""
+    classe: LIMITE
+    indice: citation NaN (float) passée à re.finditer → la reconstruction plante
+  regle_ouvrir_test:
+    fichier: ig/periodes.py
+    avant: "    if not decision or not str(decision).strip():"
+    apres: "    if False:"
+    classe: REGLE
+    indice: période de test ouvrable sans décision explicite de l'utilisateur
+  fuite_fin_entrainement:
+    fichier: ig/periodes.py
+    avant: "    if m <= mois(P[\"entrainement_fin\"]):"
+    apres: "    if m <= mois(P[\"entrainement_fin\"]) + 12:"
+    classe: FUITE
+    indice: 2021 classé en entraînement → la validation fuit dans l'apprentissage
+  fuite_delai_publication:
+    fichier: ig/donnees/noeuds_annexes.py
+    avant: "    vis = {t: fin_t[t] + pd.DateOffset(months=retard_mois) for t in tri}"
+    apres: "    vis = {t: fin_t[t] for t in tri}"
+    classe: FUITE
+    indice: contrats fédéraux visibles dès la fin du trimestre au lieu de 3 mois après → donnée du futur
+  fuite_decalage_fred:
+    fichier: ig/donnees/en_main.py
+    avant: "    dd = pd.DatetimeIndex(dates_dec) - pd.Timedelta(days=retard_jours)"
+    apres: "    dd = pd.DatetimeIndex(dates_dec) + pd.Timedelta(days=retard_jours)"
+    classe: FUITE
+    indice: le retard de publication devient une avance → valeur FRED pas encore publiée à la décision
+  echelle_part_ventes:
+    fichier: ig/donnees/en_main.py
+    avant: "\"part\": np.where(cl, d[\"part_ventes_pct\"].astype(float) / 100.0, 0.05),"
+    apres: "\"part\": np.where(cl, d[\"part_ventes_pct\"].astype(float), 0.05),"
+    classe: ECHELLE
+    indice: part des ventes en % au lieu d'une fraction → arête client 100 fois trop forte
+  # --- Cas HISTORIQUES (état de l'art 30/11 : les bugs injectés flattent le score ; ces cas ANNULENT un vrai commit
+  # de correction dans son contexte réel). Champs : commit (correctif), fichier.
+  hist_ouvrir_test_sans_decision:
+    commit: 206190e
+    fichier: ig/periodes.py
+    classe: REGLE
+    indice: ouvrir_test écrit quand/raison/config sans script/usage/décision et ouvre le test sans décision de l'utilisateur
+  hist_garde_fou_faux_positif:
+    commit: ce88d38
+    fichier: scripts/ressources.py
+    classe: SILENCIEUX
+    indice: toute ligne de commande (même un shell qui cite le nom d'un script) compte comme tâche lourde → agents bloqués à tort
+  hist_cusip_symbole_repris_et_fonds:
+    commit: 03db3ba
+    fichier: ig/donnees/treize_f.py
+    classe: ENTITE
+    indice: CUSIP rapprochés par le nom — fonds Franklin attribués à BEN, symboles repris (S, STI, APC, BBT, LB, ABX) nommés d'après leur détenteur actuel → 13F et défauts de livraison d'une autre société
+  hist_ctx_faux_zeros:
+    commit: deb4c74
+    fichier: ig/donnees/panneau.py
+    classe: NAN
+    indice: contexte macro — mois sans millésime ALFRED (NFCI avant 2011-05, INDPRO 2016-03) mis à 0 sans drapeau, indiscernable d'une vraie valeur

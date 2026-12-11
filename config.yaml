@@ -1,0 +1,112 @@
+# invest_graphe v4 — configuration de référence (plan/00 §6.1, plan/09).
+# SIMULATION UNIQUEMENT : aucun ordre réel n'est jamais envoyé.
+
+donnees:
+  debut: "1999-01-01"            # DEC-65 (13/11/2026) : remplace 2011-07 (DEC-34)
+  prix_debut_telechargement: "1999-01-01"
+  prix: donnees/brut/prix_1999     # cours Yahoo depuis 1999 (DEC-65) et séries de marché
+  sec: donnees/brut/sec            # companyfacts.zip, submissions.zip, company_tickers_exchange.json (version du 13/11/2026)
+  user_agent_sec: "invest_graphe/4.0 recherche-simulation contact@invest-graphe.invalid"
+
+periodes:                        # mois de RENDEMENT (le mois m+1 tenu après la décision prise fin m)
+  premier_mois_attributs: "2010-06"     # sans WRDS : capitalisations (XBRL) représentatives à partir de mi-2010 ; avant 2009, 24 à 43 % des membres sans cours gratuits
+  entrainement_fin: "2020-12"
+  stress: ["2020-02", "2020-06"]        # DEC-02 / DEC-34 : jamais en entraînement, rapporté à part
+  validation: ["2021-01", "2022-12"]
+  test: ["2023-01", null]               # verrouillé : voir ig/periodes.py (journal resultats/journal_test.jsonl)
+
+univers:
+  source: fja05680/sp500        # composition point-in-time (Wikipedia + Clenow), DEC-54
+  min_mois_cours: 1
+
+outils:                          # tous lancés automatiquement (DEC-60)
+  k_correlation: 5               # T-03 : k plus fortes corrélations résiduelles
+  fenetre_correlation_mois: 12
+  osap_couverture_min: 0.3       # T-13 : signal OSAP gardé s'il couvre au moins 30 % des entreprises depuis 2010-06 (utilisateur, 08/12/2026 : était 0,7 ; a_osap signale les trous)
+  osap_max: 250                  # T-13 : signaux OSAP gardés (couverture ≥ 30 %) ; les redondants sont retirés ensuite
+  secteur: sic2                  # T-10 : même secteur = mêmes 2 premiers chiffres SIC (code actuel : look-ahead léger, documenté)
+
+entrainement_variantes:           # audit D2 : sources qui s'arrêtent avant la période de test
+  sources_exclues: []            # 29/11/2026 (E6, décision de l'utilisateur) : Lazy Prices RÉINTÉGRÉ — continu jusqu'en
+                                 # 2026 depuis les 10-K récents (DEC-93), la raison de l'exclusion (arrêt en 2020) a disparu ;
+                                 # autres possibles : tnic, osap, kpss → Panneau(sans=…) neutralise colonnes et arêtes
+liens_nommes:                    # arêtes clients, fournisseurs, contrats (Notes SEC, 8-K 1.01)
+  k: 30                          # places par entreprise (27/11/2026 ; 5 auparavant : 21 % des liens fournisseurs perdus,
+                                 # Walmart en a jusqu'à 19) ; les autres types restent à outils.k_correlation
+inities:                         # DEC-82 : formulaires 3 / 4 / 5 (SEC Insider Transactions Data Sets)
+  validite_mois: 18              # arête « dirigeants communs » : rôle actif si un formulaire déposé dans ces mois
+  max_entreprises: 5             # au-delà, le déclarant est une entité (fonds, holding) et non une personne : écarté
+  fenetre_jours: 182             # colonnes d'achats et ventes d'initiés : formulaires déposés dans cette fenêtre
+evenements:                      # DEC-85 : arête « événement » (8-K 1.01 de fusion / rachat, 1.02, 2.01)
+  seuil: 0.05                    # force = Σ 0,5^(âge en mois) ; retirée sous ce seuil (≈ 4,3 mois)
+brevets:                         # arête « brevets » (KPSS, similarité des classes CPC sur 5 ans)
+  min_brevets: 20                # filtre modifiable : brevets délivrés sur 5 ans au minimum pour avoir l'arête (médiane : 72)
+actionnaires_communs:            # T-10, arête 13F (Antón & Polk) ; paires stockées SANS filtre (donnees/derive/actionnaires_paires.parquet)
+  k: 5                           # filtre modifiable : voisins gardés par entreprise pour l'entraînement (défaut = autres liens)
+  avec_indiciels: false          # filtre modifiable : true = mesure avec Vanguard / BlackRock / State Street ; false = sans
+                                 # (défaut : comme Antón & Polk, fonds actifs) ; liste : donnees/brut/sp500/gerants_indiciels.csv
+                                 # l'affichage (explorateur) a ses propres réglages, modifiables dans la page
+  part_active_max: 0.30          # gérant PASSIF déduit des 13F si part active < ce seuil (Cremers & Petajisto 2009)…
+  min_titres: 300                # …et s'il détient au moins ce nombre de membres ; passifs traités comme les indiciels
+
+scoreur:                         # T-12, AIPM sur le graphe (04 §1.1, 09 §9.1)
+  fenetre_mois: 60
+  fenetre_min_mois: 36           # sans WRDS : fenêtre croissante de 36 à 60 mois (sinon 1re note en 2017-07)
+  graines: 10
+  geler_apres: "2020-12"         # aucune donnée de validation ni de test dans l'entraînement (04 §1.1)
+  embargo_mois: 1                # 11/12/2026 : le mois a−1 (rendement jusqu'à l'ouverture e_a, après la décision) exclu
+  dim: 64
+  blocs: 1
+  epoques: 150                   # premier mois
+  epoques_suite: 30              # mois suivants (démarrage à chaud sur la fenêtre passée)
+  lr: 0.001
+  ridge: 0.0001
+  turnover_pen: 1.0              # frais dans l'objectif (Sharpe après frais)
+  objectif: ir                   # ir (Sharpe de l'écart au S&P, après frais) | sdf (E[(1 - w.R)^2] + ridge)
+  processus: 4                   # audit du 09/12/2026 (B1) : estimation de 15 Go NON confirmée ; mesuré : un panneau chargé = 0,56-0,66 Go (RSS max), donc ≈ 2,5 Go pour 4 processus
+
+portefeuille:
+  # Plafonds par action et par secteur SUPPRIMÉS (décision de l'utilisateur du 12/11/2026, DEC-63).
+  delta_max: 2.3                 # candidates 1,5 ; 2,3 ; 3 → au plus ×4,5 / ×10 / ×20 le poids d'indice ; Δ ≤ −Δ_max → 0 %
+  c_max: 1.0                     # part maximale de liquidités ; candidates 0 ; 0,30 ; 1,0
+  cash_logit_init: -6.0
+
+couts:
+  capital_initial_eur: 100000.0  # DEC-36
+  spread_min_pb: 2.0             # plus grosses capitalisations
+  spread_max_pb: 10.0            # plus petites du S&P 500
+  frais_test: 0.0                # essai de prudence : 0.001
+  c_fx_transfert: 0.005          # au dépôt et au retrait seulement (DEC-31)
+  n_min_eur: 10.0                # ordre minimal (DEC-36)
+
+ppo:
+  chaine_mois: 12                # mode B (DEC-57)
+  gamma_mois: 0.95               # candidates 0,90 ; 0,95 ; 0,99
+  gae_lambda: 0.95
+  clip: 0.2
+  lr: 0.00003                    # 12/11/2026 : 3e-4 → 27 % de ratios coupés ; 1e-4 → arrêt KL après 3 minibatchs ; 3e-5 → KL 0,003, 3 % coupés
+  kl_cible: 0.015                # arrêt anticipé de la mise à jour si KL > 1,5 × cible
+  epoques: 4
+  minibatch: 64
+  departs_par_iter: 16           # mois de départ tirés par itération
+  freres: 4                      # décisions évaluées sur les mêmes rendements (piste S1)
+  iterations: 300
+  entropie: 0.0
+  log_std_init: -1.5             # σ_π initial ≈ 0,22 (petit, 00 §6.1)
+  log_std_min: -4.0
+  log_std_max: 0.0
+  dim: 64
+  max_grad_norm: 0.5
+  coef_valeur: 0.5
+  echelle_recompense: 100.0      # récompense en points de pourcentage pour le critique
+  graines: 10
+
+mesure:
+  top_k: 25                      # comparateur « scoreur seul : 20 à 30 meilleures notes »
+
+ppo_reduit:                      # PPO réduit (10/12/2026) : 2 décisions (amplitude m des paris, liquidités c), ig/ppo_reduit.py
+  dim: 32
+  m_max: 2.0                     # m = 1 : le scoreur seul ; m = 0 : l'indice ; m = 2 : paris deux fois plus forts
+  lr: 0.0003
+  log_std_init: -1.0
+  iterations: 300

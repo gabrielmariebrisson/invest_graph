@@ -1,0 +1,43 @@
+# Dépôt LOCAL du code et des documents (30/11/2026) : aucune donnée, aucun résultat lourd, rien n'est poussé en ligne
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.DS_Store
+# données (22 Go, en partie sur le disque T7) et archives (liens vers T7)
+/donnees/*
+!/donnees/*.md
+!/donnees/brut/
+/donnees/brut/*
+!/donnees/brut/*.md
+!/donnees/brut/journal_sources.jsonl
+# corrections faites À LA MAIN (CIK, prédécesseurs, symboles repris…) : précieuses, petites
+!/donnees/brut/sp500/
+/archive_v1
+/archive_v2
+/modeles/
+*.pt
+*.npz
+*.parquet
+*.lbdb
+# résultats : seuls les journaux de vérification textuels sont suivis
+resultats/*
+!resultats/verification/
+resultats/verification/*
+!resultats/verification/catalogue_erreurs.md
+!resultats/verification/verification_manuelle.csv
+!resultats/verification/precisions_ff49_a_tester.md
+!resultats/journal_test.jsonl
+# état de l'art : notes seulement (PDF et dépôts de code des articles exclus)
+etat_art/**
+!etat_art/**/
+!etat_art/**/*.md
+etat_art/code_papier/
+# réglages personnels de Claude Code
+.claude/settings.local.json
+/donnees/brut/sp500/composants.csv
+/donnees/brut/sp500/composants_maj.csv
+resultats/verification/.contrats_essais.json
+resultats/verification/tableau_partage.jsonl
+resultats/verification/tableaux/
+resultats/verification/tache_courante.json

@@ -1,0 +1,17 @@
+# Dépendances du pipeline et des scripts
+numpy
+pandas
+scipy
+torch
+networkx
+orjson
+pyarrow
+requests
+PyYAML
+yfinance
+duckdb
+ladybug
+lightgbm
+
+# Tests
+pytest
