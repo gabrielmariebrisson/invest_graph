@@ -1,0 +1,99 @@
+gerant,ticker,cusip8,rdate,fdate,actions,cours_cusip,part,cause
+61227,BKNG,09857L10,2019-03-31,2019-05-13,48369420.0,,1.0483103962088451,position > 100 % du capital : erreur de saisie de la ligne
+102909,BRK-B,08467010,2015-09-30,2015-11-12,4567223.0,195238.70967741957,2.7741114646675813,position > 100 % du capital : erreur de saisie de la ligne
+102909,BRK-B,08467010,2018-09-30,2018-11-14,132054726.0,319999.9999999998,79.98098050699288,position > 100 % du capital : erreur de saisie de la ligne
+820478,BFH,01858110,2015-03-31,2015-04-21,75585225.0,,1.2540346522365222,position > 100 % du capital : erreur de saisie de la ligne
+820478,CMG,16965610,2015-03-31,2015-04-21,93431856.0,,3.011874896111802,position > 100 % du capital : erreur de saisie de la ligne
+914208,BXP,10112110,2019-06-30,2019-08-14,241485891.0,,1.5628144894965297,position > 100 % du capital : erreur de saisie de la ligne
+1046192,DG,25667710,2020-09-30,2020-11-13,2109132224.0,,8.427056768078401,position > 100 % du capital : erreur de saisie de la ligne
+1103738,BRK-B,08467010,2013-06-30,2013-08-09,1686000.0,168599.99999999994,1.030272684783007,position > 100 % du capital : erreur de saisie de la ligne
+1141802,BRK-B,08467010,2025-12-31,2026-02-05,1585659.0,754800.0000000003,1.1037186886961645,position > 100 % du capital : erreur de saisie de la ligne
+1356783,DUK,26441C20,2018-06-30,2018-08-15,7699999998.0,,10.984308446130857,position > 100 % du capital : erreur de saisie de la ligne
+1356783,DUK,26441C20,2019-06-30,2019-08-16,6616999998.0,,9.089285636381165,position > 100 % du capital : erreur de saisie de la ligne
+1427263,BRK-B,08467010,2016-03-31,2016-05-16,2347950.0,213446.5152565881,1.432865071152332,position > 100 % du capital : erreur de saisie de la ligne
+1536105,BRK-B,08467010,2018-09-30,2018-11-14,4011098.0,319999.9999999998,2.4293833372509375,position > 100 % du capital : erreur de saisie de la ligne
+1536105,BRK-B,08467010,2018-12-31,2019-02-14,4575601.0,305999.9999999999,2.7846874832145536,position > 100 % du capital : erreur de saisie de la ligne
+1677044,BRK-B,08467010,2023-06-30,2023-08-10,2071306.0,517810.0000000002,1.4462801306370807,position > 100 % du capital : erreur de saisie de la ligne
+1718013,ABT,00282410,2021-12-31,2022-02-15,1768286969.0,,0.998241781200026,dépôt recopiant le nombre d'actions en circulation (position médiane > 50 % du capital)
+1718013,ACN,G1151C10,2021-12-31,2022-02-15,658332779.0,,1.0373186433227322,position > 100 % du capital : erreur de saisie de la ligne
+1718013,ADBE,00724F10,2021-12-31,2022-02-15,471700000.0,,0.9909664156531517,dépôt recopiant le nombre d'actions en circulation (position médiane > 50 % du capital)
+1718013,ADI,03265410,2021-12-31,2022-02-15,525766309.0,,1.0008292763006528,position > 100 % du capital : erreur de saisie de la ligne
+1718013,AMAT,03822210,2021-12-31,2022-02-15,887992427.0,,0.9955072126494622,dépôt recopiant le nombre d'actions en circulation (position médiane > 50 % du capital)
+1718013,AMT,03027X10,2021-12-31,2022-02-15,455413697.0,,1.000010331732985,position > 100 % du capital : erreur de saisie de la ligne
+1718013,AN,05329W10,2021-12-31,2022-02-15,65538144.0,,,dépôt recopiant le nombre d'actions en circulation (position médiane > 50 % du capital)
+1718013,AON,G0403H10,2021-12-31,2022-02-15,220332406.0,,0.9775173489561927,dépôt recopiant le nombre d'actions en circulation (position médiane > 50 % du capital)
+1718013,APD,00915810,2021-12-31,2022-02-15,221717387.0,,1.001160488751116,position > 100 % du capital : erreur de saisie de la ligne
+1718013,APH,03209510,2021-12-31,2022-02-15,598939773.0,,1.0015250323757228,position > 100 % du capital : erreur de saisie de la ligne
+1718013,BAC,06050510,2021-12-31,2022-02-15,8077831463.0,,0.9801714041496254,dépôt recopiant le nombre d'actions en circulation (position médiane > 50 % du capital)
+1718013,BKNG,09857L10,2021-12-31,2022-02-15,41063485.0,,0.9999450542509126,dépôt recopiant le nombre d'actions en circulation (position médiane > 50 % du capital)
+1718013,BLDR,12008R10,2021-12-31,2022-02-15,191501088.0,,,dépôt recopiant le nombre d'actions en circulation (position médiane > 50 % du capital)
+1718013,BLK,09247X10,2021-12-31,2022-02-15,151917177.0,,0.9995325213436466,dépôt recopiant le nombre d'actions en circulation (position médiane > 50 % du capital)
+1718013,BNY,06405810,2021-12-31,2022-02-15,804145000.0,,0.9526791395576678,dépôt recopiant le nombre d'actions en circulation (position médiane > 50 % du capital)
+1718013,CAT,14912310,2021-12-31,2022-02-15,540941600.0,,1.0000000152679585,position > 100 % du capital : erreur de saisie de la ligne
+1718013,CB,H1467J10,2021-12-31,2022-02-15,430741280.0,,0.9996867851836273,dépôt recopiant le nombre d'actions en circulation (position médiane > 50 % du capital)
+1718013,CCK,22836810,2021-12-31,2022-02-15,127867833.0,,,dépôt recopiant le nombre d'actions en circulation (position médiane > 50 % du capital)
+1718013,CF,12526910,2021-12-31,2022-02-15,214475440.0,,0.999999982437365,dépôt recopiant le nombre d'actions en circulation (position médiane > 50 % du capital)
+1718013,CI,12552310,2021-12-31,2022-02-15,329641000.0,,0.960774099311196,dépôt recopiant le nombre d'actions en circulation (position médiane > 50 % du capital)
+1718013,CLX,18905410,2021-12-31,2022-02-15,123057857.0,,1.001587857253901,position > 100 % du capital : erreur de saisie de la ligne
+1718013,COST,22160K10,2021-12-31,2022-02-15,443432486.0,,1.0000000264530213,position > 100 % du capital : erreur de saisie de la ligne
+1718013,CRL,15986410,2021-12-31,2022-02-15,50464399.0,,1.0000871519985401,position > 100 % du capital : erreur de saisie de la ligne
+1718013,DECK,24353710,2021-12-31,2022-02-15,27241283.0,,,dépôt recopiant le nombre d'actions en circulation (position médiane > 50 % du capital)
+1718013,DHR,23585110,2021-12-31,2022-02-15,715000000.0,,1.0005921189514972,position > 100 % du capital : erreur de saisie de la ligne
+1718013,EFX,29442910,2021-12-31,2022-02-15,122001519.0,,1.0000124683583507,position > 100 % du capital : erreur de saisie de la ligne
+1718013,EL,51843910,2021-12-31,2022-02-15,232424491.0,,0.6417020802041815,dépôt recopiant le nombre d'actions en circulation (position médiane > 50 % du capital)
+1718013,ETN,G2918310,2021-12-31,2022-02-15,398600000.0,,1.0000000298381677,position > 100 % du capital : erreur de saisie de la ligne
+1718013,FANG,25278X10,2021-12-31,2022-02-15,181174549.0,,1.0008150405160712,position > 100 % du capital : erreur de saisie de la ligne
+1718013,GM,37045V10,2021-12-31,2022-02-15,1453021337.0,,1.0007033679634505,position > 100 % du capital : erreur de saisie de la ligne
+1718013,GNRC,36873610,2021-12-31,2022-02-15,63089973.0,,1.000000006544965,position > 100 % du capital : erreur de saisie de la ligne
+1718013,GS,38141G10,2021-12-31,2022-02-15,334792980.0,,1.0000000273290677,position > 100 % du capital : erreur de saisie de la ligne
+1718013,HD,43707610,2021-12-31,2022-02-15,1044239177.0,,0.9983166138567281,dépôt recopiant le nombre d'actions en circulation (position médiane > 50 % du capital)
+1718013,ICE,45866F10,2021-12-31,2022-02-15,561852310.0,,0.9979614405146231,dépôt recopiant le nombre d'actions en circulation (position médiane > 50 % du capital)
+1718013,ILMN,45232710,2021-12-31,2022-02-15,156300000.0,,1.0282894430713108,position > 100 % du capital : erreur de saisie de la ligne
+1718013,IQV,46266C10,2021-12-31,2022-02-15,191039501.0,,0.9996833814474132,dépôt recopiant le nombre d'actions en circulation (position médiane > 50 % du capital)
+1718013,JPM,46625H10,2021-12-31,2022-02-15,2955266061.0,,0.9851215108753413,dépôt recopiant le nombre d'actions en circulation (position médiane > 50 % du capital)
+1718013,LII,52610710,2021-12-31,2022-02-15,36634072.0,,,dépôt recopiant le nombre d'actions en circulation (position médiane > 50 % du capital)
+1718013,LIN,G5494J10,2021-12-31,2022-02-15,508331931.0,,0.9867284841382267,dépôt recopiant le nombre d'actions en circulation (position médiane > 50 % du capital)
+1718013,LOW,54866110,2021-12-31,2022-02-15,673747189.0,,0.9821387912939731,dépôt recopiant le nombre d'actions en circulation (position médiane > 50 % du capital)
+1718013,MA,57636Q10,2021-12-31,2022-02-15,972000000.0,,0.8791201207777427,dépôt recopiant le nombre d'actions en circulation (position médiane > 50 % du capital)
+1718013,MCO,61536910,2021-12-31,2022-02-15,185900000.0,,0.9997311328557693,dépôt recopiant le nombre d'actions en circulation (position médiane > 50 % du capital)
+1718013,MKC,57978020,2021-12-31,2022-02-15,249742929.0,,0.9339675423824148,dépôt recopiant le nombre d'actions en circulation (position médiane > 50 % du capital)
+1718013,MMM,88579Y10,2021-12-31,2022-02-15,571100000.0,,0.9910580747277662,dépôt recopiant le nombre d'actions en circulation (position médiane > 50 % du capital)
+1718013,MOH,60855R10,2021-12-31,2022-02-15,58000000.0,,,dépôt recopiant le nombre d'actions en circulation (position médiane > 50 % du capital)
+1718013,MSFT,59491810,2021-12-31,2022-02-15,7496866428.0,,0.9982512077213671,dépôt recopiant le nombre d'actions en circulation (position médiane > 50 % du capital)
+1718013,NDAQ,63110310,2021-12-31,2022-02-15,167222005.0,,1.0000000180895678,position > 100 % du capital : erreur de saisie de la ligne
+1718013,NKE,65410610,2021-12-31,2022-02-15,1276288021.0,,0.7752455532668671,dépôt recopiant le nombre d'actions en circulation (position médiane > 50 % du capital)
+1718013,NOW,81762P10,2021-12-31,2022-02-15,200000000.0,,1.0050251131985222,position > 100 % du capital : erreur de saisie de la ligne
+1718013,NVR,62944T10,2021-12-31,2022-02-15,3447441.0,,0.9876632971814712,dépôt recopiant le nombre d'actions en circulation (position médiane > 50 % du capital)
+1718013,ON,68218910,2021-12-31,2022-02-15,430833656.0,,,dépôt recopiant le nombre d'actions en circulation (position médiane > 50 % du capital)
+1718013,OTIS,68902V10,2021-12-31,2022-02-15,424962356.0,,0.998032734119413,dépôt recopiant le nombre d'actions en circulation (position médiane > 50 % du capital)
+1718013,PANW,69743510,2021-12-31,2022-02-15,98666401.0,,,dépôt recopiant le nombre d'actions en circulation (position médiane > 50 % du capital)
+1718013,PEP,71344810,2021-12-31,2022-02-15,1383451400.0,,1.000813809805633,position > 100 % du capital : erreur de saisie de la ligne
+1718013,PFE,71708110,2021-12-31,2022-02-15,5612866598.0,,1.000344568872129,position > 100 % du capital : erreur de saisie de la ligne
+1718013,PG,74271810,2021-12-31,2022-02-15,2397065706.0,,0.9888787463627494,dépôt recopiant le nombre d'actions en circulation (position médiane > 50 % du capital)
+1718013,PWR,74762E10,2021-12-31,2022-02-15,142499280.0,,1.0177938505420554,position > 100 % du capital : erreur de saisie de la ligne
+1718013,PYPL,70450Y10,2021-12-31,2022-02-15,1165004913.0,,0.992338056365613,dépôt recopiant le nombre d'actions en circulation (position médiane > 50 % du capital)
+1718013,QCOM,74752510,2021-12-31,2022-02-15,1127000000.0,,1.0017777830505508,position > 100 % du capital : erreur de saisie de la ligne
+1718013,SHW,82434810,2021-12-31,2022-02-15,262196196.0,,0.9999999941035493,dépôt recopiant le nombre d'actions en circulation (position médiane > 50 % du capital)
+1718013,SNPS,87160710,2021-12-31,2022-02-15,153438336.0,,1.0024587443705126,position > 100 % du capital : erreur de saisie de la ligne
+1718013,SPGI,78409V10,2021-12-31,2022-02-15,241100000.0,,1.000830186919688,position > 100 % du capital : erreur de saisie de la ligne
+1718013,STE,G8473T10,2021-12-31,2022-02-15,100127204.0,,1.0021639835621872,position > 100 % du capital : erreur de saisie de la ligne
+1718013,STLD,85811910,2021-12-31,2022-02-15,198451226.0,,,dépôt recopiant le nombre d'actions en circulation (position médiane > 50 % du capital)
+1718013,T:ANSS,03662Q10,2021-12-31,2022-02-15,87252950.0,,,dépôt recopiant le nombre d'actions en circulation (position médiane > 50 % du capital)
+1718013,T:CERN,15678210,2021-12-31,2022-02-15,292210827.0,,,dépôt recopiant le nombre d'actions en circulation (position médiane > 50 % du capital)
+1718013,T:CTLT,14880610,2021-12-31,2022-02-15,179128114.0,,,dépôt recopiant le nombre d'actions en circulation (position médiane > 50 % du capital)
+1718013,T:TWTR,90184L10,2021-12-31,2022-02-15,799609869.0,,,dépôt recopiant le nombre d'actions en circulation (position médiane > 50 % du capital)
+1718013,TDY,87936010,2021-12-31,2022-02-15,46655176.0,,1.0000276179476295,position > 100 % du capital : erreur de saisie de la ligne
+1718013,TER,88077010,2021-12-31,2022-02-15,163004340.0,,0.9955800974712158,dépôt recopiant le nombre d'actions en circulation (position médiane > 50 % du capital)
+1718013,TMO,88355610,2021-12-31,2022-02-15,394048087.0,,1.0000610462884618,position > 100 % du capital : erreur de saisie de la ligne
+1718013,TRMB,89623910,2021-12-31,2022-02-15,251008389.0,,1.000000022011157,position > 100 % du capital : erreur de saisie de la ligne
+1718013,TRV,89417E10,2021-12-31,2022-02-15,241200000.0,,0.9804531972499955,dépôt recopiant le nombre d'actions en circulation (position médiane > 50 % du capital)
+1718013,TSCO,89235610,2021-12-31,2022-02-15,113814924.0,,0.998849698823967,dépôt recopiant le nombre d'actions en circulation (position médiane > 50 % du capital)
+1718013,TXN,88250810,2021-12-31,2022-02-15,923547062.0,,1.000307629415698,position > 100 % du capital : erreur de saisie de la ligne
+1718013,TYL,90225210,2021-12-31,2022-02-15,40976329.0,,1.0000000369160895,position > 100 % du capital : erreur de saisie de la ligne
+1718013,UBER,90353T10,2021-12-31,2022-02-15,1940118248.0,,,dépôt recopiant le nombre d'actions en circulation (position médiane > 50 % du capital)
+1718013,UNH,91324P10,2021-12-31,2022-02-15,941851250.0,,0.9998421254679131,dépôt recopiant le nombre d'actions en circulation (position médiane > 50 % du capital)
+1718013,URI,91136310,2021-12-31,2022-02-15,72421902.0,,1.0003794143011426,position > 100 % du capital : erreur de saisie de la ligne
+1718013,V,92826C83,2021-12-31,2022-02-15,1658423632.0,,0.8834920724251742,dépôt recopiant le nombre d'actions en circulation (position médiane > 50 % du capital)
+1718013,VRSK,92345Y10,2021-12-31,2022-02-15,161161375.0,,0.9987285969865226,dépôt recopiant le nombre d'actions en circulation (position médiane > 50 % du capital)
+1718013,WDAY,98138H10,2021-12-31,2022-02-15,193000000.0,,,dépôt recopiant le nombre d'actions en circulation (position médiane > 50 % du capital)
+1946136,BRK-B,08467010,2019-03-31,2022-10-07,2000000.0,301199.9999999999,1.2182416459134457,position > 100 % du capital : erreur de saisie de la ligne

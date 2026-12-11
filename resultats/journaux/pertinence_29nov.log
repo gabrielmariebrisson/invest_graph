@@ -1,0 +1,44 @@
+mois : {'entrainement': 121, 'validation': 24}
+
+Colonnes |t| > 3 en entraînement : 2 sur 322 ; dont même signe en validation : 2
+                         colonne  ic_entr  t_entr  stab_entr  n_entr  ic_valid  t_valid  stab_valid  n_valid  meme_signe_valid
+       osap_MomOffSeason06YrPlus  -0.0212 -3.1576     0.6281     121   -0.0220  -1.3997      0.5833       24              True
+                          levier   0.0145  3.0077     0.5702     121    0.0211   1.3235      0.5000       24              True
+          osap_MomSeason06YrPlus   0.0174  2.8238     0.6529     121    0.0013   0.1161      0.4583       24              True
+                 osap_CompEquIss  -0.0224 -2.8158     0.5868     121    0.0204   0.6855      0.5833       24             False
+                   stocks_actifs   0.0125  2.7945     0.5537     121   -0.0212  -1.5156      0.5000       24             False
+               osap_MomOffSeason   0.0200  2.6280     0.6281     121   -0.0198  -0.6273      0.6250       24             False
+              osap_PriceDelayRsq  -0.0158 -2.6175     0.6033     121    0.0060   0.3814      0.5833       24             False
+          osap_MomSeason11YrPlus   0.0128  2.6058     0.6364     121    0.0032   0.2127      0.5000       24              True
+                    osap_ChNNCOA  -0.0114 -2.5989     0.5785     121    0.0102   1.1955      0.5833       24             False
+                       osap_ChEQ  -0.0138 -2.5608     0.5785     121   -0.0170  -0.7126      0.6250       24              True
+evt_depreciation_restructuration   0.0118  2.5450     0.6116     121   -0.0020  -0.2491      0.5417       24             False
+            osap_ShareRepurchase   0.0147  2.5424     0.6446     121    0.0092   0.8481      0.5833       24              True
+              osap_TotalAccruals  -0.0116 -2.5399     0.6033     121   -0.0034  -0.2131      0.5000       24              True
+                       osap_dNoa  -0.0132 -2.4898     0.5785     121   -0.0199  -1.0101      0.6250       24              True
+                 part_volume_vad  -0.0129 -2.4551     0.5868     121   -0.0275  -1.9699      0.6250       24              True
+                    publicite_ca  -0.0112 -2.3918     0.5546     119   -0.0159  -1.6828      0.7083       24              True
+                 osap_ShareIss5Y  -0.0142 -2.3843     0.5950     121   -0.0144  -0.9858      0.5833       24              True
+                        osap_NOA  -0.0106 -2.3787     0.6281     121   -0.0268  -2.1359      0.6250       24              True
+        part_dette_taux_variable  -0.0107 -2.3389     0.5929     113   -0.0216  -2.2233      0.6667       24              True
+                  osap_CredRatDG  -0.0127 -2.3336     0.6033     121   -0.0041  -0.4871      0.5833       24              True
+                           a_13f   0.0103  2.2915     0.5785     121    0.0045   0.4815      0.5000       24              True
+                          a_osap   0.0151  2.2070     0.5537     121    0.0009   0.0748      0.5417       24              True
+                     osap_DelEqu  -0.0120 -2.1663     0.5620     121   -0.0176  -0.7071      0.6250       24              True
+             osap_MomSeasonShort  -0.0163 -2.1462     0.5537     121    0.0140   0.7040      0.6250       24             False
+                  osap_CoskewACX  -0.0130 -2.1086     0.5868     121   -0.0010  -0.0579      0.4167       24              True
+
+Arêtes (effet des voisins, Fama-MacBeth) :
+            relation  coef_entr  t_entr  stab_entr  n_entr  coef_valid  t_valid  stab_valid  n_valid  obs_par_mois_entr  obs_par_mois_valid
+         correlation    -0.0098 -1.4450     0.5455     121     -0.0063  -0.2906      0.5833       24           475.3388            496.1250
+                tnic     0.0024  0.3738     0.5537     121     -0.0053  -0.3583      0.5000       24           404.3554            413.8333
+             brevets     0.0036  0.4606     0.5785     121     -0.0206  -1.3811      0.5417       24           195.1405            218.7083
+             clients    -0.0196 -0.9238     0.5347     101      0.0090   0.2263      0.5000       24            30.0693             32.4583
+        fournisseurs     0.0365  1.4602     0.5149     101      0.0509   1.0400      0.6250       24            19.9901             17.2917
+            contrats    -0.0052 -0.2528     0.4706     119     -0.0034  -0.0778      0.5417       24            27.9748             27.4167
+         amont_vtnic    -0.0002 -0.0398     0.4628     121      0.0047   0.4745      0.5417       24           373.3884            404.6667
+          aval_vtnic     0.0004  0.0637     0.5041     121     -0.0075  -0.6508      0.5000       24           357.4050            404.4583
+  dirigeants_communs     0.0025  0.5572     0.5124     121     -0.0090  -0.9805      0.5833       24           439.3140            474.6250
+          evenements    -0.0641 -1.2001     0.5667      30         NaN      NaN         NaN        2            17.7000             16.5000
+         co_mentions    -0.0067 -1.4053     0.5372     121      0.0094   0.7112      0.6250       24           391.0579            307.6250
+actionnaires_communs    -0.0018 -0.3404     0.4628     121     -0.0080  -0.7004      0.5833       24           448.7521            483.7500

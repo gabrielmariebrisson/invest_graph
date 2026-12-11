@@ -1,0 +1,197 @@
+sans_gnn_d32       graine 0 : excédent +4.20 %/an, IR +1.15, IC +0.0048 (387 s)
+sans_gnn_d32       graine 1 : excédent +4.03 %/an, IR +1.14, IC +0.0117 (386 s)
+sans_gnn_d32       graine 2 : excédent +3.28 %/an, IR +1.00, IC +0.0190 (393 s)
+sans_gnn_d32       graine 3 : excédent +0.44 %/an, IR +0.15, IC +0.0095 (393 s)
+sans_gnn_d32       graine 4 : excédent +1.93 %/an, IR +0.63, IC +0.0158 (398 s)
+sans_gnn_d32       graine 5 : excédent +3.87 %/an, IR +0.95, IC +0.0054 (399 s)
+sans_gnn_d32       graine 6 : excédent +3.05 %/an, IR +0.94, IC +0.0195 (463 s)
+sans_gnn_d32       graine 7 : excédent +3.07 %/an, IR +1.02, IC +0.0195 (464 s)
+sans_gnn_d32       graine 8 : excédent +2.27 %/an, IR +0.69, IC +0.0124 (388 s)
+sans_gnn_d32       graine 9 : excédent +3.40 %/an, IR +1.06, IC +0.0139 (384 s)
+sans_gnn_d32       graine 10 : excédent +4.50 %/an, IR +1.42, IC +0.0245 (372 s)
+sans_gnn_d32       graine 11 : excédent +1.37 %/an, IR +0.42, IC +0.0071 (375 s)
+sans_gnn_d32       graine 12 : excédent +3.06 %/an, IR +0.83, IC +0.0138 (358 s)
+sans_gnn_d32       graine 13 : excédent +2.54 %/an, IR +0.70, IC +0.0180 (362 s)
+sans_gnn_d32       graine 14 : excédent +3.60 %/an, IR +1.01, IC +0.0144 (471 s)
+sans_gnn_d32       graine 15 : excédent +3.12 %/an, IR +1.06, IC +0.0158 (475 s)
+sans_gnn_d32       graine 16 : excédent +2.95 %/an, IR +1.01, IC +0.0167 (354 s)
+sans_gnn_d32       graine 17 : excédent +1.99 %/an, IR +0.85, IC +0.0101 (358 s)
+sans_gnn_d32       graine 18 : excédent +1.85 %/an, IR +0.54, IC +0.0180 (397 s)
+sans_gnn_d32       graine 19 : excédent +2.88 %/an, IR +1.04, IC +0.0115 (404 s)
+sans_gnn_d32       graine 20 : excédent +2.48 %/an, IR +0.76, IC +0.0022 (465 s)
+sans_gnn_d32       graine 21 : excédent +2.45 %/an, IR +0.81, IC +0.0099 (467 s)
+sans_gnn_d32       graine 22 : excédent +0.87 %/an, IR +0.29, IC +0.0139 (496 s)
+sans_gnn_d32       graine 23 : excédent +2.39 %/an, IR +0.67, IC +0.0144 (495 s)
+sans_gnn_d32       graine 24 : excédent +1.99 %/an, IR +0.64, IC +0.0068 (407 s)
+sans_gnn_d32       graine 25 : excédent +3.43 %/an, IR +1.01, IC +0.0127 (410 s)
+sans_gnn_d32       graine 26 : excédent +3.29 %/an, IR +1.03, IC +0.0148 (347 s)
+sans_gnn_d32       graine 27 : excédent +0.82 %/an, IR +0.20, IC +0.0068 (355 s)
+sans_gnn_d32       graine 28 : excédent +4.94 %/an, IR +1.61, IC +0.0251 (384 s)
+sans_gnn_d32       graine 29 : excédent +3.35 %/an, IR +1.01, IC +0.0032 (386 s)
+m_d32_sans_voisins graine 0 : excédent +4.16 %/an, IR +1.14, IC +0.0089 (430 s)
+m_d32_sans_voisins graine 1 : excédent +2.83 %/an, IR +0.84, IC +0.0105 (451 s)
+m_d32_sans_voisins graine 2 : excédent +2.00 %/an, IR +0.59, IC +0.0106 (397 s)
+m_d32_sans_voisins graine 3 : excédent +2.81 %/an, IR +0.92, IC +0.0099 (391 s)
+m_d32_sans_voisins graine 4 : excédent +2.44 %/an, IR +0.71, IC +0.0114 (382 s)
+m_d32_sans_voisins graine 5 : excédent +2.48 %/an, IR +0.73, IC +0.0054 (388 s)
+m_d32_sans_voisins graine 6 : excédent +3.98 %/an, IR +1.23, IC +0.0203 (403 s)
+m_d32_sans_voisins graine 7 : excédent +3.39 %/an, IR +1.07, IC +0.0179 (400 s)
+m_d32_sans_voisins graine 8 : excédent +2.16 %/an, IR +0.73, IC +0.0070 (385 s)
+m_d32_sans_voisins graine 9 : excédent +2.62 %/an, IR +0.92, IC +0.0117 (384 s)
+m_d32_sans_voisins graine 10 : excédent +3.90 %/an, IR +1.06, IC +0.0246 (414 s)
+m_d32_sans_voisins graine 11 : excédent +2.71 %/an, IR +0.89, IC +0.0120 (480 s)
+m_d32_sans_voisins graine 12 : excédent +2.39 %/an, IR +0.66, IC +0.0101 (430 s)
+m_d32_sans_voisins graine 13 : excédent +2.77 %/an, IR +0.87, IC +0.0114 (386 s)
+m_d32_sans_voisins graine 14 : excédent +3.53 %/an, IR +1.19, IC +0.0182 (378 s)
+m_d32_sans_voisins graine 15 : excédent +2.08 %/an, IR +0.55, IC +0.0120 (381 s)
+m_d32_sans_voisins graine 16 : excédent +2.93 %/an, IR +1.15, IC +0.0198 (388 s)
+m_d32_sans_voisins graine 17 : excédent +2.55 %/an, IR +0.90, IC +0.0088 (390 s)
+m_d32_sans_voisins graine 18 : excédent +2.10 %/an, IR +0.68, IC +0.0200 (522 s)
+m_d32_sans_voisins graine 19 : excédent +2.07 %/an, IR +0.68, IC +0.0085 (518 s)
+m_d32_sans_voisins graine 20 : excédent +3.20 %/an, IR +1.06, IC +0.0041 (424 s)
+m_d32_sans_voisins graine 21 : excédent +2.53 %/an, IR +0.88, IC +0.0129 (497 s)
+m_d32_sans_voisins graine 22 : excédent +2.51 %/an, IR +0.90, IC +0.0127 (412 s)
+m_d32_sans_voisins graine 23 : excédent +3.77 %/an, IR +1.13, IC +0.0106 (352 s)
+m_d32_sans_voisins graine 24 : excédent +2.50 %/an, IR +0.85, IC +0.0044 (357 s)
+m_d32_sans_voisins graine 25 : excédent +2.02 %/an, IR +0.63, IC +0.0123 (363 s)
+m_d32_sans_voisins graine 26 : excédent +2.93 %/an, IR +0.92, IC +0.0075 (386 s)
+m_d32_sans_voisins graine 27 : excédent +2.32 %/an, IR +0.61, IC +0.0130 (391 s)
+m_d32_sans_voisins graine 28 : excédent +3.15 %/an, IR +1.10, IC +0.0207 (430 s)
+m_d32_sans_voisins graine 29 : excédent +0.57 %/an, IR +0.16, IC +0.0090 (427 s)
+m_d32_lin50_decroiss graine 0 : excédent +2.37 %/an, IR +0.77, IC +0.0121 (505 s)
+m_d32_lin50_decroiss graine 1 : excédent +3.76 %/an, IR +1.14, IC +0.0143 (526 s)
+m_d32_lin50_decroiss graine 2 : excédent +3.66 %/an, IR +1.34, IC +0.0154 (532 s)
+m_d32_lin50_decroiss graine 3 : excédent +1.96 %/an, IR +0.79, IC +0.0104 (540 s)
+m_d32_lin50_decroiss graine 4 : excédent +2.94 %/an, IR +0.89, IC +0.0139 (535 s)
+m_d32_lin50_decroiss graine 5 : excédent +3.94 %/an, IR +1.37, IC +0.0190 (548 s)
+m_d32_lin50_decroiss graine 6 : excédent +2.18 %/an, IR +0.84, IC +0.0069 (678 s)
+m_d32_lin50_decroiss graine 7 : excédent +1.35 %/an, IR +0.40, IC +0.0157 (669 s)
+m_d32_lin50_decroiss graine 8 : excédent +1.65 %/an, IR +0.56, IC +0.0089 (520 s)
+m_d32_lin50_decroiss graine 9 : excédent +2.26 %/an, IR +0.96, IC +0.0057 (531 s)
+m_d32_lin50_decroiss graine 10 : excédent +2.47 %/an, IR +0.81, IC +0.0061 (556 s)
+m_d32_lin50_decroiss graine 11 : excédent +3.09 %/an, IR +1.08, IC +0.0153 (596 s)
+m_d32_lin50_decroiss graine 12 : excédent +2.02 %/an, IR +0.72, IC +0.0111 (520 s)
+m_d32_lin50_decroiss graine 13 : excédent +2.53 %/an, IR +0.80, IC +0.0148 (500 s)
+m_d32_lin50_decroiss graine 14 : excédent +3.03 %/an, IR +1.09, IC +0.0147 (496 s)
+m_d32_lin50_decroiss graine 15 : excédent +3.43 %/an, IR +1.02, IC +0.0109 (505 s)
+m_d32_lin50_decroiss graine 16 : excédent +3.49 %/an, IR +1.22, IC +0.0143 (500 s)
+m_d32_lin50_decroiss graine 17 : excédent +3.10 %/an, IR +1.02, IC +0.0137 (515 s)
+m_d32_lin50_decroiss graine 18 : excédent +2.32 %/an, IR +0.82, IC +0.0063 (512 s)
+m_d32_lin50_decroiss graine 19 : excédent +4.08 %/an, IR +1.28, IC +0.0203 (625 s)
+m_d32_lin50_decroiss graine 20 : excédent +3.55 %/an, IR +1.20, IC +0.0213 (598 s)
+m_d32_lin50_decroiss graine 21 : excédent +2.86 %/an, IR +0.89, IC +0.0179 (593 s)
+m_d32_lin50_decroiss graine 22 : excédent +1.32 %/an, IR +0.49, IC +0.0028 (566 s)
+m_d32_lin50_decroiss graine 23 : excédent +2.30 %/an, IR +0.84, IC +0.0030 (514 s)
+m_d32_lin50_decroiss graine 24 : excédent +3.96 %/an, IR +1.33, IC +0.0232 (535 s)
+m_d32_lin50_decroiss graine 25 : excédent +3.23 %/an, IR +1.06, IC +0.0185 (553 s)
+m_d32_lin50_decroiss graine 26 : excédent +3.68 %/an, IR +1.28, IC +0.0144 (579 s)
+m_d32_lin50_decroiss graine 27 : excédent +3.55 %/an, IR +1.02, IC +0.0171 (589 s)
+m_d32_lin50_decroiss graine 28 : excédent +3.05 %/an, IR +0.93, IC +0.0071 (588 s)
+m_d32_lin50_decroiss graine 29 : excédent +2.84 %/an, IR +1.03, IC +0.0103 (508 s)
+
+                      excedent_an  excedent_sd      ir   ir_sd      ic  graines
+variante                                                                       
+sans_gnn_d32               0.0278       0.0108  0.8546  0.3263  0.0130       30
+m_d32_sans_voisins         0.0271       0.0073  0.8573  0.2363  0.0122       30
+m_d32_lin50_decroiss       0.0287       0.0078  0.9666  0.2485  0.0128       30
+            variante                          mesure  excedent_an      ir      ic
+        sans_gnn_d32         graine 0 (standardisée)       0.0305  1.2208  0.0048
+        sans_gnn_d32         graine 1 (standardisée)       0.0274  1.1021  0.0117
+        sans_gnn_d32         graine 2 (standardisée)       0.0354  1.4645  0.0245
+        sans_gnn_d32         graine 3 (standardisée)       0.0149  0.6468  0.0071
+        sans_gnn_d32         graine 4 (standardisée)       0.0229  0.8508  0.0138
+        sans_gnn_d32         graine 5 (standardisée)       0.0188  0.7571  0.0180
+        sans_gnn_d32         graine 6 (standardisée)       0.0291  1.0594  0.0144
+        sans_gnn_d32         graine 7 (standardisée)       0.0232  1.0662  0.0158
+        sans_gnn_d32         graine 8 (standardisée)       0.0247  1.0954  0.0167
+        sans_gnn_d32         graine 9 (standardisée)       0.0172  0.9825  0.0101
+        sans_gnn_d32        graine 10 (standardisée)       0.0172  0.6494  0.0180
+        sans_gnn_d32        graine 11 (standardisée)       0.0240  1.1702  0.0115
+        sans_gnn_d32        graine 12 (standardisée)       0.0260  1.0807  0.0190
+        sans_gnn_d32        graine 13 (standardisée)       0.0156  0.7151  0.0022
+        sans_gnn_d32        graine 14 (standardisée)       0.0181  0.8460  0.0099
+        sans_gnn_d32        graine 15 (standardisée)       0.0105  0.4772  0.0139
+        sans_gnn_d32        graine 16 (standardisée)       0.0174  0.7447  0.0144
+        sans_gnn_d32        graine 17 (standardisée)       0.0154  0.7406  0.0068
+        sans_gnn_d32        graine 18 (standardisée)       0.0257  1.0405  0.0127
+        sans_gnn_d32        graine 19 (standardisée)       0.0252  1.0612  0.0148
+        sans_gnn_d32        graine 20 (standardisée)       0.0069  0.2260  0.0068
+        sans_gnn_d32        graine 21 (standardisée)       0.0357  1.6871  0.0251
+        sans_gnn_d32        graine 22 (standardisée)       0.0229  1.0028  0.0032
+        sans_gnn_d32        graine 23 (standardisée)       0.0047  0.2139  0.0095
+        sans_gnn_d32        graine 24 (standardisée)       0.0168  0.7200  0.0158
+        sans_gnn_d32        graine 25 (standardisée)       0.0296  0.9688  0.0054
+        sans_gnn_d32        graine 26 (standardisée)       0.0239  1.0193  0.0195
+        sans_gnn_d32        graine 27 (standardisée)       0.0240  1.0774  0.0195
+        sans_gnn_d32        graine 28 (standardisée)       0.0158  0.6554  0.0124
+        sans_gnn_d32        graine 29 (standardisée)       0.0265  1.1019  0.0139
+        sans_gnn_d32           COMBINÉE (30 graines)       0.0228  1.0764  0.0147
+        sans_gnn_d32    HASARD (20 mélanges) moyenne      -0.0037 -0.2450  0.0010
+        sans_gnn_d32 HASARD (20 mélanges) écart-type       0.0075  0.4674  0.0050
+  m_d32_sans_voisins         graine 0 (standardisée)       0.0282  1.1217  0.0089
+  m_d32_sans_voisins         graine 1 (standardisée)       0.0199  0.8482  0.0105
+  m_d32_sans_voisins         graine 2 (standardisée)       0.0330  1.0944  0.0246
+  m_d32_sans_voisins         graine 3 (standardisée)       0.0232  1.0437  0.0120
+  m_d32_sans_voisins         graine 4 (standardisée)       0.0233  0.9082  0.0101
+  m_d32_sans_voisins         graine 5 (standardisée)       0.0230  1.0349  0.0114
+  m_d32_sans_voisins         graine 6 (standardisée)       0.0265  1.2427  0.0182
+  m_d32_sans_voisins         graine 7 (standardisée)       0.0153  0.5644  0.0120
+  m_d32_sans_voisins         graine 8 (standardisée)       0.0207  1.1709  0.0198
+  m_d32_sans_voisins         graine 9 (standardisée)       0.0218  1.0353  0.0088
+  m_d32_sans_voisins        graine 10 (standardisée)       0.0174  0.7664  0.0200
+  m_d32_sans_voisins        graine 11 (standardisée)       0.0181  0.8342  0.0085
+  m_d32_sans_voisins        graine 12 (standardisée)       0.0154  0.6354  0.0106
+  m_d32_sans_voisins        graine 13 (standardisée)       0.0206  1.0357  0.0041
+  m_d32_sans_voisins        graine 14 (standardisée)       0.0188  0.9422  0.0129
+  m_d32_sans_voisins        graine 15 (standardisée)       0.0189  0.9636  0.0127
+  m_d32_sans_voisins        graine 16 (standardisée)       0.0265  1.1759  0.0106
+  m_d32_sans_voisins        graine 17 (standardisée)       0.0185  0.8793  0.0044
+  m_d32_sans_voisins        graine 18 (standardisée)       0.0178  0.7325  0.0123
+  m_d32_sans_voisins        graine 19 (standardisée)       0.0224  1.0343  0.0075
+  m_d32_sans_voisins        graine 20 (standardisée)       0.0172  0.6945  0.0130
+  m_d32_sans_voisins        graine 21 (standardisée)       0.0238  1.1654  0.0207
+  m_d32_sans_voisins        graine 22 (standardisée)       0.0085  0.3408  0.0090
+  m_d32_sans_voisins        graine 23 (standardisée)       0.0211  0.9730  0.0099
+  m_d32_sans_voisins        graine 24 (standardisée)       0.0164  0.6838  0.0114
+  m_d32_sans_voisins        graine 25 (standardisée)       0.0213  0.8617  0.0054
+  m_d32_sans_voisins        graine 26 (standardisée)       0.0335  1.3685  0.0203
+  m_d32_sans_voisins        graine 27 (standardisée)       0.0269  1.1444  0.0179
+  m_d32_sans_voisins        graine 28 (standardisée)       0.0176  0.8312  0.0070
+  m_d32_sans_voisins        graine 29 (standardisée)       0.0216  1.0331  0.0117
+  m_d32_sans_voisins           COMBINÉE (30 graines)       0.0233  1.1304  0.0138
+  m_d32_sans_voisins    HASARD (20 mélanges) moyenne      -0.0062 -0.3920 -0.0010
+  m_d32_sans_voisins HASARD (20 mélanges) écart-type       0.0068  0.4321  0.0053
+m_d32_lin50_decroiss         graine 0 (standardisée)       0.0191  0.8371  0.0121
+m_d32_lin50_decroiss         graine 1 (standardisée)       0.0231  0.9974  0.0143
+m_d32_lin50_decroiss         graine 2 (standardisée)       0.0179  0.8148  0.0061
+m_d32_lin50_decroiss         graine 3 (standardisée)       0.0223  1.0624  0.0153
+m_d32_lin50_decroiss         graine 4 (standardisée)       0.0169  0.8248  0.0111
+m_d32_lin50_decroiss         graine 5 (standardisée)       0.0193  0.8119  0.0148
+m_d32_lin50_decroiss         graine 6 (standardisée)       0.0243  1.2082  0.0147
+m_d32_lin50_decroiss         graine 7 (standardisée)       0.0227  0.9598  0.0109
+m_d32_lin50_decroiss         graine 8 (standardisée)       0.0267  1.2554  0.0143
+m_d32_lin50_decroiss         graine 9 (standardisée)       0.0209  0.9682  0.0137
+m_d32_lin50_decroiss        graine 10 (standardisée)       0.0177  0.8813  0.0063
+m_d32_lin50_decroiss        graine 11 (standardisée)       0.0320  1.3854  0.0203
+m_d32_lin50_decroiss        graine 12 (standardisée)       0.0280  1.3706  0.0154
+m_d32_lin50_decroiss        graine 13 (standardisée)       0.0270  1.0689  0.0213
+m_d32_lin50_decroiss        graine 14 (standardisée)       0.0191  0.8177  0.0179
+m_d32_lin50_decroiss        graine 15 (standardisée)       0.0122  0.6394  0.0028
+m_d32_lin50_decroiss        graine 16 (standardisée)       0.0153  0.7978  0.0030
+m_d32_lin50_decroiss        graine 17 (standardisée)       0.0295  1.3521  0.0232
+m_d32_lin50_decroiss        graine 18 (standardisée)       0.0248  1.0700  0.0185
+m_d32_lin50_decroiss        graine 19 (standardisée)       0.0267  1.2270  0.0144
+m_d32_lin50_decroiss        graine 20 (standardisée)       0.0274  1.0309  0.0171
+m_d32_lin50_decroiss        graine 21 (standardisée)       0.0231  0.9382  0.0071
+m_d32_lin50_decroiss        graine 22 (standardisée)       0.0196  0.9447  0.0103
+m_d32_lin50_decroiss        graine 23 (standardisée)       0.0123  0.6891  0.0104
+m_d32_lin50_decroiss        graine 24 (standardisée)       0.0188  0.8379  0.0139
+m_d32_lin50_decroiss        graine 25 (standardisée)       0.0281  1.3600  0.0190
+m_d32_lin50_decroiss        graine 26 (standardisée)       0.0156  0.8065  0.0069
+m_d32_lin50_decroiss        graine 27 (standardisée)       0.0109  0.4413  0.0157
+m_d32_lin50_decroiss        graine 28 (standardisée)       0.0129  0.6231  0.0089
+m_d32_lin50_decroiss        graine 29 (standardisée)       0.0168  0.9037  0.0057
+m_d32_lin50_decroiss           COMBINÉE (30 graines)       0.0226  1.1260  0.0124
+m_d32_lin50_decroiss    HASARD (20 mélanges) moyenne      -0.0036 -0.2211 -0.0006
+m_d32_lin50_decroiss HASARD (20 mélanges) écart-type       0.0053  0.3167  0.0041
+FIN 0

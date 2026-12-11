@@ -1,0 +1,20 @@
+m_mixte_rot        graine 0 : excédent +1.80 %/an, IR +0.69, IC +0.0106 (129 s)
+m_mixte_rot        graine 1 : excédent +0.93 %/an, IR +0.32, IC +0.0058 (128 s)
+m_mixte_rot        graine 2 : excédent +0.65 %/an, IR +0.23, IC +0.0039 (125 s)
+m_ir_h136          graine 0 : excédent -0.55 %/an, IR -0.33, IC -0.0024 (114 s)
+m_ir_h136          graine 1 : excédent +0.21 %/an, IR +0.08, IC -0.0015 (108 s)
+m_ir_h136          graine 2 : excédent -0.16 %/an, IR -0.09, IC -0.0004 (107 s)
+m_d32_decroiss     graine 0 : excédent +2.08 %/an, IR +0.82, IC +0.0151 (144 s)
+m_d32_decroiss     graine 1 : excédent +1.67 %/an, IR +0.70, IC +0.0026 (145 s)
+m_d32_decroiss     graine 2 : excédent +1.05 %/an, IR +0.43, IC +0.0106 (149 s)
+m_d32_lin50        graine 0 : excédent +2.86 %/an, IR +0.78, IC +0.0143 (126 s)
+m_d32_lin50        graine 1 : excédent +0.75 %/an, IR +0.21, IC +0.0144 (128 s)
+m_d32_lin50        graine 2 : excédent +3.49 %/an, IR +1.11, IC +0.0186 (127 s)
+
+                excedent_an  excedent_sd      ir   ir_sd      ic  graines
+variante                                                                 
+m_mixte_rot          0.0112       0.0060  0.4117  0.2439  0.0068        3
+m_ir_h136           -0.0017       0.0038 -0.1125  0.2089 -0.0014        3
+m_d32_decroiss       0.0160       0.0052  0.6511  0.2017  0.0094        3
+m_d32_lin50          0.0237       0.0144  0.6987  0.4557  0.0158        3
+FIN 0

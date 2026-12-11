@@ -1,0 +1,146 @@
+ticker,date,split_yahoo,actions_avant_M,actions_apres_M,variation_sec,verdict
+A,2014-11-03,1.398,608.0,335.321802,0.5515161217105263,à vérifier (variation SEC ≠ split et ≠ 1)
+ABT,2013-01-02,2.0842,1580.667737,1570.677029,0.9936794382740033,scission ou distribution : actions inchangées (split vrai = 1)
+ADP,2014-10-01,1.139,481.8,482.056801,1.0005330033208801,vrai split
+AIV,2020-12-01,0.807,148.865947,149.036263,1.0011440897225474,scission ou distribution : actions inchangées (split vrai = 1)
+AIV,2020-12-15,9.295,148.865947,149.036263,1.0011440897225474,scission ou distribution : actions inchangées (split vrai = 1)
+APD,2016-10-03,1.081,217.350825,217.375097,1.0001116719938836,vrai split
+APTV,2017-12-05,1.193,265.839794,265.839794,1.0,scission ou distribution : actions inchangées (split vrai = 1)
+ASH,2017-05-15,2.044,62.216934,62.402316,1.0029796068060828,scission ou distribution : actions inchangées (split vrai = 1)
+AVB,2026-08-14,2.793,,,,à vérifier (pas de comptes SEC autour)
+BAX,2015-07-01,1.841,544.254211,545.538967,1.0023605807250244,scission ou distribution : actions inchangées (split vrai = 1)
+BBWI,2021-08-03,1.237,265.0,264.372947,0.9976337622641509,scission ou distribution : actions inchangées (split vrai = 1)
+BDX,2022-04-01,1.025,285.064629,285.195112,1.0004577312887177,vrai split
+BFH,2021-11-08,1.253,,,,à vérifier (pas de comptes SEC autour)
+BKNG,2026-04-06,25.0,31.673346,774.878436,24.464685101473016,vrai split
+BRK-B,2010-01-21,50.0,,,,à vérifier (pas de comptes SEC autour)
+BWA,2023-07-05,1.136,234.373353,235.06302,1.002942599878238,vrai split
+CMG,2024-06-26,50.0,27.467,1369.476,49.858958022354095,vrai split
+COMS,2014-05-05,0.01978,,,,à vérifier (pas de comptes SEC autour)
+COMS,2015-10-30,0.025,,,,à vérifier (pas de comptes SEC autour)
+COMS,2023-02-10,0.01,,,,à vérifier (pas de comptes SEC autour)
+COP,2012-05-01,1.31179,1264.556506,1214.54939,0.9604548189323855,scission ou distribution : actions inchangées (split vrai = 1)
+CPWR,2017-03-28,0.004,,,,à vérifier (pas de comptes SEC autour)
+CTVA,2026-10-01,6.665,667.196,667.323,1.0001903488630028,scission ou distribution : actions inchangées (split vrai = 1)
+DD,2019-04-02,1.487,2254.762058,2246.387858,0.996285993916614,scission ou distribution : actions inchangées (split vrai = 1)
+DD,2019-06-03,0.4725,2246.387858,747.444,0.33273149929926304,à vérifier (variation SEC ≠ split et ≠ 1)
+DD,2025-11-03,2.39,418.716685,418.975324,1.0006176945158036,scission ou distribution : actions inchangées (split vrai = 1)
+DELL,2018-12-28,1.806,769.0,719.0,0.9349804941482445,scission ou distribution : actions inchangées (split vrai = 1)
+DELL,2021-11-02,1.973,767.0,757.0,0.9869621903520208,scission ou distribution : actions inchangées (split vrai = 1)
+DHR,2016-07-05,1.319,690.5,690.53843,1.0000556553222302,scission ou distribution : actions inchangées (split vrai = 1)
+DHR,2023-10-02,1.128,738.9,738.927107,1.0000366856137501,vrai split
+DOC,2016-11-01,1.098,467.971166,468.081489,1.000235747430644,vrai split
+DOV,2014-03-03,1.205,170.017999,166.488958,0.9792431329579405,scission ou distribution : actions inchangées (split vrai = 1)
+DOV,2018-05-09,1.238,154.677787,147.703621,0.954911651276728,scission ou distribution : actions inchangées (split vrai = 1)
+DRI,2015-11-10,1.11869,128.138946,128.236458,1.000760986437332,vrai split
+DTE,2021-07-01,1.175,193.751554,193.727278,0.9998747055210716,scission ou distribution : actions inchangées (split vrai = 1)
+DXC,2015-11-30,1.7412,,,,à vérifier (pas de comptes SEC autour)
+DXC,2018-06-01,1.156,284.79235,281.16073,0.987248182754909,scission ou distribution : actions inchangées (split vrai = 1)
+ECHO,2019-09-11,1.234,,47.687039,,à vérifier (pas de comptes SEC autour)
+EHC,2022-07-01,1.257,99.802649,99.777626,0.9997492751920843,scission ou distribution : actions inchangées (split vrai = 1)
+EQT,2018-11-13,1.837,254.426,254.762,1.0013206197479818,scission ou distribution : actions inchangées (split vrai = 1)
+EXC,2022-02-02,1.402,980.136968,980.0,0.9998602562657345,scission ou distribution : actions inchangées (split vrai = 1)
+FBIN,2022-12-15,1.17,,,,à vérifier (pas de comptes SEC autour)
+FDX,2026-06-01,1.241,238.606756,236.581188,0.9915108522744427,scission ou distribution : actions inchangées (split vrai = 1)
+FHN,2008-09-10,1.0306,2.4,,,à vérifier (pas de comptes SEC autour)
+FHN,2009-09-09,1.0159,,225.676659,,à vérifier (pas de comptes SEC autour)
+FLEX,2024-01-03,1.327,427.319202,421.163217,0.9855939424879858,scission ou distribution : actions inchangées (split vrai = 1)
+FTI,2021-02-16,1.344,449.5,450.43377,1.0020773526140156,scission ou distribution : actions inchangées (split vrai = 1)
+FTV,2020-10-09,1.195,337.2,337.195814,0.9999875860023725,scission ou distribution : actions inchangées (split vrai = 1)
+FTV,2025-06-30,1.327,338.2,338.336345,1.000403149024246,scission ou distribution : actions inchangées (split vrai = 1)
+GE,2019-02-26,1.04,8705.0801,8720.808,1.0018067496013046,vrai split
+GE,2023-01-04,1.281,1089.107878,1089.286553,1.0001640562919516,scission ou distribution : actions inchangées (split vrai = 1)
+GE,2024-04-02,1.253,1094.606676,1084.311016,0.9905941922100976,scission ou distribution : actions inchangées (split vrai = 1)
+GHC,2015-07-01,1.655,,,,à vérifier (pas de comptes SEC autour)
+GOOG,2014-03-27,2.002,,,,à vérifier (pas de comptes SEC autour)
+GOOG,2015-04-27,1.00275,680.172,,,à vérifier (pas de comptes SEC autour)
+GOOGL,2014-04-03,1.998,,,,à vérifier (pas de comptes SEC autour)
+HLT,2017-01-04,0.48733,329.341992,329.731387,1.0011823423962287,scission ou distribution : actions inchangées (split vrai = 1)
+HON,2016-10-03,1.00533,762.124709,760.8,0.9982618212159291,vrai split
+HON,2018-10-01,1.011,740.288303,729.6,0.9855619723333654,vrai split
+HON,2018-10-29,1.032,740.288303,729.6,0.9855619723333654,vrai split
+HON,2025-10-30,1.061,634.887208,635.3,1.0006501816303723,vrai split
+HON,2026-06-29,0.9535,633.653119,316.9,0.5001159001633511,à vérifier (variation SEC ≠ split et ≠ 1)
+HPE,2017-04-03,1.3348,1657.70451,1646.0,0.9929393266837405,scission ou distribution : actions inchangées (split vrai = 1)
+HPE,2017-09-01,1.289,1619.464166,1595.0,0.9848936663659404,scission ou distribution : actions inchangées (split vrai = 1)
+HPQ,2015-11-02,2.202,1804.0,1791.848366,0.9932640609756097,scission ou distribution : actions inchangées (split vrai = 1)
+HSIC,2019-02-08,1.275,151.401668,151.403703,1.000013441067241,scission ou distribution : actions inchangées (split vrai = 1)
+HST,2009-11-04,1.0215,617.738781,646.3,1.0462351075866807,vrai split
+IBM,2021-11-04,1.046,896.80035,898.0686,1.0014141943633275,vrai split
+ILMN,2024-06-25,1.028,159.3,159.3,1.0,vrai split
+IP,2014-07-02,1.014,448.3,427.02231,0.9525369395494089,vrai split
+IRM,2014-09-26,1.082,193.114383,193.678594,1.0029216415226825,vrai split
+ITT,2011-11-01,3.01568,185.5,93.5,0.5040431266846361,à vérifier (variation SEC ≠ split et ≠ 1)
+J,2024-09-30,1.197,124.253511,123.966838,0.9976928378305543,scission ou distribution : actions inchangées (split vrai = 1)
+J,2025-05-16,1.01,120.156186,119.704769,0.9962430814839612,vrai split
+JCI,2012-10-01,2.01167,459.875217,465.717368,1.0127037743806055,scission ou distribution : actions inchangées (split vrai = 1)
+JCI,2016-09-06,0.955,935.5,936.718105,1.0013020897915552,vrai split
+JEF,2013-02-26,1.027,244.582588,363.940993,1.4880085944629877,à vérifier (variation SEC ≠ split et ≠ 1)
+JEF,2019-09-27,1.068,299.871432,291.644153,0.972563978685372,vrai split
+JEF,2023-01-17,1.046,226.129626,226.162081,1.0001435238742225,vrai split
+KMB,2014-11-03,1.043,372.455181,365.3,0.9807891489634024,vrai split
+LDOS,2013-09-30,0.405,342.728475,86.0,0.25092750171983813,à vérifier (variation SEC ≠ split et ≠ 1)
+LEN,2017-11-09,1.017,,,,à vérifier (pas de comptes SEC autour)
+LEN,2025-01-21,1.033,,,,à vérifier (pas de comptes SEC autour)
+LH,2023-07-03,1.164,88.7,88.6,0.9988726042841037,scission ou distribution : actions inchangées (split vrai = 1)
+MAC,2009-05-07,1.027,,,,à vérifier (pas de comptes SEC autour)
+MAC,2009-08-10,1.0189,,96.667689,,à vérifier (pas de comptes SEC autour)
+MAC,2009-11-09,1.0179,,96.667689,,à vérifier (pas de comptes SEC autour)
+MAC,2010-02-11,1.014,96.667689,130.204445,1.3469282895549515,à vérifier (variation SEC ≠ split et ≠ 1)
+MAR,2009-06-23,1.004,354.045738,356.024123,1.0055879362117897,vrai split
+MAR,2009-08-18,1.004,354.045738,356.024123,1.0055879362117897,vrai split
+MAR,2009-11-17,1.003,356.024123,358.2,1.0061115999153798,vrai split
+MAR,2011-11-22,1.061,335.126113,333.0,0.9936557823531943,vrai split
+MAS,2015-07-01,1.138,343.95033,331.9,0.9649649122302049,scission ou distribution : actions inchangées (split vrai = 1)
+MET,2017-08-07,1.122,1062.868893,1054.28662,0.9919253700465576,vrai split
+MI,2024-04-12,0.02,,,,à vérifier (pas de comptes SEC autour)
+MMM,2024-04-01,1.196,553.361257,549.353621,0.9927576498186247,scission ou distribution : actions inchangées (split vrai = 1)
+MRK,2021-06-03,1.048,2532.058364,2531.374696,0.9997299951653089,vrai split
+MSI,2011-01-04,0.24737,336.3,336.71013,1.0012195361284568,scission ou distribution : actions inchangées (split vrai = 1)
+MTCH,2008-08-21,1.146,,,,à vérifier (pas de comptes SEC autour)
+MTCH,2020-07-01,3.502,,260.016024,,à vérifier (pas de comptes SEC autour)
+MTW,2016-03-04,4.41584,136.837154,137.016712,1.0013122020938845,scission ou distribution : actions inchangées (split vrai = 1)
+MUR,2013-09-03,1.158,186.889023,186.98261,1.0005007624230557,scission ou distribution : actions inchangées (split vrai = 1)
+NBR,2020-04-23,0.02,367.128412,7.29978,0.019883451570073526,vrai split
+NC,2012-10-01,3.04878,,,,à vérifier (pas de comptes SEC autour)
+NC,2017-10-02,4.377,,,,à vérifier (pas de comptes SEC autour)
+NI,2015-07-02,2.545,317.668149,317.859139,1.0006012248964877,scission ou distribution : actions inchangées (split vrai = 1)
+NOC,2011-03-31,1.10681,291.31299,292.720412,1.0048313053255882,vrai split
+NOV,2014-06-02,1.109,429.047822,429.458195,1.0009564737983916,vrai split
+O,2021-11-15,1.032,404.212884,591.261991,1.4627489978770691,à vérifier (variation SEC ≠ split et ≠ 1)
+OXY,2014-12-01,1.042,775.428089,890.557537,1.1484721144786902,vrai split
+OXY,2016-02-25,1.0017,763.845316,-891.624558,-1.1672841861086964,à vérifier (variation SEC ≠ split et ≠ 1)
+PARA,2024-09-19,0.02,36.944935,4.303443,0.11648262474950896,à vérifier (variation SEC ≠ split et ≠ 1)
+PENN,2013-11-04,4.423,78.892597,77.346817,0.9804065266098415,scission ou distribution : actions inchangées (split vrai = 1)
+PFE,2020-11-17,1.054,5558.396599,5577.629491,1.0034601510808818,vrai split
+PNR,2018-05-01,1.489,178.386369,175.403866,0.9832806563824392,scission ou distribution : actions inchangées (split vrai = 1)
+PPL,2015-06-02,1.07365,668.107248,669.514,1.002105578115207,vrai split
+RTX,2020-04-03,1.589,866.160621,1527.655238,1.7637089483891464,vrai split
+SLG,2021-01-21,0.971,69.534,69.350829,0.9973657347484683,vrai split
+SLG,2022-01-24,0.97,65.132,64.77073,0.9944532641405146,vrai split
+SLM,2014-05-01,2.798,422.781435,423.0,1.0005169692467692,scission ou distribution : actions inchangées (split vrai = 1)
+SPG,2009-08-13,1.00722,281.063518,283.301181,1.0079614139036002,vrai split
+SPG,2009-11-12,1.0063,283.301181,0.0,,à vérifier (pas de comptes SEC autour)
+SPGI,2026-07-01,1.057,294.8,294.8,1.0,vrai split
+SSP,2015-04-01,1.127,,,,à vérifier (pas de comptes SEC autour)
+SSP,2025-12-08,1.33,,,,à vérifier (pas de comptes SEC autour)
+STI,2025-05-12,0.02,135.845569,2.716906,0.01999996039620549,vrai split
+T,2022-04-11,1.324,7142.892741,7159.0,1.0022550050216412,scission ou distribution : actions inchangées (split vrai = 1)
+TKR,2014-07-01,1.397,90.775088,88.686674,0.9769935337325149,scission ou distribution : actions inchangées (split vrai = 1)
+TNL,2018-06-01,2.215,,,,à vérifier (pas de comptes SEC autour)
+TT,2013-12-02,1.252,288.086571,278.035707,0.9651116538854565,scission ou distribution : actions inchangées (split vrai = 1)
+TT,2020-03-02,1.289,238.401033,239.207928,1.0033846120121468,scission ou distribution : actions inchangées (split vrai = 1)
+UA,2016-06-13,1.0071,,,,à vérifier (pas de comptes SEC autour)
+UPC,2025-03-24,0.025,,,,à vérifier (pas de comptes SEC autour)
+VIAV,2015-08-04,1.758,235.325963,237.0,1.0071136944630288,scission ou distribution : actions inchangées (split vrai = 1)
+VLO,2013-05-02,1.094,545.36557,542.142749,0.9940905308708798,vrai split
+VNO,2015-01-16,1.10497,187.887498,188.272702,1.0020501843076328,vrai split
+VNO,2017-07-18,1.237,189.465023,189.877859,1.0021789562709946,scission ou distribution : actions inchangées (split vrai = 1)
+VZ,2008-04-01,1.00465,,,,à vérifier (pas de comptes SEC autour)
+WDC,2025-02-24,1.323,347.823902,349.0,1.0033813029905,scission ou distribution : actions inchangées (split vrai = 1)
+WMB,2012-01-03,1.22669,589.411024,592.181611,1.0047006026137713,scission ou distribution : actions inchangées (split vrai = 1)
+WOR,2023-12-01,1.622,49.287,49.994385,1.0143523647209203,scission ou distribution : actions inchangées (split vrai = 1)
+WTW,2016-01-05,0.3775,180.214332,138.172062,0.7667096199651868,à vérifier (variation SEC ≠ split et ≠ 1)
+XRX,2017-01-03,1.518,1013.776524,,,à vérifier (pas de comptes SEC autour)
+YUM,2016-11-01,1.391,367005511.0,353.844095,9.641383695734203e-07,à vérifier (variation SEC ≠ split et ≠ 1)
+ZBH,2022-03-01,1.03,209.177445,209.577347,1.001911783557735,vrai split

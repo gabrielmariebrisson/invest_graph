@@ -1,0 +1,65 @@
+.....................................................FFF................ [ 36%]
+........................................................................ [ 73%]
+.....................................................                    [100%]
+=================================== FAILURES ===================================
+________________________ test_wbd_2022_12_cap_plausible ________________________
+
+pan = (array([[          nan,           nan,           nan, ...,           nan,
+                  nan,           nan],
+     ...A', 'AAL', 'AAP', 'AAPL', 'ABBV', 'ABI', ...], ['1999-01', '1999-02', '1999-03', '1999-04', '1999-05', '1999-06', ...])
+
+    def test_wbd_2022_12_cap_plausible(pan):
+        _, c, _ = _serie(pan, "T:WBD", "2022-12", "2022-12")
+        v = c[0] / 1e9 if c[0] > 1e6 else c[0]  # tolère Md$ ou $
+>       assert 15 <= v <= 35, f"cap WBD 2022-12 = {c[0]} (vrai ~23 Md$)"
+E       AssertionError: cap WBD 2022-12 = 4737477632.0 (vrai ~23 Md$)
+E       assert 15 <= np.float64(4.737477632)
+
+tests/regression/test_cap_classe_structure.py:47: AssertionError
+________________________ test_wbd_2023_03_cap_vs_firme _________________________
+
+pan = (array([[          nan,           nan,           nan, ...,           nan,
+                  nan,           nan],
+     ...A', 'AAL', 'AAP', 'AAPL', 'ABBV', 'ABI', ...], ['1999-01', '1999-02', '1999-03', '1999-04', '1999-05', '1999-06', ...])
+
+    def test_wbd_2023_03_cap_vs_firme(pan):
+        _, c, f = _serie(pan, "T:WBD", "2023-03", "2023-03")
+>       assert c[0] >= 0.8 * f[0], f"cap/cap_firme = {c[0] / f[0]:.2f}"
+E       AssertionError: cap/cap_firme = 0.21
+E       assert np.float64(7545981952.0) >= (0.8 * np.float64(36693000192.0))
+
+tests/regression/test_cap_classe_structure.py:52: AssertionError
+________________________ test_wbd_rapport_classe_fusion ________________________
+
+pan = (array([[          nan,           nan,           nan, ...,           nan,
+                  nan,           nan],
+     ...A', 'AAL', 'AAP', 'AAPL', 'ABBV', 'ABI', ...], ['1999-01', '1999-02', '1999-03', '1999-04', '1999-05', '1999-06', ...])
+
+    def test_wbd_rapport_classe_fusion(pan):
+        mois, c, f = _serie(pan, "T:WBD", "2022-08", "2023-05")
+        r = c / f
+        mauvais = [(m, round(float(x), 2)) for m, x in zip(mois, r) if not x >= 0.8]
+>       assert not mauvais, f"cap/cap_firme < 0,8 : {mauvais}"
+E       AssertionError: cap/cap_firme < 0,8 : [('2022-08', 0.21), ('2022-09', 0.21), ('2022-10', 0.21), ('2022-11', 0.21), ('2022-12', 0.21), ('2023-01', 0.21), ('2023-02', 0.21), ('2023-03', 0.21), ('2023-04', 0.21), ('2023-05', 0.21)]
+E       assert not [('2022-08', 0.21), ('2022-09', 0.21), ('2022-10', 0.21), ('2022-11', 0.21), ('2022-12', 0.21), ('2023-01', 0.21), ...]
+
+tests/regression/test_cap_classe_structure.py:59: AssertionError
+=============================== warnings summary ===============================
+tests/integration/test_bout_en_bout.py::test_scoreur_ppo_derouler
+tests/integration/test_chaine_synthetique.py::test_agreger_deux_graines
+tests/integration/test_chaine_synthetique.py::test_agreger_limites
+  /Users/gabrielmariebrisson/Documents/invest_graphe/ig/scoreur.py:223: RuntimeWarning: Mean of empty slice
+    note = np.nanmean(z, 0)
+
+tests/integration/test_bout_en_bout.py::test_scoreur_ppo_derouler
+tests/integration/test_chaine_synthetique.py::test_agreger_deux_graines
+tests/integration/test_chaine_synthetique.py::test_agreger_limites
+  /Users/gabrielmariebrisson/Documents/invest_graphe/.venv/lib/python3.12/site-packages/numpy/lib/_nanfunctions_impl.py:1997: RuntimeWarning: Degrees of freedom <= 0 for slice.
+    var = nanvar(a, axis=axis, dtype=dtype, out=out, ddof=ddof,
+
+-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html
+=========================== short test summary info ============================
+FAILED tests/regression/test_cap_classe_structure.py::test_wbd_2022_12_cap_plausible
+FAILED tests/regression/test_cap_classe_structure.py::test_wbd_2023_03_cap_vs_firme
+FAILED tests/regression/test_cap_classe_structure.py::test_wbd_rapport_classe_fusion
+3 failed, 194 passed, 6 warnings in 14.39s

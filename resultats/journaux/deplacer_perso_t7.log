@@ -1,0 +1,42 @@
+20:36 Documents/telecom : archivage ( 13G)
+    source 2849 fichiers / 0 liens / 13544999414 o ; archive 2849 / 0 / 13544999414 o
+  Documents/telecom : vérifié, supprimé du Mac -> /Volumes/T7 Shield/Sauvegarde_Mac/Archives/Documents__telecom.tar
+20:36 Documents/Cours en ligne : archivage (3,6G)
+    source 45895 fichiers / 10 liens / 3765706217 o ; archive 45757 / 10 / 3758127601 o
+  Documents/Cours en ligne : ÉCART ou erreur, original conservé
+20:36 kit_datascience : archivage (666M)
+    source 32251 fichiers / 6 liens / 617800642 o ; archive 32251 / 6 / 617800642 o
+  kit_datascience : vérifié, supprimé du Mac -> /Volumes/T7 Shield/Sauvegarde_Mac/Archives/kit_datascience.tar
+20:37 Documents/gabriel : archivage (4,2G)
+    source 28376 fichiers / 0 liens / 4419241813 o ; archive 28376 / 0 / 4419241813 o
+  Documents/gabriel : vérifié, supprimé du Mac -> /Volumes/T7 Shield/Sauvegarde_Mac/Archives/Documents__gabriel.tar
+20:37 Documents/projet marketplace  : archivage (1,2G)
+    source 60270 fichiers / 1266 liens / 1143463488 o ; archive 60071 / 1266 / 1138742488 o
+  Documents/projet marketplace  : ÉCART ou erreur, original conservé
+20:38 Documents/Portofolio : archivage (1,0G)
+    source 943 fichiers / 0 liens / 1124236689 o ; archive 943 / 0 / 1124236689 o
+  Documents/Portofolio : vérifié, supprimé du Mac -> /Volumes/T7 Shield/Sauvegarde_Mac/Archives/Documents__Portofolio.tar
+20:38 Documents/test_RL : archivage (947M)
+    source 27183 fichiers / 3 liens / 926712646 o ; archive 27183 / 3 / 926712646 o
+  Documents/test_RL : vérifié, supprimé du Mac -> /Volumes/T7 Shield/Sauvegarde_Mac/Archives/Documents__test_RL.tar
+20:38 Movies/CapCut : archivage (1,3G)
+    source 6059 fichiers / 0 liens / 1389168971 o ; archive 6043 / 0 / 1389165543 o
+  Movies/CapCut : ÉCART ou erreur, original conservé
+20:38 archive_v2 : copie (1,3G)
+  archive_v2 : vérifié (     152 fichiers), lien posé
+20:38 archive_v1 : copie ( 41M)
+  archive_v1 : vérifié (     112 fichiers), lien posé
+20:38 etat_art/00_modeles/poids : copie (4,9G)
+  etat_art/00_modeles/poids : vérifié (      17 fichiers), lien posé
+20:39 déchets
+  téléchargement Ollama inachevé supprimé
+  supprimé Claude-2.dmg
+  supprimé Claude.dmg
+  supprimé DB.Browser.for.SQLite-v3.13.1.dmg
+  supprimé dbeaver-ce-26.2.1-macos-aarch64.dmg
+  supprimé mongodb-compass-1.51.0-darwin-arm64.dmg
+  supprimé RStudio-2026.09.0-174.dmg
+  supprimé VSCode-darwin-arm64.dmg
+scripts/deplacer_perso_t7.sh:44: no matches found: /Users/gabrielmariebrisson/.Trash/.[!.]*
+  Corbeille : 4,2G
+/dev/disk3s1s1   460Gi    19Gi   156Gi    11%    426k  1,6G    0%   /

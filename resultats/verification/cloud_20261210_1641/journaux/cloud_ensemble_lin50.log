@@ -1,0 +1,67 @@
+                variante                          mesure  excedent_an      ir      ic
+             m_d32_lin50         graine 0 (standardisée)       0.0238  1.0416  0.0102
+             m_d32_lin50         graine 1 (standardisée)       0.0339  1.2437  0.0104
+             m_d32_lin50         graine 2 (standardisée)       0.0231  1.0369  0.0171
+             m_d32_lin50         graine 3 (standardisée)       0.0204  0.9264  0.0153
+             m_d32_lin50         graine 4 (standardisée)       0.0179  0.8432  0.0130
+             m_d32_lin50         graine 5 (standardisée)       0.0149  0.7045  0.0166
+             m_d32_lin50         graine 6 (standardisée)       0.0232  0.9093  0.0129
+             m_d32_lin50         graine 7 (standardisée)       0.0133  0.6155  0.0068
+             m_d32_lin50         graine 8 (standardisée)       0.0307  1.1946  0.0195
+             m_d32_lin50         graine 9 (standardisée)       0.0166  0.6630  0.0110
+             m_d32_lin50        graine 10 (standardisée)       0.0128  0.6387  0.0041
+             m_d32_lin50        graine 11 (standardisée)       0.0180  0.7215  0.0123
+             m_d32_lin50        graine 12 (standardisée)       0.0265  1.1337  0.0152
+             m_d32_lin50        graine 13 (standardisée)       0.0229  0.8785  0.0180
+             m_d32_lin50        graine 14 (standardisée)       0.0119  0.4392  0.0090
+             m_d32_lin50        graine 15 (standardisée)       0.0255  1.2397  0.0099
+             m_d32_lin50        graine 16 (standardisée)       0.0140  0.6562  0.0045
+             m_d32_lin50        graine 17 (standardisée)       0.0266  1.1486  0.0204
+             m_d32_lin50        graine 18 (standardisée)       0.0335  1.1451  0.0153
+             m_d32_lin50        graine 19 (standardisée)       0.0288  1.2300  0.0242
+             m_d32_lin50        graine 20 (standardisée)       0.0297  1.4276  0.0133
+             m_d32_lin50        graine 21 (standardisée)       0.0216  1.0335  0.0133
+             m_d32_lin50        graine 22 (standardisée)       0.0184  0.6957  0.0097
+             m_d32_lin50        graine 23 (standardisée)       0.0201  0.9171  0.0090
+             m_d32_lin50        graine 24 (standardisée)       0.0016  0.0579  0.0055
+             m_d32_lin50        graine 25 (standardisée)       0.0180  0.7714  0.0123
+             m_d32_lin50        graine 26 (standardisée)       0.0214  1.0094  0.0144
+             m_d32_lin50        graine 27 (standardisée)       0.0264  1.2386  0.0125
+             m_d32_lin50        graine 28 (standardisée)       0.0193  0.7560  0.0145
+             m_d32_lin50        graine 29 (standardisée)       0.0167  1.1229  0.0088
+             m_d32_lin50           COMBINÉE (30 graines)       0.0225  1.0841  0.0142
+             m_d32_lin50    HASARD (20 mélanges) moyenne      -0.0041 -0.2740  0.0012
+             m_d32_lin50 HASARD (20 mélanges) écart-type       0.0073  0.4669  0.0052
+m_d32_lin50_sans_voisins         graine 0 (standardisée)       0.0215  1.0094  0.0070
+m_d32_lin50_sans_voisins         graine 1 (standardisée)       0.0289  1.0777  0.0201
+m_d32_lin50_sans_voisins         graine 2 (standardisée)       0.0253  1.0946  0.0135
+m_d32_lin50_sans_voisins         graine 3 (standardisée)       0.0228  1.0229  0.0165
+m_d32_lin50_sans_voisins         graine 4 (standardisée)       0.0221  1.2084  0.0098
+m_d32_lin50_sans_voisins         graine 5 (standardisée)       0.0188  0.9307  0.0022
+m_d32_lin50_sans_voisins         graine 6 (standardisée)       0.0186  0.8584  0.0136
+m_d32_lin50_sans_voisins         graine 7 (standardisée)       0.0269  1.0406  0.0136
+m_d32_lin50_sans_voisins         graine 8 (standardisée)       0.0245  1.0965  0.0129
+m_d32_lin50_sans_voisins         graine 9 (standardisée)       0.0222  0.9441  0.0153
+m_d32_lin50_sans_voisins        graine 10 (standardisée)       0.0214  1.0694 -0.0004
+m_d32_lin50_sans_voisins        graine 11 (standardisée)       0.0290  1.1091  0.0156
+m_d32_lin50_sans_voisins        graine 12 (standardisée)       0.0270  1.1669  0.0099
+m_d32_lin50_sans_voisins        graine 13 (standardisée)       0.0301  0.8849  0.0140
+m_d32_lin50_sans_voisins        graine 14 (standardisée)       0.0322  1.2623  0.0088
+m_d32_lin50_sans_voisins        graine 15 (standardisée)       0.0274  1.2889  0.0126
+m_d32_lin50_sans_voisins        graine 16 (standardisée)       0.0259  1.3221  0.0119
+m_d32_lin50_sans_voisins        graine 17 (standardisée)       0.0288  1.3062  0.0159
+m_d32_lin50_sans_voisins        graine 18 (standardisée)       0.0259  1.1060  0.0110
+m_d32_lin50_sans_voisins        graine 19 (standardisée)       0.0279  1.1962  0.0162
+m_d32_lin50_sans_voisins        graine 20 (standardisée)       0.0189  0.5624  0.0077
+m_d32_lin50_sans_voisins        graine 21 (standardisée)       0.0192  0.9503  0.0089
+m_d32_lin50_sans_voisins        graine 22 (standardisée)       0.0231  0.9093  0.0072
+m_d32_lin50_sans_voisins        graine 23 (standardisée)       0.0273  1.1431  0.0113
+m_d32_lin50_sans_voisins        graine 24 (standardisée)       0.0199  0.8544  0.0111
+m_d32_lin50_sans_voisins        graine 25 (standardisée)       0.0240  1.1542  0.0158
+m_d32_lin50_sans_voisins        graine 26 (standardisée)       0.0232  1.0457  0.0144
+m_d32_lin50_sans_voisins        graine 27 (standardisée)       0.0165  0.5891  0.0132
+m_d32_lin50_sans_voisins        graine 28 (standardisée)       0.0154  0.6912  0.0117
+m_d32_lin50_sans_voisins        graine 29 (standardisée)       0.0109  0.7689  0.0042
+m_d32_lin50_sans_voisins           COMBINÉE (30 graines)       0.0266  1.2056  0.0124
+m_d32_lin50_sans_voisins    HASARD (20 mélanges) moyenne      -0.0060 -0.3809 -0.0011
+m_d32_lin50_sans_voisins HASARD (20 mélanges) écart-type       0.0067  0.4258  0.0052

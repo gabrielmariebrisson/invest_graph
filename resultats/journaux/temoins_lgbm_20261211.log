@@ -1,0 +1,8 @@
+temoin  graine  secondes  softmax_z_excedent_an  softmax_z_ir  softmax_z_ir_residuel  te3_excedent_an  te3_ir  te3_ir_residuel
+  lgbm       0    49.407                  0.011         0.365                  0.329            0.005   0.163            0.353
+temoin  graine  secondes  softmax_z_excedent_an  softmax_z_ir  softmax_z_ir_residuel  te3_excedent_an  te3_ir  te3_ir_residuel
+  lgbm       1    53.361                  0.007         0.196                 -0.017            0.006   0.197            0.284
+temoin  graine  secondes  softmax_z_excedent_an  softmax_z_ir  softmax_z_ir_residuel  te3_excedent_an  te3_ir  te3_ir_residuel
+  lgbm       2    70.222                  0.016         0.442                  0.509            0.007   0.232             0.54
+temoin  graine  softmax_z_excedent_an  softmax_z_ir  softmax_z_ir_residuel  te3_excedent_an  te3_ir  te3_ir_residuel
+  lgbm      -1                  0.013          0.39                  0.339            0.007   0.221            0.446

@@ -1,0 +1,18 @@
+{'absent': 269, 'trop_court': 68, 'valide': 16, 'aucun': 9, 'autre_societe': 4}
+   symbole  permno  trimestres statut reference   cusip8
+      ATGE 76708.0          13 valide      crsp      NaN
+      BBBY 77659.0          71 valide      crsp      NaN
+       BIG 67467.0          56 valide      crsp      NaN
+        DO 82298.0          30 valide      crsp      NaN
+      ENDP 88436.0           8 valide      crsp      NaN
+FTI-201701 89004.0          31 valide      crsp      NaN
+       FTR     NaN          15 valide       13f 35906A10
+       IAC 78840.0           7 valide      crsp      NaN
+IGT-201504 45277.0          51 valide      crsp      NaN
+       JCP 18403.0          59 valide      crsp      NaN
+       MDP 42796.0          48 valide      crsp      NaN
+       MNK 14011.0          12 valide      crsp      NaN
+       NCR 84372.0          30 valide      crsp      NaN
+       TUP 83462.0          20 valide      crsp      NaN
+USB-200102 36127.0           8 valide      crsp      NaN
+       WRK     NaN          34 valide       13f 96145D10

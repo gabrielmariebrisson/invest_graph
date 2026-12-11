@@ -1,0 +1,15 @@
+m_l50sv_p2         graine 0 : excédent +3.30 %/an, IR +1.13, IC +0.0131 (82 s)
+m_l50sv_p2         graine 1 : excédent +2.54 %/an, IR +0.81, IC +0.0120 (82 s)
+m_l50sv_p2         graine 2 : excédent +2.88 %/an, IR +1.01, IC +0.0125 (77 s)
+m_l50sv_mv_p2      graine 0 : excédent +1.49 %/an, IR +0.13, IC -0.0041 (79 s)
+m_l50sv_mv_p2      graine 1 : excédent +2.70 %/an, IR +0.44, IC +0.0063 (79 s)
+m_l50sv_mv_p2      graine 2 : excédent -3.51 %/an, IR -0.27, IC -0.0123 (78 s)
+m_l50sv_couv_p2    graine 0 : excédent +1.44 %/an, IR +0.72, IC +0.0014 (80 s)
+m_l50sv_couv_p2    graine 1 : excédent +1.61 %/an, IR +0.85, IC +0.0089 (80 s)
+m_l50sv_couv_p2    graine 2 : excédent +1.31 %/an, IR +0.81, IC +0.0011 (65 s)
+
+                 excedent_an  excedent_sd      ir   ir_sd      ic  graines
+variante                                                                  
+m_l50sv_p2            0.0291       0.0038  0.9822  0.1647  0.0125        3
+m_l50sv_mv_p2         0.0023       0.0329  0.1025  0.3557 -0.0033        3
+m_l50sv_couv_p2       0.0145       0.0015  0.7924  0.0678  0.0038        3

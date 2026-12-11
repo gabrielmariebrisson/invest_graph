@@ -1,0 +1,334 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Banc d'essai invest_graphe v4</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&family=Space+Grotesk:wght@500;600&display=swap">
+<style>
+/* Mise en page : une colonne de lecture (~980 px), sections numérotées dans l'ordre réel de la chaîne de calcul */
+:root {
+  --bg: #f7f8f6; --surface: #ffffff; --fg: #15191c; --fg2: #4d565c; --muted: #7b858b; --line: #dfe3e1; --grid: #eceeed;
+  --s1: #2a78d6; --s2: #eb6834; --s3: #1baf7a; --other: #b9bfbd; --neg: #e34948; --pos: #2a78d6; --mid: #f0efec;
+  --warn: #fab219; --good: #0ca30c; --crit: #d03b3b;
+  --display: "Space Grotesk", "IBM Plex Sans", system-ui, sans-serif;
+  --body: "IBM Plex Sans", system-ui, -apple-system, sans-serif;
+  --mono: "IBM Plex Mono", ui-monospace, Menlo, monospace;
+}
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) {
+  --bg: #121414; --surface: #1a1a19; --fg: #f0efec; --fg2: #c3c2b7; --muted: #8f948f; --line: #33363a; --grid: #26292a;
+  --s1: #3987e5; --s2: #d95926; --s3: #199e70; --other: #55595a; --neg: #e66767; --pos: #3987e5; --mid: #777777; color-scheme: dark } }
+:root[data-theme="dark"] {
+  --bg: #121414; --surface: #1a1a19; --fg: #f0efec; --fg2: #c3c2b7; --muted: #8f948f; --line: #33363a; --grid: #26292a;
+  --s1: #3987e5; --s2: #d95926; --s3: #199e70; --other: #55595a; --neg: #e66767; --pos: #3987e5; --mid: #777777; color-scheme: dark }
+* { box-sizing: border-box }
+body { background: var(--bg); color: var(--fg); font: 15px/1.55 var(--body); padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px)); padding-block: 28px 64px }
+main { max-width: 980px; margin: 0 auto; display: grid; gap: 40px }
+h1 { font: 600 30px/1.15 var(--display); margin: 0; text-wrap: balance }
+h2 { font: 600 20px/1.25 var(--display); margin: 0; text-wrap: balance; display: flex; gap: 10px; align-items: baseline }
+h2 .n { font: 500 13px var(--mono); color: var(--muted) }
+p { margin: 0; max-width: 68ch; color: var(--fg2) }
+.lead { font-size: 16px; color: var(--fg2) }
+section { display: grid; gap: 14px }
+.panel { background: var(--surface); border: 1px solid var(--line); border-radius: 8px; padding: 16px; min-width: 0 }
+body.template-mode { background: #f7f8f6; color: #15191c }
+.template-notice { max-width: 760px; margin: 12vh auto; padding: 24px; background: #fff; color: #15191c; border: 1px solid #dfe3e1; border-radius: 8px }
+.template-notice p { margin-top: 12px; color: #4d565c }
+.faits { display: grid; grid-template-columns: repeat(auto-fit, minmax(180px, 1fr)); gap: 10px }
+.faits div { background: var(--surface); border: 1px solid var(--line); border-radius: 8px; padding: 12px 14px; display: grid; gap: 2px }
+.faits b { font: 600 20px var(--display); font-variant-numeric: tabular-nums }
+.faits span { font-size: 12.5px; color: var(--muted) }
+.legende { display: flex; flex-wrap: wrap; gap: 6px 18px; font-size: 13px; color: var(--fg2) }
+.legende i { display: inline-block; width: 12px; height: 12px; border-radius: 3px; margin-right: 6px; vertical-align: -1px }
+svg { display: block; width: 100%; height: auto; overflow: visible }
+svg text { fill: var(--muted); font: 11px var(--mono) }
+svg .lbl { fill: var(--fg2); font: 500 12px var(--body) }
+.heatmap { display: block; width: 100%; max-width: 760px; height: auto; image-rendering: pixelated }
+.heatmap-scale { display: flex; align-items: center; gap: 8px; margin-bottom: 12px; font: 11px var(--mono); color: var(--muted) }
+.heatmap-scale i { display: inline-block; width: 180px; height: 12px; border-radius: 3px; background: linear-gradient(90deg, var(--neg), var(--mid), var(--pos)) }
+.cols > span { display: block; break-inside: avoid }
+.tab { overflow-x: auto }
+table { border-collapse: collapse; width: 100%; font-size: 13px; font-variant-numeric: tabular-nums }
+th, td { text-align: right; padding: 6px 10px; border-bottom: 1px solid var(--line); white-space: nowrap }
+th:first-child, td:first-child { text-align: left }
+th { font-weight: 500; color: var(--muted); font-size: 12px; text-transform: uppercase; letter-spacing: .04em }
+.alerte { display: grid; grid-template-columns: auto 1fr; gap: 10px; align-items: start; border: 1px solid var(--line); border-left: 4px solid var(--warn); background: var(--surface); padding: 12px 14px; border-radius: 6px }
+.alerte .ic { font: 600 12px var(--mono); color: var(--fg); background: var(--warn); border-radius: 4px; padding: 1px 6px }
+.alerte p { color: var(--fg) }
+code { font: 13px var(--mono); background: var(--grid); padding: 1px 5px; border-radius: 4px }
+ul.fichiers { margin: 0; padding: 0; list-style: none; display: grid; gap: 6px }
+ul.fichiers li { display: grid; grid-template-columns: minmax(150px, 230px) 1fr; gap: 12px; font-size: 14px; color: var(--fg2) }
+ul.fichiers li code { justify-self: start }
+@media (max-width: 560px) { ul.fichiers li { grid-template-columns: 1fr; gap: 2px } }
+.cols { columns: 3 220px; column-gap: 24px; font: 12.5px/1.7 var(--mono); color: var(--fg2) }
+.cols b { font-family: var(--body); font-weight: 600; color: var(--fg); display: block; margin-top: 6px; break-after: avoid }
+#tip { position: fixed; pointer-events: none; background: var(--surface); color: var(--fg); border: 1px solid var(--line); border-radius: 6px; padding: 7px 9px; font: 12.5px/1.45 var(--body); box-shadow: 0 4px 14px rgba(0,0,0,.12); z-index: 20; max-width: 260px }
+#tip b { font-weight: 600 }
+.hit { fill: transparent }
+.foc:focus-visible { outline: 2px solid var(--s1) }
+</style>
+</head>
+<body>
+
+<main>
+  <header style="display:grid;gap:10px">
+    <p style="font:500 12px var(--mono);letter-spacing:.06em;text-transform:uppercase;color:var(--muted)">Vérification à une époque · 12/11/2026 · simulation uniquement</p>
+    <h1>Banc d'essai invest_graphe v4</h1>
+    <p class="lead">Contrôle de la chaîne complète avant tout entraînement : données point-in-time, graphe mensuel, scoreur (1 époque, 2 graines) et PPO (1 itération, 1 époque). Rien n'est lu dans la validation ni dans le test : les rendements montrés s'arrêtent en décembre 2020.</p>
+  </header>
+
+  <div class="faits" id="faits"></div>
+
+  <section>
+    <h2><span class="n">1</span>Univers point-in-time du S&amp;P 500</h2>
+    <p>Membres de l'indice à chaque fin de mois (liste fja05680) et membres réellement utilisables : cours Yahoo à la date de décision et à l'ouverture suivante, plus une capitalisation. L'écart, ce sont surtout des sociétés rachetées ou radiées dont Yahoo n'a plus l'historique : le biais du survivant des sources gratuites (DEC-33).</p>
+    <div class="panel"><div class="legende" id="leg-univ"></div><svg id="g-univ" viewBox="0 0 940 260" role="img" aria-label="Nombre de membres par mois"></svg></div>
+  </section>
+
+  <section>
+    <h2><span class="n">2</span>Le portefeuille neutre reproduit-il l'indice ?</h2>
+    <p>Δ = 0 donne nos poids d'indice (capitalisation = cours × actions publiées à la SEC). Comparé au S&amp;P 500 Total Return, d'ouverture à ouverture, sur les mois d'entraînement et de stress seulement.</p>
+    <div class="panel"><div class="legende" id="leg-repl"></div><svg id="g-repl" viewBox="0 0 940 260" role="img" aria-label="Croissance cumulée"></svg></div>
+    <div class="panel"><p style="font-size:13px">Écart mensuel neutre − S&amp;P 500 TR</p><svg id="g-ecart" viewBox="0 0 940 170" role="img" aria-label="Écart mensuel"></svg></div>
+  </section>
+
+  <section>
+    <h2><span class="n">3</span>Le graphe d'un mois : décembre 2019</h2>
+    <p id="txt-graphe"></p>
+    <div class="panel"><div class="legende" id="leg-graphe"></div><svg id="g-graphe" viewBox="0 0 940 560" role="img" aria-label="Graphe des 150 plus gros membres"></svg></div>
+  </section>
+
+  <section>
+    <h2><span class="n">4</span>Corrélations entre attributs</h2>
+    <p id="txt-corr"></p>
+    <div class="panel">
+      <div class="heatmap-scale"><span>−1</span><i></i><span>0</span><span>+1</span></div>
+      <canvas id="g-corr" class="heatmap" role="img" aria-label="Matrice de corrélations entre attributs"></canvas>
+    </div>
+    <div class="panel cols" id="cols"></div>
+  </section>
+
+  <section>
+    <h2><span class="n">5</span>Scoreur T-12 (1 époque, 2 graines)</h2>
+    <p id="txt-score"></p>
+    <div class="panel"><svg id="g-sigma" viewBox="0 0 940 200" role="img" aria-label="Dispersion entre graines"></svg></div>
+  </section>
+
+  <section>
+    <h2><span class="n">6</span>Environnement : une chaîne d'entraînement de 12 mois (2018)</h2>
+    <p>Politique après une seule itération, en mode stochastique (σ_π ≈ 0,22 sur chaque Δ). Départ aux poids du S&amp;P. Récompense = log(V<sub>m+1</sub>/V<sub>m</sub>) − log(B<sub>m+1</sub>/B<sub>m</sub>), nette du spread selon la taille.</p>
+    <div class="panel"><div class="legende"><span><i style="background:var(--pos)"></i>récompense positive</span><span><i style="background:var(--neg)"></i>négative</span></div><svg id="g-trace" viewBox="0 0 940 200" role="img" aria-label="Récompense mensuelle"></svg></div>
+    <div class="panel tab"><table id="t-trace"></table></div>
+  </section>
+
+  <section>
+    <h2><span class="n">7</span>PPO : une itération, une époque</h2>
+    <div class="panel tab"><table id="t-ppo"></table></div>
+    <div class="alerte"><span class="ic">!</span><p><b>À regarder avant l'entraînement.</b> Dès la première époque, 27 % des ratios sont coupés par le clip et la KL vaut 0,023. Cause probable : log π est la somme de ~420 lois (une par entreprise), donc un petit déplacement de chaque μ<sub>i</sub> multiplie le ratio. Pistes : taux d'apprentissage plus bas, ratio moyen par nœud, ou arrêt précoce sur la KL. À trancher avant l'entraînement réel.</p></div>
+  </section>
+
+  <section>
+    <h2><span class="n">8</span>Le code à relire</h2>
+    <ul class="fichiers">
+      <li><code>ig/env.py</code><span>exécution à l'ouverture, ordre minimal de 10 €, spread selon la taille, dérive des poids, récompense</span></li>
+      <li><code>ig/politique.py</code><span>Δ centré sur l'indice, gaussienne censurée sur [−Δ_max, Δ_max], log π sur l'action exécutée, liquidités</span></li>
+      <li><code>ig/ppo.py</code><span>chaînes de 12 mois, frères sur les mêmes rendements (S1), GAE, bootstrap aux troncatures</span></li>
+      <li><code>ig/reseau.py</code><span>GNN relationnel (secteur, corrélation) + attention libre, inductif</span></li>
+      <li><code>ig/scoreur.py</code><span>AIPM sur le graphe, objectif IR après frais, walk-forward gelé fin 2020</span></li>
+      <li><code>ig/donnees/panneau.py</code><span>univers, capitalisations, rendements, outils, arêtes, verrou du test</span></li>
+      <li><code>ig/periodes.py</code><span>découpage mensuel et verrou de la période de test</span></li>
+    </ul>
+  </section>
+</main>
+<div id="tip" hidden></div>
+<script id="donnees" type="application/json">__DONNEES__</script>
+<script>
+const source = document.getElementById('donnees').textContent.trim();
+if (!source.startsWith('{')) {
+  document.body.classList.add('template-mode');
+  document.body.innerHTML = '<main class="template-notice"><h1>Modèle de génération</h1><p>Ce fichier n’est pas la page à consulter. Ouvrez <code>banc_essai.html</code> pour voir le rapport généré.</p><p>Le script <code>scripts/exporter_verification.py</code> injecte les données dans ce modèle.</p></main>';
+} else {
+const D = JSON.parse(source);
+const NS = 'http://www.w3.org/2000/svg';
+const css = n => getComputedStyle(document.documentElement).getPropertyValue(n).trim();
+const el = (t, a = {}, p) => { const e = document.createElementNS(NS, t); for (const k in a) e.setAttribute(k, a[k]); if (p) p.appendChild(e); return e; };
+const fr = (x, d = 1) => x.toLocaleString('fr-FR', { minimumFractionDigits: d, maximumFractionDigits: d });
+const pct = (x, d = 2) => fr(100 * x, d) + ' %';
+const tip = document.getElementById('tip');
+function montrer(ev, html) { tip.innerHTML = html; tip.hidden = false; const w = tip.offsetWidth, h = tip.offsetHeight; let x = ev.clientX + 14, y = ev.clientY + 14; if (x + w > innerWidth - 8) x = ev.clientX - w - 14; if (y + h > innerHeight - 8) y = ev.clientY - h - 14; tip.style.left = x + 'px'; tip.style.top = y + 'px'; }
+function cacher() { tip.hidden = true; }
+function legende(id, items) { document.getElementById(id).innerHTML = items.map(([c, t]) => `<span><i style="background:var(${c})"></i>${t}</span>`).join(''); }
+function ticks(lo, hi, n) { const s = (hi - lo) / n, p = Math.pow(10, Math.floor(Math.log10(s))), m = [1, 2, 2.5, 5, 10].find(m => m * p >= s) * p; const out = []; for (let v = Math.ceil(lo / m) * m; v <= hi + 1e-9; v += m) out.push(+v.toFixed(10)); return out; }
+
+// --- graphique en lignes avec réticule et info-bulle
+function lignes(id, xs, series, opt) {
+  const svg = document.getElementById(id); svg.innerHTML = '';
+  const W = 940, H = opt.h || 260, L = 56, R = 120, T = 12, B = 26;
+  const all = series.flatMap(s => s.v);
+  let lo = opt.lo ?? Math.min(...all), hi = opt.hi ?? Math.max(...all); const pad = (hi - lo) * .06; lo -= opt.lo === undefined ? pad : 0; hi += pad;
+  const X = i => L + (W - L - R) * i / (xs.length - 1), Y = v => T + (H - T - B) * (1 - (v - lo) / (hi - lo));
+  for (const t of ticks(lo, hi, 4)) { el('line', { x1: L, x2: W - R, y1: Y(t), y2: Y(t), stroke: 'var(--grid)' }, svg); el('text', { x: L - 8, y: Y(t) + 4, 'text-anchor': 'end' }, svg).textContent = opt.fmt(t); }
+  xs.forEach((m, i) => { if (m.endsWith('-01') && +m.slice(0, 4) % (opt.pasAn || 1) === 0) { el('line', { x1: X(i), x2: X(i), y1: H - B, y2: H - B + 4, stroke: 'var(--line)' }, svg); el('text', { x: X(i), y: H - 6, 'text-anchor': 'middle' }, svg).textContent = m.slice(0, 4); } });
+  el('line', { x1: L, x2: W - R, y1: H - B, y2: H - B, stroke: 'var(--line)' }, svg);
+  series.forEach(s => {
+    el('path', { d: s.v.map((v, i) => (i ? 'L' : 'M') + X(i).toFixed(1) + ' ' + Y(v).toFixed(1)).join(''), fill: 'none', stroke: `var(${s.c})`, 'stroke-width': 2, 'stroke-linejoin': 'round' }, svg);
+    const n = s.v.length - 1; el('circle', { cx: X(n), cy: Y(s.v[n]), r: 4, fill: `var(${s.c})`, stroke: 'var(--surface)', 'stroke-width': 2 }, svg);
+    el('text', { x: X(n) + 9, y: Y(s.v[n]) + 4 + (s.dy || 0), class: 'lbl' }, svg).textContent = s.court;
+  });
+  const cross = el('line', { y1: T, y2: H - B, stroke: 'var(--muted)', 'stroke-dasharray': '3 3', visibility: 'hidden' }, svg);
+  const dots = series.map(s => el('circle', { r: 4.5, fill: `var(${s.c})`, stroke: 'var(--surface)', 'stroke-width': 2, visibility: 'hidden' }, svg));
+  const hit = el('rect', { x: L, y: T, width: W - L - R, height: H - T - B, class: 'hit' }, svg);
+  hit.addEventListener('pointermove', ev => {
+    const r = svg.getBoundingClientRect(), x = (ev.clientX - r.left) * W / r.width; const i = Math.max(0, Math.min(xs.length - 1, Math.round((x - L) / (W - L - R) * (xs.length - 1))));
+    cross.setAttribute('x1', X(i)); cross.setAttribute('x2', X(i)); cross.setAttribute('visibility', 'visible');
+    dots.forEach((d, k) => { d.setAttribute('cx', X(i)); d.setAttribute('cy', Y(series[k].v[i])); d.setAttribute('visibility', 'visible'); });
+    montrer(ev, `<b>${xs[i]}</b><br>` + series.map(s => `<span style="color:var(${s.c})">■</span> ${s.nom} : <b>${opt.fmt(s.v[i])}</b>`).join('<br>') + (opt.extra ? opt.extra(i) : ''));
+  });
+  hit.addEventListener('pointerleave', () => { cacher(); cross.setAttribute('visibility', 'hidden'); dots.forEach(d => d.setAttribute('visibility', 'hidden')); });
+}
+
+// --- barres signées (une couleur par signe), info-bulle par barre
+function barres(id, xs, v, opt) {
+  const svg = document.getElementById(id); svg.innerHTML = '';
+  const W = 940, H = opt.h || 170, L = 56, R = 20, T = 10, B = 26;
+  const m = Math.max(...v.map(Math.abs)) * 1.08, lo = -m, hi = m;
+  const bw = (W - L - R) / xs.length, X = i => L + bw * i, Y = x => T + (H - T - B) * (1 - (x - lo) / (hi - lo));
+  for (const t of ticks(lo, hi, 4)) { el('line', { x1: L, x2: W - R, y1: Y(t), y2: Y(t), stroke: t === 0 ? 'var(--line)' : 'var(--grid)' }, svg); el('text', { x: L - 8, y: Y(t) + 4, 'text-anchor': 'end' }, svg).textContent = opt.fmt(t); }
+  xs.forEach((mo, i) => { if (opt.toutes || (mo.endsWith('-01') && +mo.slice(0, 4) % (opt.pasAn || 1) === 0)) el('text', { x: X(i) + bw / 2, y: H - 6, 'text-anchor': 'middle' }, svg).textContent = opt.toutes ? mo.slice(2) : mo.slice(0, 4); });
+  v.forEach((x, i) => {
+    const y0 = Y(0), y1 = Y(x), h = Math.max(Math.abs(y1 - y0), 1), w = Math.max(bw - 2, 1), rr = Math.min(4, w / 2, h);
+    const top = Math.min(y0, y1), xx = X(i) + 1;
+    const d = x >= 0 ? `M${xx} ${y0}V${top + rr}Q${xx} ${top} ${xx + rr} ${top}H${xx + w - rr}Q${xx + w} ${top} ${xx + w} ${top + rr}V${y0}Z`
+                     : `M${xx} ${y0}V${top + h - rr}Q${xx} ${top + h} ${xx + rr} ${top + h}H${xx + w - rr}Q${xx + w} ${top + h} ${xx + w} ${top + h - rr}V${y0}Z`;
+    el('path', { d, fill: x >= 0 ? 'var(--pos)' : 'var(--neg)' }, svg);
+    const hit = el('rect', { x: X(i), y: T, width: bw, height: H - T - B, class: 'hit' }, svg);
+    hit.addEventListener('pointermove', ev => montrer(ev, `<b>${xs[i]}</b><br>${opt.nom} : <b>${opt.fmt(x)}</b>` + (opt.extra ? opt.extra(i) : '')));
+    hit.addEventListener('pointerleave', cacher);
+  });
+}
+
+// --- faits
+const u = D.univers, rp = D.replication, ecarts = rp.map(r => r.ecart);
+const moy = ecarts.reduce((a, b) => a + b, 0) / ecarts.length, sd = Math.sqrt(ecarts.reduce((a, b) => a + (b - moy) ** 2, 0) / (ecarts.length - 1));
+const sc = D.meta.source_cap, totCap = sc.actions + sc.flottant + sc.aucune;
+document.getElementById('faits').innerHTML = [
+  [D.meta.n_entites, 'entreprises suivies sur la période'],
+  [`${u[0].dispo} → ${u[u.length - 1].dispo}`, `membres utilisables (${u[0].mois} → ${u[u.length - 1].mois}), sur ~500`],
+  [pct(sd * Math.sqrt(12), 1), 'écart de suivi annuel du portefeuille neutre'],
+  [D.meta.n_attributs, 'attributs par nœud (outils T-01 à T-14)'],
+  [pct(sc.aucune / totCap, 1), 'des mois-membres sans capitalisation, donc exclus'],
+].map(([b, s]) => `<div><b>${b}</b><span>${s}</span></div>`).join('');
+
+// 1. univers
+legende('leg-univ', [['--s1', 'membres dans la liste'], ['--s2', 'membres utilisables (cours + capitalisation)']]);
+lignes('g-univ', u.map(x => x.mois), [
+  { nom: 'Dans la liste', court: 'liste', c: '--s1', v: u.map(x => x.liste) },
+  { nom: 'Utilisables', court: 'utilisables', c: '--s2', v: u.map(x => x.dispo) }],
+  { fmt: v => fr(v, 0), lo: 0, hi: 520, pasAn: 1, extra: i => `<br>sans cours : ${u[i].sans_cours} · sans capitalisation : ${u[i].sans_cap}<br>poids max : ${pct(u[i].poids_max, 1)}` });
+
+// 2. réplication
+legende('leg-repl', [['--s1', 'S&P 500 Total Return'], ['--s2', 'portefeuille neutre (nos poids d’indice)']]);
+lignes('g-repl', rp.map(x => x.mois), [
+  { nom: 'S&P 500 TR', court: 'S&P 500 TR', c: '--s1', v: rp.map(x => x.sp), dy: 8 },
+  { nom: 'Neutre', court: 'neutre', c: '--s2', v: rp.map(x => x.neutre), dy: -4 }],
+  { fmt: v => '× ' + fr(v, 2), pasAn: 1 });
+barres('g-ecart', rp.map(x => x.mois), ecarts, { nom: 'écart', fmt: v => pct(v, 1), pasAn: 1 });
+
+// 3. graphe
+(function () {
+  const G = D.graphe, svg = document.getElementById('g-graphe'); svg.innerHTML = '';
+  const W = 940, H = 560, P = 24;
+  const xs = G.noeuds.map(n => n.x), ys = G.noeuds.map(n => n.y);
+  const [x0, x1, y0, y1] = [Math.min(...xs), Math.max(...xs), Math.min(...ys), Math.max(...ys)];
+  const X = x => P + (W - 2 * P) * (x - x0) / (x1 - x0), Y = y => P + (H - 2 * P) * (y - y0) / (y1 - y0);
+  const par = Object.fromEntries(G.noeuds.map(n => [n.id, n]));
+  const coul = s => { const k = G.principaux.indexOf(s); return k < 0 ? 'var(--other)' : `var(--s${k + 1})`; };
+  const noms = ['Logiciels et internet', 'Chimie et pharmacie', 'Instruments et matériel médical'];
+  legende('leg-graphe', G.principaux.map((s, k) => [`--s${k + 1}`, `${noms[k]} (${G.exemples[s].join(', ')})`]).concat([['--other', 'autres secteurs']]));
+  document.getElementById('txt-graphe').textContent = `Les 150 plus gros des ${G.n_dispo} membres utilisables. Taille d'un point : poids dans l'indice. Traits : arêtes de corrélation résiduelle (T-03, 5 plus fortes par entreprise, 12 mois de rendements quotidiens hors marché). Couleur : secteur (T-10, ${G.n_secteurs} secteurs SIC). Les arêtes « même secteur » ne sont pas tracées : le réseau les lit comme la moyenne des autres membres du secteur. Le graphe est reconstruit chaque mois avec les seules données publiées à cette date.`;
+  const gA = el('g', {}, svg);
+  for (const [a, b] of G.aretes) el('line', { x1: X(par[a].x), y1: Y(par[a].y), x2: X(par[b].x), y2: Y(par[b].y), stroke: 'var(--muted)', 'stroke-opacity': .35, 'stroke-width': 1 }, gA);
+  const tri = [...G.noeuds].sort((a, b) => a.w - b.w);
+  for (const n of tri) {
+    const r = 3 + 40 * Math.sqrt(n.w);
+    const c = el('circle', { cx: X(n.x), cy: Y(n.y), r, fill: coul(n.s), stroke: 'var(--surface)', 'stroke-width': 2 }, svg);
+    if (n.w > .012) el('text', { x: X(n.x), y: Y(n.y) - r - 4, 'text-anchor': 'middle', class: 'lbl', style: 'font-size:11px' }, svg).textContent = n.t;
+    const h = el('circle', { cx: X(n.x), cy: Y(n.y), r: Math.max(r, 9), class: 'hit' }, svg);
+    h.addEventListener('pointermove', ev => montrer(ev, `<b>${n.t}</b><br>poids dans l'indice : <b>${pct(n.w, 2)}</b><br>voisins de corrélation affichés : ${n.deg}`));
+    h.addEventListener('pointerleave', cacher);
+  }
+})();
+
+// 4. corrélation
+(function () {
+  const C = D.corr, cols = D.colonnes, n = cols.length, canvas = document.getElementById('g-corr');
+  if (C.length !== n || C.some(row => row.length !== n)) throw new Error('La matrice de corrélation ne correspond pas aux attributs.');
+  canvas.width = n;
+  canvas.height = n;
+  canvas.setAttribute('aria-label', `Matrice de corrélations entre ${n} attributs`);
+  const ctx = canvas.getContext('2d');
+  if (!ctx) throw new Error('Le navigateur ne permet pas de dessiner la matrice de corrélation.');
+  const rgb = hex => [1, 3, 5].map(i => parseInt(css(hex).slice(i, i + 2), 16));
+  const neg = rgb('--neg'), mid = rgb('--mid'), pos = rgb('--pos'), image = ctx.createImageData(n, n);
+  for (let i = 0; i < n; i++) {
+    for (let j = 0; j < n; j++) {
+      const v = C[i][j];
+      if (!Number.isFinite(v)) throw new Error(`Corrélation non finie pour ${cols[i]} × ${cols[j]}.`);
+      const target = v >= 0 ? pos : neg, t = Math.min(1, Math.abs(v)), k = (i * n + j) * 4;
+      for (let channel = 0; channel < 3; channel++) image.data[k + channel] = Math.round(mid[channel] + (target[channel] - mid[channel]) * t);
+      image.data[k + 3] = 255;
+    }
+  }
+  ctx.putImageData(image, 0, 0);
+  canvas.addEventListener('pointermove', ev => {
+    const r = canvas.getBoundingClientRect();
+    const i = Math.min(n - 1, Math.floor((ev.clientY - r.top) * n / r.height));
+    const j = Math.min(n - 1, Math.floor((ev.clientX - r.left) * n / r.width));
+    montrer(ev, `<b>${cols[i]}</b> × <b>${cols[j]}</b><br>corrélation : <b>${fr(C[i][j], 2)}</b>`);
+  });
+  canvas.addEventListener('pointerleave', cacher);
+  document.getElementById('txt-corr').textContent = `Matrice des ${n} attributs exportés par nœud en décembre 2019. Survolez une case pour voir les deux attributs et leur corrélation; les noms sont listés ci-dessous.`;
+  const list = document.getElementById('cols');
+  const title = document.createElement('b');
+  title.textContent = `Attributs de la matrice (${n})`;
+  list.appendChild(title);
+  for (const col of cols) {
+    const item = document.createElement('span');
+    item.textContent = col;
+    list.appendChild(item);
+  }
+})();
+
+// 5. scoreur
+const S = D.scoreur;
+document.getElementById('txt-score').textContent = `Walk-forward complet : un réentraînement par mois de ${S.premier} à décembre 2020 (fenêtre croissante de 36 à 60 mois, mois de stress exclus), puis modèle gelé jusqu'à ${S.dernier}. Notes produites pour ${S.n_mois} mois avec ${S.graines} graines. Avec une seule époque, les notes ne valent rien : on vérifie seulement que tout s'exécute, et que la dispersion entre graines (σ, que le PPO voit) se calcule chaque mois.`;
+lignes('g-sigma', S.sigma_moy.map(x => x.mois), [{ nom: 'σ moyen entre graines', court: 'σ moyen', c: '--s1', v: S.sigma_moy.map(x => x.sigma) }], { fmt: v => fr(v, 2), h: 200, pasAn: 1 });
+
+// 6. trace
+const tr = D.trace;
+barres('g-trace', tr.map(x => x.mois), tr.map(x => x.r), { nom: 'récompense (log excédentaire)', fmt: v => pct(v, 2), toutes: true, extra: i => `<br>portefeuille : ${pct(tr[i].rp)} · S&P : ${pct(tr[i].bench)}<br>frais : ${fr(tr[i].frais * 1e4, 2)} pb · rotation : ${pct(tr[i].rotation, 1)}` });
+document.getElementById('t-trace').innerHTML = '<tr><th>Mois tenu</th><th>Portefeuille</th><th>S&amp;P 500 TR</th><th>Récompense</th><th>Frais (pb)</th><th>Rotation</th><th>Écart actif</th><th>Liquidités</th><th>Lignes</th></tr>' +
+  tr.map(x => `<tr><td>${x.mois}</td><td>${pct(x.rp)}</td><td>${pct(x.bench)}</td><td>${pct(x.r)}</td><td>${fr(x.frais * 1e4, 2)}</td><td>${pct(x.rotation, 1)}</td><td>${pct(x.ecart_actif, 1)}</td><td>${pct(x.c, 2)}</td><td>${x.lignes}</td></tr>`).join('');
+
+// 7. PPO
+const h = D.ppo[0];
+document.getElementById('t-ppo').innerHTML = '<tr><th>Mesure</th><th>Valeur</th><th>Lecture</th></tr>' + [
+  ['Transitions collectées', fr(h.transitions, 0), '16 départs × 4 frères × ≤ 12 mois (chaînes tronquées au stress et à fin 2020)'],
+  ['Récompense moyenne / mois', pct(h.recompense_moy, 3), 'exploration aléatoire autour de l’indice : ≈ 0 attendu'],
+  ['Frais moyens / mois', fr(h.frais_moy * 1e4, 2) + ' pb', 'spread de 2 à 10 pb selon la taille'],
+  ['Rotation moyenne / mois', pct(h.rotation_moy, 1), 'due au bruit d’exploration σ'],
+  ['σ des Δ', fr(h.std_delta, 3), 'valeur initiale e^−1,5'],
+  ['Perte de la politique', fr(h.perte_pi, 4), ''],
+  ['Perte du critique', fr(h.perte_v, 4), 'récompense en points de pourcentage'],
+  ['KL ancienne → nouvelle', fr(h.kl, 4), 'élevée pour une première époque'],
+  ['Part de ratios coupés', pct(h.clip, 1), 'élevée : voir l’alerte']
+].map(r => `<tr><td>${r[0]}</td><td>${r[1]}</td><td style="text-align:left;white-space:normal;color:var(--fg2)">${r[2]}</td></tr>`).join('');
+
+addEventListener('scroll', cacher, { passive: true });
+matchMedia('(prefers-color-scheme: dark)').addEventListener('change', () => location.reload());
+}
+</script>
+</body>
+</html>

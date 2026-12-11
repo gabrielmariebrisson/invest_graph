@@ -1,0 +1,15 @@
+== panneau
+Traceback (most recent call last):
+  File "<string>", line 2, in <module>
+  File "/Users/gabrielmariebrisson/Documents/invest_graphe/scripts/reconstruire_panneau.py", line 19, in etape
+    f()
+  File "/Users/gabrielmariebrisson/Documents/invest_graphe/scripts/reconstruire_panneau.py", line 51, in panneau
+    m = pn.construire(charger_config(), verbose=True)
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/gabrielmariebrisson/Documents/invest_graphe/ig/donnees/panneau.py", line 124, in construire
+    perm_fnspid = _permnos_fnspid()
+                  ^^^^^^^^^^^^^^^^^
+  File "/Users/gabrielmariebrisson/Documents/invest_graphe/ig/donnees/panneau.py", line 107, in _permnos_fnspid
+    return {"F:" + s_: int(p_) for s_, p_ in zip(d["symbole"], d["permno"])}
+                       ^^^^^^^
+ValueError: invalid literal for int() with base 10: '35906A10'

@@ -20,14 +20,7 @@ __pycache__/
 *.npz
 *.parquet
 *.lbdb
-# résultats : seuls les journaux de vérification textuels sont suivis
-resultats/*
-!resultats/verification/
-resultats/verification/*
-!resultats/verification/catalogue_erreurs.md
-!resultats/verification/verification_manuelle.csv
-!resultats/verification/precisions_ff49_a_tester.md
-!resultats/journal_test.jsonl
+
 # état de l'art : notes seulement (PDF et dépôts de code des articles exclus)
 etat_art/**
 !etat_art/**/
@@ -35,9 +28,3 @@ etat_art/**
 etat_art/code_papier/
 # réglages personnels de Claude Code
 .claude/settings.local.json
-/donnees/brut/sp500/composants.csv
-/donnees/brut/sp500/composants_maj.csv
-resultats/verification/.contrats_essais.json
-resultats/verification/tableau_partage.jsonl
-resultats/verification/tableaux/
-resultats/verification/tache_courante.json

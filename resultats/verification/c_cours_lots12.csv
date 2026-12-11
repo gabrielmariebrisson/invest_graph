@@ -1,0 +1,414 @@
+date,noeud,mois,source_cours,donnee,valeur_panneau,valeur_source,source,verdict,cause
+2009-12-31,RRD,2009-12,T,cours,22.27,,donnees/brut/prix_tiingo/RRD.parquet 2009-12-31,juste,pas de cours 13F ; cours recoupé par la capitalisation SEC (écart < 5 %)
+2009-12-31,RRD,2009-12,T,cap,4.580938752,4.572031,companyfacts CIK29669 + donnees/brut/prix_tiingo/RRD.parquet,juste,
+2009-12-31,JEF,2009-12,Y,cours,23.790000513918546,23.790000915527344,"donnees/derive/cours_13f.parquet cusip 52728810,47233W10",juste,
+2009-12-31,JEF,2009-12,Y,cap,5.797528064,5.784066869249104,companyfacts CIK96223 + donnees/brut/prix_1999/*.parquet,juste,
+2009-12-31,HBAN,2009-12,Y,cours,3.6500000953674316,3.6500000953674316,donnees/derive/cours_13f.parquet cusip 44615010,juste,
+2009-12-31,HBAN,2009-12,Y,cap,2.609932544,,companyfacts CIK 49196.0,indéterminé,aucun nombre d'actions SEC (dei/bilan) avant la date
+2009-12-31,GPC,2009-12,Y,cours,37.959999084472656,37.959999084472656,donnees/derive/cours_13f.parquet cusip 37246010,juste,
+2009-12-31,GPC,2009-12,Y,cap,6.055796736,6.05659965772564,companyfacts CIK40987 + donnees/brut/prix_1999/*.parquet,juste,
+2009-12-31,XRX,2009-12,Y,cours,8.459999957084657,8.460000038146973,"donnees/derive/cours_13f.parquet cusip 98412110,98412160,98421M10",juste,
+2009-12-31,XRX,2009-12,Y,cap,7.353719808,,companyfacts CIK 1770450.0,indéterminé,aucun nombre d'actions SEC (dei/bilan) avant la date
+2009-12-31,EQR,2009-12,Y,cours,33.779998779296875,,donnees/brut/prix_1999/*.parquet 2009-12-31,juste,pas de cours 13F ; cours recoupé par la capitalisation SEC (écart < 5 %)
+2009-12-31,EQR,2009-12,Y,cap,9.328149504,9.32814942148996,companyfacts CIK906107 + donnees/brut/prix_1999/*.parquet,juste,
+2009-12-31,OMC,2009-12,Y,cours,39.150001525878906,39.150001525878906,donnees/derive/cours_13f.parquet cusip 68191910,juste,
+2009-12-31,OMC,2009-12,Y,cap,12.166529024,12.185124774917602,companyfacts CIK29989 + donnees/brut/prix_1999/*.parquet,juste,
+2009-12-31,NVDA,2009-12,Y,cours,18.68000030517578,18.68000030517578,donnees/derive/cours_13f.parquet cusip 67066G10,juste,
+2009-12-31,NVDA,2009-12,Y,cap,10.23290368,10.36553216934204,companyfacts CIK1045810 + donnees/brut/prix_1999/*.parquet,juste,
+2009-12-31,CAH,2009-12,Y,cours,32.2400016784668,32.2400016784668,donnees/derive/cours_13f.parquet cusip 14149Y10,juste,
+2009-12-31,CAH,2009-12,Y,cap,11.6260352,11.693336026694046,companyfacts CIK721371 + donnees/brut/prix_1999/*.parquet,juste,
+2009-12-31,TRV,2009-12,Y,cours,49.86000061035156,49.86000061035156,"donnees/derive/cours_13f.parquet cusip 79286010,89417E10",juste,
+2009-12-31,TRV,2009-12,Y,cap,28.298641408,27.318294334411622,companyfacts CIK86312 + donnees/brut/prix_1999/*.parquet,juste,
+2009-12-31,AEP,2009-12,Y,cours,34.790000915527344,34.790000915527344,donnees/derive/cours_13f.parquet cusip 02553710,juste,
+2009-12-31,AEP,2009-12,Y,cap,16.587558912,16.617738434659387,companyfacts CIK4904 + donnees/brut/prix_1999/*.parquet,juste,
+2009-12-31,NKE,2009-12,Y,cours,66.06999969482422,66.06999969482422,donnees/derive/cours_13f.parquet cusip 65410610,juste,
+2009-12-31,NKE,2009-12,Y,cap,25.808990208,25.880247206159744,companyfacts CIK320187 + donnees/brut/prix_1999/*.parquet,juste,
+2009-12-31,DHR,2009-12,Y,cours,75.19999681723021,75.19999694824219,donnees/derive/cours_13f.parquet cusip 23585110,juste,
+2009-12-31,DHR,2009-12,Y,cap,24.151527424,24.1568602239834,companyfacts CIK313616 + donnees/brut/prix_1999/*.parquet,juste,
+2010-12-31,CCE,2010-12,K,cours,25.03,,donnees/derive/prix_kaggle.parquet 2010-12-31,juste,pas de cours 13F ; cours recoupé par la capitalisation SEC (écart < 5 %)
+2010-12-31,CCE,2010-12,K,cap,8.479830528,8.47983037513,companyfacts CIK1491675 + donnees/derive/prix_kaggle.parquet,juste,
+2010-12-31,DOW-201708,2010-12,K,cours,34.14,,donnees/derive/prix_kaggle.parquet 2010-12-31,juste,pas de cours 13F ; cours recoupé par la capitalisation SEC (écart < 5 %)
+2010-12-31,DOW-201708,2010-12,K,cap,39.068381184,39.62684301096,companyfacts CIK29915 + donnees/derive/prix_kaggle.parquet,juste,
+2010-12-31,CERN,2010-12,T,cours,94.74,,donnees/brut/prix_tiingo/CERN.parquet 2010-12-31,juste,pas de cours 13F ; cours recoupé par la capitalisation SEC (écart < 5 %)
+2010-12-31,CERN,2010-12,T,cap,7.814344704,7.849445944739999,companyfacts CIK804753 + donnees/brut/prix_tiingo/CERN.parquet,juste,
+2010-12-31,SJM,2010-12,Y,cours,65.6500015258789,65.6500015258789,donnees/derive/cours_13f.parquet cusip 83269640,juste,
+2010-12-31,SJM,2010-12,Y,cap,7.845503488,7.847107196237435,companyfacts CIK91419 + donnees/brut/prix_1999/*.parquet,juste,
+2010-12-31,OKE,2010-12,Y,cours,55.47000028762818,55.470001220703125,donnees/derive/cours_13f.parquet cusip 68268010,juste,
+2010-12-31,OKE,2010-12,Y,cap,5.903062016,5.905720138492886,companyfacts CIK1039684 + donnees/brut/prix_1999/*.parquet,juste,
+2010-12-31,FLS,2010-12,Y,cours,119.22000503540039,119.22000122070312,donnees/derive/cours_13f.parquet cusip 34354P10,juste,
+2010-12-31,FLS,2010-12,Y,cap,6.668928512,6.656202740672733,companyfacts CIK30625 + donnees/brut/prix_1999/*.parquet,juste,
+2010-12-31,JEC,2010-12,Y,cours,45.85000185344696,45.849998474121094,"donnees/derive/cours_13f.parquet cusip 46981410,46982L10",juste,
+2010-12-31,JEC,2010-12,Y,cap,5.76476672,5.7729312304157885,companyfacts CIK52988 + donnees/brut/prix_1999/*.parquet,juste,
+2010-12-31,DTE,2010-12,Y,cours,45.320000648498535,45.31999969482422,donnees/derive/cours_13f.parquet cusip 23333110,juste,
+2010-12-31,DTE,2010-12,Y,cap,7.64965376,7.664394287552295,companyfacts CIK936340 + donnees/brut/prix_1999/*.parquet,juste,
+2010-12-31,NWL,2010-12,Y,cours,18.18000030517578,18.18000030517578,donnees/derive/cours_13f.parquet cusip 65122910,juste,
+2010-12-31,NWL,2010-12,Y,cap,5.059493888,5.277654088592529,companyfacts CIK814453 + donnees/brut/prix_1999/*.parquet,juste,
+2010-12-31,BXP,2010-12,Y,cours,86.0999984741211,86.0999984741211,donnees/derive/cours_13f.parquet cusip 10112110,juste,
+2010-12-31,BXP,2010-12,Y,cap,12.061073408,12.063115968115394,companyfacts CIK1037540 + donnees/brut/prix_1999/*.parquet,juste,
+2010-12-31,DOV,2010-12,Y,cours,58.45000003833771,58.45000076293945,donnees/derive/cours_13f.parquet cusip 26000310,juste,
+2010-12-31,DOV,2010-12,Y,cap,10.910334976,10.917876500811103,companyfacts CIK29905 + donnees/brut/prix_1999/*.parquet,juste,
+2010-12-31,EQR,2010-12,Y,cours,51.95000076293945,,donnees/brut/prix_1999/*.parquet 2010-12-31,juste,pas de cours 13F ; cours recoupé par la capitalisation SEC (écart < 5 %)
+2010-12-31,EQR,2010-12,Y,cap,14.752299008,14.752299485052765,companyfacts CIK906107 + donnees/brut/prix_1999/*.parquet,juste,
+2010-12-31,SYK,2010-12,Y,cours,53.70000076293945,53.70000076293945,donnees/derive/cours_13f.parquet cusip 86366710,juste,
+2010-12-31,SYK,2010-12,Y,cap,21.315678208,21.318900302886963,companyfacts CIK310764 + donnees/brut/prix_1999/*.parquet,juste,
+2010-12-31,MS,2010-12,Y,cours,27.209999084472656,27.209999084472656,donnees/derive/cours_13f.parquet cusip 61744644,juste,
+2010-12-31,MS,2010-12,Y,cap,38.011527168,41.165392587289375,companyfacts CIK895421 + donnees/brut/prix_1999/*.parquet,indéterminé,"écart 5-15 % source/panneau=1.08 (dei_somme, dépôt 2010-11-08, splits entre=1)"
+2010-12-31,PCG,2010-12,Y,cours,47.84000015258789,47.84000015258789,donnees/derive/cours_13f.parquet cusip 69331C10,juste,
+2010-12-31,PCG,2010-12,Y,cap,18.693576704,18.73082472918283,companyfacts CIK1004980 + donnees/brut/prix_1999/*.parquet,juste,
+2010-12-31,LMT,2010-12,Y,cours,69.91000366210938,69.91000366210938,donnees/derive/cours_13f.parquet cusip 53983010,juste,
+2010-12-31,LMT,2010-12,Y,cap,25.342236672,25.176578042469604,companyfacts CIK936468 + donnees/brut/prix_1999/*.parquet,juste,
+2012-12-31,JCP,2012-12,F,cours,19.709999084472656,,donnees/derive/prix_fnspid.parquet 2012-12-31,juste,pas de cours 13F ; cours recoupé par la capitalisation SEC (écart < 5 %)
+2012-12-31,JCP,2012-12,F,cap,4.318125568,4.321315319735366,companyfacts CIK1166126 + donnees/derive/prix_fnspid.parquet,juste,
+2012-12-31,DO,2012-12,F,cours,67.95999908447266,,donnees/derive/prix_fnspid.parquet 2012-12-31,juste,pas de cours 13F ; cours recoupé par la capitalisation SEC (écart < 5 %)
+2012-12-31,DO,2012-12,F,cap,9.44847872,9.448500283993942,companyfacts CIK949039 + donnees/derive/prix_fnspid.parquet,juste,
+2012-12-31,CA,2012-12,K,cours,21.98,,donnees/derive/prix_kaggle.parquet 2012-12-31,juste,pas de cours 13F ; cours recoupé par la capitalisation SEC (écart < 5 %)
+2012-12-31,CA,2012-12,K,cap,10.066839552,10.095135755180001,companyfacts CIK356028 + donnees/derive/prix_kaggle.parquet,juste,
+2012-12-31,MWV-201507,2012-12,T,cours,31.87,,donnees/brut/prix_tiingo/MWV.parquet 2012-12-31,juste,pas de cours 13F ; cours recoupé par la capitalisation SEC (écart < 5 %)
+2012-12-31,MWV-201507,2012-12,T,cap,5.532950528,5.56904309256,companyfacts CIK1159297 + donnees/brut/prix_tiingo/MWV.parquet,juste,
+2012-12-31,TGNA,2012-12,T,cours,18.01,,donnees/brut/prix_tiingo/TGNA.parquet 2012-12-31,juste,pas de cours 13F ; cours recoupé par la capitalisation SEC (écart < 5 %)
+2012-12-31,TGNA,2012-12,T,cap,4.167892224,4.13846631936,companyfacts CIK39899 + donnees/brut/prix_tiingo/TGNA.parquet,juste,
+2012-12-31,PX,2012-12,T,cours,109.45,,donnees/brut/prix_tiingo/PX.parquet 2012-12-31,juste,pas de cours 13F ; cours recoupé par la capitalisation SEC (écart < 5 %)
+2012-12-31,PX,2012-12,T,cap,32.634925056,32.674110360650005,companyfacts CIK884905 + donnees/brut/prix_tiingo/PX.parquet,juste,
+2012-12-31,TER,2012-12,Y,cours,16.889999389648438,16.889999389648438,donnees/derive/cours_13f.parquet cusip 88077010,juste,
+2012-12-31,TER,2012-12,Y,cap,3.1684288,3.169425275466919,companyfacts CIK97210 + donnees/brut/prix/*.parquet,juste,
+2012-12-31,FSLR,2012-12,Y,cours,30.860000610351562,30.855600357055664,donnees/derive/cours_13f.parquet cusip 33643310,juste,
+2012-12-31,FSLR,2012-12,Y,cap,2.68546816,2.685481907533676,companyfacts CIK1274494 + donnees/brut/prix/*.parquet,juste,
+2012-12-31,CBRE,2012-12,Y,cours,19.899999618530273,19.899999618530273,"donnees/derive/cours_13f.parquet cusip 12497T10,12504L10",juste,
+2012-12-31,CBRE,2012-12,Y,cap,6.531557888,6.55030763503497,companyfacts CIK1138118 + donnees/brut/prix/*.parquet,juste,
+2012-12-31,AN,2012-12,Y,cours,39.70000076293945,39.70000076293945,donnees/derive/cours_13f.parquet cusip 05329W10,juste,
+2012-12-31,AN,2012-12,Y,cap,4.79171072,4.831490092849731,companyfacts CIK350698 + donnees/brut/prix/*.parquet,juste,
+2012-12-31,HAS,2012-12,Y,cours,35.900001525878906,35.900001525878906,donnees/derive/cours_13f.parquet cusip 41805610,juste,
+2012-12-31,HAS,2012-12,Y,cap,4.681324544,4.664363953552208,companyfacts CIK46080 + donnees/brut/prix/*.parquet,juste,
+2012-12-31,PFG,2012-12,Y,cours,28.520000457763672,28.520000457763672,donnees/derive/cours_13f.parquet cusip 74251V10,juste,
+2012-12-31,PFG,2012-12,Y,cap,8.416794112,8.373472134399414,companyfacts CIK1126328 + donnees/brut/prix/*.parquet,juste,
+2012-12-31,SWK,2012-12,Y,cours,73.97000122070312,73.97000122070312,"donnees/derive/cours_13f.parquet cusip 85461610,85450210",juste,
+2012-12-31,SWK,2012-12,Y,cap,12.436724736,12.485068744967071,companyfacts CIK93556 + donnees/brut/prix/*.parquet,juste,
+2012-12-31,CF,2012-12,Y,cours,203.1599998474121,203.16000366210938,donnees/derive/cours_13f.parquet cusip 12526910,juste,
+2012-12-31,CF,2012-12,Y,cap,12.737522688,12.772787632686711,companyfacts CIK1324404 + donnees/brut/prix/*.parquet,juste,
+2012-12-31,PLD,2012-12,Y,cours,36.4900016784668,36.4900016784668,donnees/derive/cours_13f.parquet cusip 74340W10,juste,
+2012-12-31,PLD,2012-12,Y,cap,16.818131968,16.81813230360031,companyfacts CIK1045609 + donnees/brut/prix/*.parquet,juste,
+2012-12-31,M,2012-12,Y,cours,39.02000045776367,39.02000045776367,"donnees/derive/cours_13f.parquet cusip 31410H10,55616P10",juste,
+2012-12-31,M,2012-12,Y,cap,15.70640896,15.423662755382912,companyfacts CIK794367 + donnees/brut/prix/*.parquet,juste,
+2012-12-31,WFC,2012-12,Y,cours,34.18000030517578,34.18000030517578,donnees/derive/cours_13f.parquet cusip 94974610,juste,
+2012-12-31,WFC,2012-12,Y,cap,180.5451264,179.93286529058875,companyfacts CIK72971 + donnees/brut/prix/*.parquet,juste,
+2012-12-31,TXN,2012-12,Y,cours,30.889999389648438,30.889999389648438,donnees/derive/cours_13f.parquet cusip 88250810,juste,
+2012-12-31,TXN,2012-12,Y,cap,34.62160384,34.62160336811615,companyfacts CIK97476 + donnees/brut/prix/*.parquet,juste,
+2012-12-31,OXY,2012-12,Y,cours,76.61000175823801,76.61000061035156,donnees/derive/cours_13f.parquet cusip 67459910,juste,
+2012-12-31,OXY,2012-12,Y,cap,62.050041856,62.06819076959614,companyfacts CIK797468 + donnees/brut/prix/*.parquet,juste,
+2012-12-31,EOG,2012-12,Y,cours,120.79000091552734,120.79000091552734,donnees/derive/cours_13f.parquet cusip 26875P10,juste,
+2012-12-31,EOG,2012-12,Y,cap,32.616200192,32.71971611720896,companyfacts CIK821189 + donnees/brut/prix/*.parquet,juste,
+2014-12-31,POM-201603,2014-12,K,cours,26.93,,donnees/derive/prix_kaggle.parquet 2014-12-31,juste,pas de cours 13F ; cours recoupé par la capitalisation SEC (écart < 5 %)
+2014-12-31,POM-201603,2014-12,K,cap,6.783858176,6.7838584184399995,companyfacts CIK1135971 + donnees/derive/prix_kaggle.parquet,juste,
+2014-12-31,SE-201702,2014-12,K,cours,36.3,,donnees/derive/prix_kaggle.parquet 2014-12-31,juste,pas de cours 13F ; cours recoupé par la capitalisation SEC (écart < 5 %)
+2014-12-31,SE-201702,2014-12,K,cap,24.35730432,24.357309909899996,companyfacts CIK1373835 + donnees/derive/prix_kaggle.parquet,juste,
+2014-12-31,DD-201708,2014-12,K,cours,73.94,45.60997186635231,"donnees/derive/cours_13f.parquet cusip 26054310,26614N10",juste,"13F CUSIP ambigu (deux CUSIP DD) ; 73.94 = clôture DD 31/12/2014, cap SEC concordante"
+2014-12-31,DD-201708,2014-12,K,cap,67.163803648,66.98572118,companyfacts CIK30554 + donnees/derive/prix_kaggle.parquet,juste,
+2014-12-31,ETFC,2014-12,T,cours,24.255,,donnees/brut/prix_tiingo/ETFC.parquet 2014-12-31,juste,pas de cours 13F ; cours recoupé par la capitalisation SEC (écart < 5 %)
+2014-12-31,ETFC,2014-12,T,cap,7.005159424,7.00515359082,companyfacts CIK1015780 + donnees/brut/prix_tiingo/ETFC.parquet,juste,
+2014-12-31,LLL,2014-12,T,cours,126.21,,donnees/brut/prix_tiingo/LLL.parquet 2014-12-31,indéterminé,pas de cours 13F à cette date (cours source lu seul)
+2014-12-31,LLL,2014-12,T,cap,10.883340288,,companyfacts CIK 1039101.0,indéterminé,aucun nombre d'actions SEC (dei/bilan) avant la date
+2014-12-31,LVLT-201710,2014-12,T,cours,49.38,,donnees/brut/prix_tiingo/LVLT.parquet 2014-12-31,juste,pas de cours 13F ; cours recoupé par la capitalisation SEC (écart < 5 %)
+2014-12-31,LVLT-201710,2014-12,T,cap,11.770944512,11.77094456244,companyfacts CIK794323 + donnees/brut/prix_tiingo/LVLT.parquet,juste,
+2014-12-31,STJ-201701,2014-12,T,cours,65.03,,donnees/brut/prix_tiingo/STJ.parquet 2014-12-31,juste,pas de cours 13F ; cours recoupé par la capitalisation SEC (écart < 5 %)
+2014-12-31,STJ-201701,2014-12,T,cap,18.513586176,18.56956972682,companyfacts CIK203077 + donnees/brut/prix_tiingo/STJ.parquet,juste,
+2014-12-31,TWC-201605,2014-12,T,cours,152.06,,donnees/brut/prix_tiingo/TWC.parquet 2014-12-31,juste,pas de cours 13F ; cours recoupé par la capitalisation SEC (écart < 5 %)
+2014-12-31,TWC-201605,2014-12,T,cap,42.61070848,42.637624,companyfacts CIK1377013 + donnees/brut/prix_tiingo/TWC.parquet,juste,
+2014-12-31,DHI,2014-12,Y,cours,25.290000915527344,25.289776947621334,donnees/derive/cours_13f.parquet cusip 23331A10,juste,
+2014-12-31,DHI,2014-12,Y,cap,9.217497088,9.220397825049087,companyfacts CIK882184 + donnees/brut/prix/*.parquet,juste,
+2014-12-31,MCHP,2014-12,Y,cours,45.11000061035156,45.109995473927434,donnees/derive/cours_13f.parquet cusip 59501710,juste,
+2014-12-31,MCHP,2014-12,Y,cap,9.065396224,9.065416828587754,companyfacts CIK827054 + donnees/brut/prix/*.parquet,juste,
+2014-12-31,HP,2014-12,Y,cours,67.41999816894531,67.41978127628892,donnees/derive/cours_13f.parquet cusip 42345210,juste,
+2014-12-31,HP,2014-12,Y,cap,7.296664064,7.297020389100769,companyfacts CIK46765 + donnees/brut/prix/*.parquet,juste,
+2014-12-31,KIM,2014-12,Y,cours,25.139999389648438,25.139999671690838,donnees/derive/cours_13f.parquet cusip 49446R10,juste,
+2014-12-31,KIM,2014-12,Y,cap,10.341042176,10.34104237347908,companyfacts CIK879101 + donnees/brut/prix/*.parquet,juste,
+2014-12-31,IFF,2014-12,Y,cours,101.36000061035156,101.3600064470481,donnees/derive/cours_13f.parquet cusip 45950610,juste,
+2014-12-31,IFF,2014-12,Y,cap,8.226479104,8.221663699987747,companyfacts CIK51253 + donnees/brut/prix/*.parquet,juste,
+2014-12-31,UHS,2014-12,Y,cours,111.26000213623047,111.25983020645997,donnees/derive/cours_13f.parquet cusip 91390310,juste,
+2014-12-31,UHS,2014-12,Y,cap,10.221568,,companyfacts CIK 352915.0,indéterminé,aucun nombre d'actions SEC (dei/bilan) avant la date
+2014-12-31,EW,2014-12,Y,cours,127.37999725341797,127.37963818235065,donnees/derive/cours_13f.parquet cusip 28176E10,juste,
+2014-12-31,EW,2014-12,Y,cap,13.5064832,13.61692170639038,companyfacts CIK1099800 + donnees/brut/prix/*.parquet,juste,
+2014-12-31,WM,2014-12,Y,cours,51.31999969482422,51.31971173608637,donnees/derive/cours_13f.parquet cusip 94106L10,juste,
+2014-12-31,WM,2014-12,Y,cap,23.935750144,23.500504194613608,companyfacts CIK823768 + donnees/brut/prix/*.parquet,juste,
+2014-12-31,MCO,2014-12,Y,cours,95.80999755859375,95.80990377134376,"donnees/derive/cours_13f.parquet cusip 26483B10,61536910",juste,
+2014-12-31,MCO,2014-12,Y,cap,20.235071488,19.985965490722656,companyfacts CIK1059556 + donnees/brut/prix/*.parquet,juste,
+2014-12-31,BBT,2014-12,Y,cours,38.88999938964844,38.889948122735774,"donnees/derive/cours_13f.parquet cusip 05493710,08468010,89832Q10",juste,
+2014-12-31,BBT,2014-12,Y,cap,27.984621568,28.01238878036499,companyfacts CIK92230 + donnees/brut/prix/*.parquet,juste,
+2014-12-31,FITB,2014-12,Y,cours,20.3799991607666,20.37495905213433,donnees/derive/cours_13f.parquet cusip 31677310,juste,
+2014-12-31,FITB,2014-12,Y,cap,17.002258432,17.002256760719554,companyfacts CIK35527 + donnees/brut/prix/*.parquet,juste,
+2014-12-31,ZTS,2014-12,Y,cours,43.029998779296875,43.029992497397785,donnees/derive/cours_13f.parquet cusip 98978V10,juste,
+2014-12-31,ZTS,2014-12,Y,cap,21.566334976,21.56645018706885,companyfacts CIK1555280 + donnees/brut/prix/*.parquet,juste,
+2014-12-31,NEE,2014-12,Y,cours,106.29000091552734,106.28999154895567,"donnees/derive/cours_13f.parquet cusip 65339F10,30257110",juste,
+2014-12-31,NEE,2014-12,Y,cap,46.380384256,46.393704704351485,companyfacts CIK753308 + donnees/brut/prix/*.parquet,juste,
+2014-12-31,DE,2014-12,Y,cours,88.47000122070312,88.46989820377343,donnees/derive/cours_13f.parquet cusip 24419910,juste,
+2014-12-31,DE,2014-12,Y,cap,31.709417472,30.45983250616272,companyfacts CIK315189 + donnees/brut/prix/*.parquet,juste,
+2014-12-31,MRK,2014-12,Y,cours,56.78999917602539,56.789999999999985,"donnees/derive/cours_13f.parquet cusip 58933110,58933Y10",juste,
+2014-12-31,MRK,2014-12,Y,cap,163.818242048,161.90109639004274,companyfacts CIK310158 + donnees/brut/prix/*.parquet,juste,
+2014-12-31,GIS,2014-12,Y,cours,53.33000183105469,53.329913070647265,donnees/derive/cours_13f.parquet cusip 37033410,juste,
+2014-12-31,GIS,2014-12,Y,cap,32.197881856,32.19786525320503,companyfacts CIK40704 + donnees/brut/prix/*.parquet,juste,
+2014-12-31,CTSH,2014-12,Y,cours,52.65999984741211,52.66000082459719,donnees/derive/cours_13f.parquet cusip 19244610,juste,
+2014-12-31,CTSH,2014-12,Y,cap,32.065253376,32.065253167087555,companyfacts CIK1058290 + donnees/brut/prix/*.parquet,juste,
+2016-12-30,DOW-201708,2016-12,K,cours,57.22,,donnees/derive/prix_kaggle.parquet 2016-12-30,juste,pas de cours 13F ; cours recoupé par la capitalisation SEC (écart < 5 %)
+2016-12-30,DOW-201708,2016-12,K,cap,63.908470784,64.16541114982,companyfacts CIK29915 + donnees/derive/prix_kaggle.parquet,juste,
+2016-12-30,LEG,2016-12,T,cours,48.88,,donnees/brut/prix_tiingo/LEG.parquet 2016-12-30,juste,pas de cours 13F ; cours recoupé par la capitalisation SEC (écart < 5 %)
+2016-12-30,LEG,2016-12,T,cap,6.533887488,6.5342933084000006,companyfacts CIK58492 + donnees/brut/prix_tiingo/LEG.parquet,juste,
+2016-12-30,IPG,2016-12,T,cours,23.41,,donnees/brut/prix_tiingo/IPG.parquet 2016-12-30,juste,pas de cours 13F ; cours recoupé par la capitalisation SEC (écart < 5 %)
+2016-12-30,IPG,2016-12,T,cap,9.380574208,9.438912,companyfacts CIK51644 + donnees/brut/prix_tiingo/IPG.parquet,juste,
+2016-12-30,TGNA,2016-12,T,cours,21.389999,,donnees/brut/prix_tiingo/TGNA.parquet 2016-12-30,juste,pas de cours 13F ; cours recoupé par la capitalisation SEC (écart < 5 %)
+2016-12-30,TGNA,2016-12,T,cap,4.58436864,4.586368955873488,companyfacts CIK39899 + donnees/brut/prix_tiingo/TGNA.parquet,juste,
+2016-12-30,K,2016-12,T,cours,73.71,,donnees/brut/prix_tiingo/K.parquet 2016-12-30,juste,pas de cours 13F ; cours recoupé par la capitalisation SEC (écart < 5 %)
+2016-12-30,K,2016-12,T,cap,25.817591808,25.865219712149997,companyfacts CIK55067 + donnees/brut/prix_tiingo/K.parquet,juste,
+2016-12-30,AET,2016-12,T,cours,124.01,,donnees/brut/prix_tiingo/AET.parquet 2016-12-30,juste,pas de cours 13F ; cours recoupé par la capitalisation SEC (écart < 5 %)
+2016-12-30,AET,2016-12,T,cap,43.502706688,43.515109,companyfacts CIK1122304 + donnees/brut/prix_tiingo/AET.parquet,juste,
+2016-12-30,UDR,2016-12,Y,cours,36.47999954223633,,donnees/brut/prix/*.parquet 2016-12-30,juste,pas de cours 13F ; cours recoupé par la capitalisation SEC (écart < 5 %)
+2016-12-30,UDR,2016-12,Y,cap,9.74826496,9.748265222955391,companyfacts CIK74208 + donnees/brut/prix/*.parquet,juste,
+2016-12-30,DRI,2016-12,Y,cours,72.72000122070312,,donnees/brut/prix/*.parquet 2016-12-30,juste,pas de cours 13F ; cours recoupé par la capitalisation SEC (écart < 5 %)
+2016-12-30,DRI,2016-12,Y,cap,9.178427392,9.177264154052734,companyfacts CIK940944 + donnees/brut/prix/*.parquet,juste,
+2016-12-30,SIG,2016-12,Y,cours,94.26000213623047,,donnees/brut/prix/*.parquet 2016-12-30,indéterminé,pas de cours 13F à cette date (cours source lu seul)
+2016-12-30,SIG,2016-12,Y,cap,7.125584896,6.560496148681641,companyfacts CIK832988 + donnees/brut/prix/*.parquet,indéterminé,"écart 5-15 % source/panneau=0.92 (bilan_somme, dépôt 2016-11-29, splits entre=1)"
+2016-12-30,CTAS,2016-12,Y,cours,115.55999755859375,,donnees/brut/prix/*.parquet 2016-12-30,juste,pas de cours 13F ; cours recoupé par la capitalisation SEC (écart < 5 %)
+2016-12-30,CTAS,2016-12,Y,cap,12.126403584,12.126363573369446,companyfacts CIK723254 + donnees/brut/prix/*.parquet,juste,
+2016-12-30,NI,2016-12,Y,cours,22.139999389648438,,donnees/brut/prix/*.parquet 2016-12-30,juste,pas de cours 13F ; cours recoupé par la capitalisation SEC (écart < 5 %)
+2016-12-30,NI,2016-12,Y,cap,7.133175808,7.141573626522369,companyfacts CIK1111711 + donnees/brut/prix/*.parquet,juste,
+2016-12-30,EXPE,2016-12,Y,cours,113.27999877929688,,donnees/brut/prix/*.parquet 2016-12-30,indéterminé,pas de cours 13F à cette date (cours source lu seul)
+2016-12-30,EXPE,2016-12,Y,cap,15.536918528,,companyfacts CIK 1324424.0,indéterminé,aucun nombre d'actions SEC (dei/bilan) avant la date
+2016-12-30,ZTS,2016-12,Y,cours,53.529998779296875,,donnees/brut/prix/*.parquet 2016-12-30,juste,pas de cours 13F ; cours recoupé par la capitalisation SEC (écart < 5 %)
+2016-12-30,ZTS,2016-12,Y,cap,26.499704832,26.456708350078735,companyfacts CIK1555280 + donnees/brut/prix/*.parquet,juste,
+2016-12-30,DLR,2016-12,Y,cours,98.26000213623047,,donnees/brut/prix/*.parquet 2016-12-30,juste,pas de cours 13F ; cours recoupé par la capitalisation SEC (écart < 5 %)
+2016-12-30,DLR,2016-12,Y,cap,15.61614848,15.616148788364296,companyfacts CIK1297996 + donnees/brut/prix/*.parquet,juste,
+2016-12-30,VNO,2016-12,Y,cours,104.36999692535402,,donnees/brut/prix/*.parquet 2016-12-30,juste,pas de cours 13F ; cours recoupé par la capitalisation SEC (écart < 5 %)
+2016-12-30,VNO,2016-12,Y,cap,19.725328384,19.72532762148964,companyfacts CIK899689 + donnees/brut/prix/*.parquet,juste,
+2016-12-30,PAYX,2016-12,Y,cours,60.880001068115234,,donnees/brut/prix/*.parquet 2016-12-30,juste,pas de cours 13F ; cours recoupé par la capitalisation SEC (écart < 5 %)
+2016-12-30,PAYX,2016-12,Y,cap,22.017312768,21.846373181685866,companyfacts CIK723531 + donnees/brut/prix/*.parquet,juste,
+2016-12-30,PH,2016-12,Y,cours,140.0,,donnees/brut/prix/*.parquet 2016-12-30,juste,pas de cours 13F ; cours recoupé par la capitalisation SEC (écart < 5 %)
+2016-12-30,PH,2016-12,Y,cap,18.72807936,18.67578664,companyfacts CIK76334 + donnees/brut/prix/*.parquet,juste,
+2016-12-30,BLL,2016-12,Y,cours,75.06999969482422,,donnees/brut/prix/*.parquet 2016-12-30,juste,pas de cours 13F ; cours recoupé par la capitalisation SEC (écart < 5 %)
+2016-12-30,BLL,2016-12,Y,cap,13.079370752,13.12267443052349,companyfacts CIK9389 + donnees/brut/prix/*.parquet,juste,
+2016-12-30,LB,2016-12,Y,cours,65.84000261688233,,donnees/brut/prix/*.parquet 2016-12-30,juste,pas de cours 13F ; cours recoupé par la capitalisation SEC (écart < 5 %)
+2016-12-30,LB,2016-12,Y,cap,18.828396544,18.827334768232845,companyfacts CIK701985 + donnees/brut/prix/*.parquet,juste,
+2016-12-30,DG,2016-12,Y,cours,74.06999969482422,,donnees/brut/prix/*.parquet 2016-12-30,juste,pas de cours 13F ; cours recoupé par la capitalisation SEC (écart < 5 %)
+2016-12-30,DG,2016-12,Y,cap,20.868777984,21.235424492507935,companyfacts CIK29534 + donnees/brut/prix/*.parquet,juste,
+2016-12-30,EQR,2016-12,Y,cours,64.36000061035156,,donnees/brut/prix/*.parquet 2016-12-30,juste,pas de cours 13F ; cours recoupé par la capitalisation SEC (écart < 5 %)
+2016-12-30,EQR,2016-12,Y,cap,23.533688832,23.533688926579362,companyfacts CIK906107 + donnees/brut/prix/*.parquet,juste,
+2016-12-30,SYMC,2016-12,Y,cours,23.889999389648438,,donnees/brut/prix/*.parquet 2016-12-30,juste,pas de cours 13F ; cours recoupé par la capitalisation SEC (écart < 5 %)
+2016-12-30,SYMC,2016-12,Y,cap,14.891783168,14.891783339538573,companyfacts CIK849399 + donnees/brut/prix/*.parquet,juste,
+2016-12-30,BK,2016-12,Y,cours,47.380001068115234,,donnees/brut/prix/*.parquet 2016-12-30,juste,pas de cours 13F ; cours recoupé par la capitalisation SEC (écart < 5 %)
+2016-12-30,BK,2016-12,Y,cap,50.586394624,50.096610232337355,companyfacts CIK1390777 + donnees/brut/prix/*.parquet,juste,
+2016-12-30,ABBV,2016-12,Y,cours,62.619998931884766,,donnees/brut/prix/*.parquet 2016-12-30,juste,pas de cours 13F ; cours recoupé par la capitalisation SEC (écart < 5 %)
+2016-12-30,ABBV,2016-12,Y,cap,101.97929984,101.76369839564698,companyfacts CIK1551152 + donnees/brut/prix/*.parquet,juste,
+2016-12-30,UNP,2016-12,Y,cours,103.68000030517578,,donnees/brut/prix/*.parquet 2016-12-30,juste,pas de cours 13F ; cours recoupé par la capitalisation SEC (écart < 5 %)
+2016-12-30,UNP,2016-12,Y,cap,86.356525056,85.55661950815072,companyfacts CIK100885 + donnees/brut/prix/*.parquet,juste,
+2016-12-30,AXP,2016-12,Y,cours,74.08000183105469,,donnees/brut/prix/*.parquet 2016-12-30,juste,pas de cours 13F ; cours recoupé par la capitalisation SEC (écart < 5 %)
+2016-12-30,AXP,2016-12,Y,cap,68.433698816,67.93136167907714,companyfacts CIK4962 + donnees/brut/prix/*.parquet,juste,
+2016-12-30,NFLX,2016-12,Y,cours,123.80000114440918,,donnees/brut/prix/*.parquet 2016-12-30,juste,pas de cours 13F ; cours recoupé par la capitalisation SEC (écart < 5 %)
+2016-12-30,NFLX,2016-12,Y,cap,53.12815104,53.128154338517504,companyfacts CIK1065280 + donnees/brut/prix/*.parquet,juste,
+2016-12-30,AIG,2016-12,Y,cours,65.30999755859375,,donnees/brut/prix/*.parquet 2016-12-30,juste,pas de cours 13F ; cours recoupé par la capitalisation SEC (écart < 5 %)
+2016-12-30,AIG,2016-12,Y,cap,69.924798464,68.11104904624536,companyfacts CIK5272 + donnees/brut/prix/*.parquet,juste,
+2016-12-30,MSFT,2016-12,Y,cours,62.13999938964844,,donnees/brut/prix/*.parquet 2016-12-30,juste,pas de cours 13F ; cours recoupé par la capitalisation SEC (écart < 5 %)
+2016-12-30,MSFT,2016-12,Y,cap,483.4328576,483.69775524902343,companyfacts CIK789019 + donnees/brut/prix/*.parquet,juste,
+2018-12-31,QRVO,2018-12,T,cours,60.73,,donnees/brut/prix_tiingo/QRVO.parquet 2018-12-31,juste,pas de cours 13F ; cours recoupé par la capitalisation SEC (écart < 5 %)
+2018-12-31,QRVO,2018-12,T,cap,7.594043392,7.59404358,companyfacts CIK1604778 + donnees/brut/prix_tiingo/QRVO.parquet,juste,
+2018-12-31,SIVB,2018-12,T,cours,189.92,,donnees/brut/prix_tiingo/SIVB.parquet 2018-12-31,juste,pas de cours 13F ; cours recoupé par la capitalisation SEC (écart < 5 %)
+2018-12-31,SIVB,2018-12,T,cap,10.113288192,10.113288429599999,companyfacts CIK719739 + donnees/brut/prix_tiingo/SIVB.parquet,juste,
+2018-12-31,AGN,2018-12,T,cours,133.66,,donnees/brut/prix_tiingo/AGN.parquet 2018-12-31,juste,pas de cours 13F ; cours recoupé par la capitalisation SEC (écart < 5 %)
+2018-12-31,AGN,2018-12,T,cap,45.08164096,45.08164034432,companyfacts CIK1578845 + donnees/brut/prix_tiingo/AGN.parquet,juste,
+2018-12-31,FFIV,2018-12,Y,cours,162.02999877929688,162.02915010410746,donnees/derive/cours_13f.parquet cusip 31561610,juste,
+2018-12-31,FFIV,2018-12,Y,cap,9.796658176,9.82342741041217,companyfacts CIK1048695 + donnees/brut/prix/*.parquet,juste,
+2018-12-31,PKI,2018-12,Y,cours,78.55000305175781,78.54984894259815,"donnees/derive/cours_13f.parquet cusip 26845710,71404610",juste,
+2018-12-31,PKI,2018-12,Y,cap,8.725883904,8.72588418901062,companyfacts CIK31791 + donnees/brut/prix/*.parquet,juste,
+2018-12-31,FRT,2018-12,Y,cours,118.04000091552734,118.03998212116616,"donnees/derive/cours_13f.parquet cusip 31374510,31374720",juste,
+2018-12-31,FRT,2018-12,Y,cap,8.718349312,8.71834947882019,companyfacts CIK34903 + donnees/brut/prix/*.parquet,juste,
+2018-12-31,HOG,2018-12,Y,cours,34.119998931884766,34.119484472971195,donnees/derive/cours_13f.parquet cusip 41282210,juste,
+2018-12-31,HOG,2018-12,Y,cap,5.661429248,5.735571820449829,companyfacts CIK793952 + donnees/brut/prix/*.parquet,juste,
+2018-12-31,RL,2018-12,Y,cours,103.45999908447266,103.45980392156861,"donnees/derive/cours_13f.parquet cusip 73157210,75121210",juste,
+2018-12-31,RL,2018-12,Y,cap,5.644453888,,companyfacts CIK 1037038.0,indéterminé,aucun nombre d'actions SEC (dei/bilan) avant la date
+2018-12-31,SNA,2018-12,Y,cours,145.2899932861328,145.2899838602364,donnees/derive/cours_13f.parquet cusip 83303410,juste,
+2018-12-31,SNA,2018-12,Y,cap,8.170780672,8.161735112045289,companyfacts CIK91440 + donnees/brut/prix/*.parquet,juste,
+2018-12-31,RHI,2018-12,Y,cours,57.20000076293945,57.19944717823222,donnees/derive/cours_13f.parquet cusip 77032310,juste,
+2018-12-31,RHI,2018-12,Y,cap,6.94265088,6.942650893401787,companyfacts CIK315213 + donnees/brut/prix/*.parquet,juste,
+2018-12-31,EXPE,2018-12,Y,cours,112.6500015258789,112.65004050925207,"donnees/derive/cours_13f.parquet cusip 30212P10,30212P30",juste,
+2018-12-31,EXPE,2018-12,Y,cap,15.44009216,,companyfacts CIK 1324424.0,indéterminé,aucun nombre d'actions SEC (dei/bilan) avant la date
+2018-12-31,EVRG,2018-12,Y,cours,56.77000045776367,56.76964118547857,donnees/derive/cours_13f.parquet cusip 30034W10,juste,
+2018-12-31,EVRG,2018-12,Y,cap,14.956345344,14.956345182510166,companyfacts CIK1711269 + donnees/brut/prix/*.parquet,juste,
+2018-12-31,AME,2018-12,Y,cours,67.69999694824219,67.69990864457509,donnees/derive/cours_13f.parquet cusip 03110010,juste,
+2018-12-31,AME,2018-12,Y,cap,15.672684544,15.652239294433594,companyfacts CIK1037868 + donnees/brut/prix/*.parquet,juste,
+2018-12-31,GLW,2018-12,Y,cours,30.209999084472656,30.2098078004782,donnees/derive/cours_13f.parquet cusip 21935010,juste,
+2018-12-31,GLW,2018-12,Y,cap,25.08459008,24.18005577611275,companyfacts CIK24741 + donnees/brut/prix/*.parquet,juste,
+2018-12-31,PSX,2018-12,Y,cours,86.1500015258789,86.1497419776326,donnees/derive/cours_13f.parquet cusip 71854610,juste,
+2018-12-31,PSX,2018-12,Y,cap,39.940620288,39.725947107771404,companyfacts CIK1534701 + donnees/brut/prix/*.parquet,juste,
+2018-12-31,KHC,2018-12,Y,cours,43.040000915527344,43.03988285172317,donnees/derive/cours_13f.parquet cusip 50075410,juste,
+2018-12-31,KHC,2018-12,Y,cap,52.465762304,52.465761116027835,companyfacts CIK1637459 + donnees/brut/prix/*.parquet,juste,
+2018-12-31,AON,2018-12,Y,cours,145.36000061035156,145.35957387884258,"donnees/derive/cours_13f.parquet cusip 03738910,G0408V10,G0403H10",juste,
+2018-12-31,AON,2018-12,Y,cap,35.467841536,35.009100558039584,companyfacts CIK315293 + donnees/brut/prix/*.parquet,juste,
+2018-12-31,DHR,2018-12,Y,cours,103.12000231933592,103.11982207887719,donnees/derive/cours_13f.parquet cusip 23585110,juste,
+2018-12-31,DHR,2018-12,Y,cap,72.277090304,72.27708835898882,companyfacts CIK313616 + donnees/brut/prix/*.parquet,juste,
+2018-12-31,CVX,2018-12,Y,cours,108.79000091552734,108.78994279429588,"donnees/derive/cours_13f.parquet cusip 16676410,16675110",juste,
+2018-12-31,CVX,2018-12,Y,cap,207.326068736,207.87314535287618,companyfacts CIK93410 + donnees/brut/prix/*.parquet,juste,
+2018-12-31,MMC,2018-12,Y,cours,79.75,79.74999183531123,donnees/derive/cours_13f.parquet cusip 57174810,juste,
+2018-12-31,MMC,2018-12,Y,cap,40.193998848,40.194,companyfacts CIK62709 + donnees/brut/prix/*.parquet,juste,
+2020-12-31,CMA,2020-12,T,cours,55.86,,donnees/brut/prix_tiingo/CMA.parquet 2020-12-31,juste,pas de cours 13F ; cours recoupé par la capitalisation SEC (écart < 5 %)
+2020-12-31,CMA,2020-12,T,cap,7.76699392,7.76944797132,companyfacts CIK28412 + donnees/brut/prix_tiingo/CMA.parquet,juste,
+2020-12-31,NOV,2020-12,Y,cours,13.729999542236328,13.729988705505157,"donnees/derive/cours_13f.parquet cusip 63707110,62955J10",juste,
+2020-12-31,NOV,2020-12,Y,cap,5.330865152,5.330865256226822,companyfacts CIK1021860 + donnees/brut/prix/*.parquet,juste,
+2020-12-31,ALLE,2020-12,Y,cours,116.37999725341797,116.37960224835774,donnees/derive/cours_13f.parquet cusip G0176J10,juste,
+2020-12-31,ALLE,2020-12,Y,cap,10.736100352,10.736100367586731,companyfacts CIK1579241 + donnees/brut/prix/*.parquet,juste,
+2020-12-31,RE,2020-12,Y,cours,234.08999633789062,234.08797012792695,donnees/derive/cours_13f.parquet cusip G3223R10,juste,
+2020-12-31,RE,2020-12,Y,cap,9.355564032,9.355564246211335,companyfacts CIK1095073 + donnees/brut/prix/*.parquet,juste,
+2020-12-31,MGM,2020-12,Y,cours,31.510000228881836,31.50937811797501,donnees/derive/cours_13f.parquet cusip 55295310,juste,
+2020-12-31,MGM,2020-12,Y,cap,15.550721024,15.544095836918954,companyfacts CIK789570 + donnees/brut/prix/*.parquet,juste,
+2020-12-31,LW,2020-12,Y,cours,78.73999786376953,78.73979069914103,donnees/derive/cours_13f.parquet cusip 51327210,juste,
+2020-12-31,LW,2020-12,Y,cap,11.51966208,11.522737429266037,companyfacts CIK1679273 + donnees/brut/prix/*.parquet,juste,
+2020-12-31,TXT,2020-12,Y,cours,48.33000183105469,48.3299233174961,donnees/derive/cours_13f.parquet cusip 88320310,juste,
+2020-12-31,TXT,2020-12,Y,cap,11.061525504,11.061525834312516,companyfacts CIK217346 + donnees/brut/prix/*.parquet,juste,
+2020-12-31,IPGP,2020-12,Y,cours,223.7899932861328,223.78998584151077,donnees/derive/cours_13f.parquet cusip 44980X10,juste,
+2020-12-31,IPGP,2020-12,Y,cap,11.915567104,11.915567499164062,companyfacts CIK1111928 + donnees/brut/prix/*.parquet,juste,
+2020-12-31,DXC,2020-12,Y,cours,25.75,25.749718003583396,"donnees/derive/cours_13f.parquet cusip 23355L10,20536310",juste,
+2020-12-31,DXC,2020-12,Y,cap,6.541042688,6.5511130685,companyfacts CIK1688568 + donnees/brut/prix/*.parquet,juste,
+2020-12-31,MCK,2020-12,Y,cours,173.9199981689453,173.91985531507726,donnees/derive/cours_13f.parquet cusip 58155Q10,juste,
+2020-12-31,MCK,2020-12,Y,cap,28.050202624,27.925364501997755,companyfacts CIK927653 + donnees/brut/prix/*.parquet,juste,
+2020-12-31,GWW,2020-12,Y,cours,408.3399963378906,408.33592609434464,donnees/derive/cours_13f.parquet cusip 38480210,juste,
+2020-12-31,GWW,2020-12,Y,cap,21.900916736,21.914811340461732,companyfacts CIK277135 + donnees/brut/prix/*.parquet,juste,
+2020-12-31,LYB,2020-12,Y,cours,91.66000366210938,91.65929622844148,donnees/derive/cours_13f.parquet cusip N5374510,juste,
+2020-12-31,LYB,2020-12,Y,cap,30.60702208,30.607022720748137,companyfacts CIK1489393 + donnees/brut/prix/*.parquet,juste,
+2020-12-31,CMG,2020-12,Y,cours,1386.709976196289,1386.7051945947758,donnees/derive/cours_13f.parquet cusip 16965610,juste,
+2020-12-31,CMG,2020-12,Y,cap,38.795534336,38.80062909575386,companyfacts CIK1058090 + donnees/brut/prix/*.parquet,juste,
+2020-12-31,APTV,2020-12,Y,cours,130.2899932861328,130.29001855827664,"donnees/derive/cours_13f.parquet cusip G2782310,G3265R10,G6095L10",juste,
+2020-12-31,APTV,2020-12,Y,cap,35.181604864,35.1816041655455,companyfacts CIK1521332 + donnees/brut/prix/*.parquet,juste,
+2020-12-31,BBY,2020-12,Y,cours,99.79000091552734,99.79000190907354,donnees/derive/cours_13f.parquet cusip 08651610,juste,
+2020-12-31,BBY,2020-12,Y,cap,25.84010752,25.84010701815109,companyfacts CIK764478 + donnees/brut/prix/*.parquet,juste,
+2020-12-31,TSN,2020-12,Y,cours,64.44000244140625,64.43994293591933,donnees/derive/cours_13f.parquet cusip 90249410,juste,
+2020-12-31,TSN,2020-12,Y,cap,18.953476096,,companyfacts CIK 100493.0,indéterminé,aucun nombre d'actions SEC (dei/bilan) avant la date
+2020-12-31,AMD,2020-12,Y,cours,91.70999908447266,91.70995842233411,donnees/derive/cours_13f.parquet cusip 00790310,juste,
+2020-12-31,AMD,2020-12,Y,cap,110.235418624,110.23541889953613,companyfacts CIK2488 + donnees/brut/prix/*.parquet,juste,
+2020-12-31,ANTM,2020-12,Y,cours,321.0899963378906,321.0893629915817,"donnees/derive/cours_13f.parquet cusip 03674B10,94973V10,03675210",juste,
+2020-12-31,ANTM,2020-12,Y,cap,80.094109696,80.09410983084723,companyfacts CIK1156039 + donnees/brut/prix/*.parquet,juste,
+2021-12-31,WRK,2021-12,F,cours,44.36000061035156,,donnees/derive/prix_fnspid.parquet 2021-12-31,juste,pas de cours 13F ; cours recoupé par la capitalisation SEC (écart < 5 %)
+2021-12-31,WRK,2021-12,F,cap,11.7554688,11.755468609224106,companyfacts CIK1732845 + donnees/derive/prix_fnspid.parquet,juste,
+2021-12-31,IRM,2021-12,Y,cours,52.33000183105469,52.32999360331539,"donnees/derive/cours_13f.parquet cusip 46284610,46284V10",juste,
+2021-12-31,IRM,2021-12,Y,cap,15.152125952,15.152125760520965,companyfacts CIK1020569 + donnees/brut/prix/*.parquet,juste,
+2021-12-31,TYL,2021-12,Y,cours,537.9500122070312,537.9496155835102,donnees/derive/cours_13f.parquet cusip 90225210,juste,
+2021-12-31,TYL,2021-12,Y,cap,22.043215872,22.04321668574933,companyfacts CIK860731 + donnees/brut/prix/*.parquet,juste,
+2021-12-31,NI,2021-12,Y,cours,27.610000610351562,27.60995393685454,donnees/derive/cours_13f.parquet cusip 65473P10,juste,
+2021-12-31,NI,2021-12,Y,cap,10.494101504,10.840476575891495,companyfacts CIK1111711 + donnees/brut/prix/*.parquet,juste,
+2021-12-31,APA,2021-12,Y,cours,26.889999389648438,26.890023914882956,"donnees/derive/cours_13f.parquet cusip 03741110,03743Q10",juste,
+2021-12-31,APA,2021-12,Y,cap,10.191309824,9.768444602784989,companyfacts CIK1841666 + donnees/brut/prix/*.parquet,juste,
+2021-12-31,PNR,2021-12,Y,cours,73.02999877929688,73.02990891249311,"donnees/derive/cours_13f.parquet cusip G7S00T10,H6169Q10",juste,
+2021-12-31,PNR,2021-12,Y,cap,12.08487424,12.08487413157022,companyfacts CIK77360 + donnees/brut/prix/*.parquet,juste,
+2021-12-31,GL,2021-12,Y,cours,93.72000122070312,93.72014705530663,"donnees/derive/cours_13f.parquet cusip 89102710,37959E10",juste,
+2021-12-31,GL,2021-12,Y,cap,9.512430592,9.463773090265656,companyfacts CIK320335 + donnees/brut/prix/*.parquet,juste,
+2021-12-31,EMN,2021-12,Y,cours,120.91000366210938,120.90946385180975,donnees/derive/cours_13f.parquet cusip 27743210,juste,
+2021-12-31,EMN,2021-12,Y,cap,16.359123968,16.255174626225006,companyfacts CIK915389 + donnees/brut/prix/*.parquet,juste,
+2021-12-31,LUMN,2021-12,Y,cours,12.550000190734863,12.549962893485336,"donnees/derive/cours_13f.parquet cusip 15670010,15668610,55024110",juste,
+2021-12-31,LUMN,2021-12,Y,cap,12.939803648,12.939803196659089,companyfacts CIK18926 + donnees/brut/prix/*.parquet,juste,
+2021-12-31,AAL,2021-12,Y,cours,17.959999084472656,17.960011626725866,donnees/derive/cours_13f.parquet cusip 02376R10,juste,
+2021-12-31,AAL,2021-12,Y,cap,11.629360128,11.629360222302749,companyfacts CIK6201 + donnees/brut/prix/*.parquet,juste,
+2021-12-31,CMI,2021-12,Y,cours,218.13999938964844,218.1401116565038,donnees/derive/cours_13f.parquet cusip 23102110,juste,
+2021-12-31,CMI,2021-12,Y,cap,31.25202944,31.20096723542029,companyfacts CIK26172 + donnees/brut/prix/*.parquet,juste,
+2021-12-31,DVN,2021-12,Y,cours,44.04999923706055,44.04988329287356,donnees/derive/cours_13f.parquet cusip 25179M10,juste,
+2021-12-31,DVN,2021-12,Y,cap,29.689700352,29.82184948348999,companyfacts CIK1090012 + donnees/brut/prix/*.parquet,juste,
+2021-12-31,MSCI,2021-12,Y,cours,612.6900024414062,612.6895686436476,donnees/derive/cours_13f.parquet cusip 55354G10,juste,
+2021-12-31,MSCI,2021-12,Y,cap,50.514276352,50.514277401945925,companyfacts CIK1408198 + donnees/brut/prix/*.parquet,juste,
+2021-12-31,VLO,2021-12,Y,cours,75.11000061035156,75.10987378600989,donnees/derive/cours_13f.parquet cusip 91913Y10,juste,
+2021-12-31,VLO,2021-12,Y,cap,30.638706688,30.707643292183455,companyfacts CIK1035002 + donnees/brut/prix/*.parquet,juste,
+2021-12-31,OTIS,2021-12,Y,cours,87.06999969482422,87.0695696955382,donnees/derive/cours_13f.parquet cusip 68902V10,juste,
+2021-12-31,OTIS,2021-12,Y,cap,37.074407424,36.9846336529208,companyfacts CIK1781335 + donnees/brut/prix/*.parquet,juste,
+2021-12-31,TMO,2021-12,Y,cours,667.239990234375,667.2387233544925,donnees/derive/cours_13f.parquet cusip 88355610,juste,
+2021-12-31,TMO,2021-12,Y,cap,262.908592128,262.92464172175414,companyfacts CIK97745 + donnees/brut/prix/*.parquet,juste,
+2021-12-31,KO,2021-12,Y,cours,59.209999084472656,59.209973012832535,donnees/derive/cours_13f.parquet cusip 19121610,juste,
+2021-12-31,KO,2021-12,Y,cap,255.7108224,255.75286821901267,companyfacts CIK21344 + donnees/brut/prix/*.parquet,juste,
+2021-12-31,GS,2021-12,Y,cours,382.54998779296875,382.5499144619087,donnees/derive/cours_13f.parquet cusip 38141G10,juste,
+2021-12-31,GS,2021-12,Y,cap,128.075046912,128.07505041217163,companyfacts CIK886982 + donnees/brut/prix/*.parquet,juste,
+2021-12-31,CHTR,2021-12,Y,cours,651.969970703125,651.9698431648324,donnees/derive/cours_13f.parquet cusip 16119P10,juste,
+2021-12-31,CHTR,2021-12,Y,cap,141.640024064,176.63680808382128,companyfacts CIK1091667 + donnees/brut/prix/*.parquet,indéterminé,multi-classes ; dei périmé (2016) ; dilué ~195-202 M actions => cap ~127-132 Md vs panneau 141.6 (+8 à 11 %)
+2022-12-30,WBD,2022-12,T,cours,9.48,,donnees/brut/prix_tiingo/WBD.parquet 2022-12-30,juste,cours 9.48 plausible ; faute portée par le nombre d'actions
+2022-12-30,WBD,2022-12,T,cap,4.737477632,23.021194222200002,companyfacts CIK1437107 + donnees/brut/prix_tiingo/WBD.parquet,faux,capitalisation partielle : 4.74 Md = 500 M actions au lieu de 2.43 Md (part de classe / ancienne Discovery) ; prix 9.48 juste
+2022-12-30,NTRS,2022-12,Y,cours,88.48999786376953,,donnees/brut/prix/*.parquet 2022-12-30,juste,pas de cours 13F ; cours recoupé par la capitalisation SEC (écart < 5 %)
+2022-12-30,NTRS,2022-12,Y,cap,18.442702848,18.44270245854609,companyfacts CIK73124 + donnees/brut/prix/*.parquet,juste,
+2022-12-30,GL,2022-12,Y,cours,120.55000305175781,,donnees/brut/prix/*.parquet 2022-12-30,juste,pas de cours 13F ; cours recoupé par la capitalisation SEC (écart < 5 %)
+2022-12-30,GL,2022-12,Y,cap,11.7259264,11.725926402795182,companyfacts CIK320335 + donnees/brut/prix/*.parquet,juste,
+2022-12-30,NDSN,2022-12,Y,cours,237.72000122070312,,donnees/brut/prix/*.parquet 2022-12-30,juste,pas de cours 13F ; cours recoupé par la capitalisation SEC (écart < 5 %)
+2022-12-30,NDSN,2022-12,Y,cap,13.587319808,13.587320271051514,companyfacts CIK72331 + donnees/brut/prix/*.parquet,juste,
+2022-12-30,AIZ,2022-12,Y,cours,125.05999755859375,,donnees/brut/prix/*.parquet 2022-12-30,juste,pas de cours 13F ; cours recoupé par la capitalisation SEC (écart < 5 %)
+2022-12-30,AIZ,2022-12,Y,cap,6.614637056,6.614636873349854,companyfacts CIK1267238 + donnees/brut/prix/*.parquet,juste,
+2022-12-30,ALB,2022-12,Y,cours,216.86000061035156,,donnees/brut/prix/*.parquet 2022-12-30,juste,pas de cours 13F ; cours recoupé par la capitalisation SEC (écart < 5 %)
+2022-12-30,ALB,2022-12,Y,cap,25.404065792,25.404064771499634,companyfacts CIK915913 + donnees/brut/prix/*.parquet,juste,
+2022-12-30,ODFL,2022-12,Y,cours,283.7799987792969,,donnees/brut/prix/*.parquet 2022-12-30,juste,pas de cours 13F ; cours recoupé par la capitalisation SEC (écart < 5 %)
+2022-12-30,ODFL,2022-12,Y,cap,31.4866688,31.486668158337494,companyfacts CIK878927 + donnees/brut/prix/*.parquet,juste,
+2022-12-30,IDXX,2022-12,Y,cours,407.9599914550781,,donnees/brut/prix/*.parquet 2022-12-30,juste,pas de cours 13F ; cours recoupé par la capitalisation SEC (écart < 5 %)
+2022-12-30,IDXX,2022-12,Y,cap,33.858639872,33.85863949081421,companyfacts CIK874716 + donnees/brut/prix/*.parquet,juste,
+2022-12-30,AEE,2022-12,Y,cours,88.91999816894531,,donnees/brut/prix/*.parquet 2022-12-30,juste,pas de cours 13F ; cours recoupé par la capitalisation SEC (écart < 5 %)
+2022-12-30,AEE,2022-12,Y,cap,22.98582016,22.985819526672362,companyfacts CIK1002910 + donnees/brut/prix/*.parquet,juste,
+2022-12-30,AMP,2022-12,Y,cours,311.3699951171875,,donnees/brut/prix/*.parquet 2022-12-30,juste,pas de cours 13F ; cours recoupé par la capitalisation SEC (écart < 5 %)
+2022-12-30,AMP,2022-12,Y,cap,34.406383616,33.13512273301477,companyfacts CIK820027 + donnees/brut/prix/*.parquet,juste,
+2022-12-30,CNP,2022-12,Y,cours,29.989999771118164,,donnees/brut/prix/*.parquet 2022-12-30,juste,pas de cours 13F ; cours recoupé par la capitalisation SEC (écart < 5 %)
+2022-12-30,CNP,2022-12,Y,cap,18.879666176,18.879665255671554,companyfacts CIK1130310 + donnees/brut/prix/*.parquet,juste,
+2022-12-30,GM,2022-12,Y,cours,33.63999938964844,,donnees/brut/prix/*.parquet 2022-12-30,juste,pas de cours 13F ; cours recoupé par la capitalisation SEC (écart < 5 %)
+2022-12-30,GM,2022-12,Y,cap,49.341169664,47.7922390475555,companyfacts CIK1467858 + donnees/brut/prix/*.parquet,juste,
+2022-12-30,PG,2022-12,Y,cours,151.55999755859375,,donnees/brut/prix/*.parquet 2022-12-30,juste,pas de cours 13F ; cours recoupé par la capitalisation SEC (écart < 5 %)
+2022-12-30,PG,2022-12,Y,cap,360.348811264,359.15125061932724,companyfacts CIK80424 + donnees/brut/prix/*.parquet,juste,
+2022-12-30,CB,2022-12,Y,cours,220.60000610351562,,donnees/brut/prix/*.parquet 2022-12-30,juste,pas de cours 13F ; cours recoupé par la capitalisation SEC (écart < 5 %)
+2022-12-30,CB,2022-12,Y,cap,91.560091648,91.56009297766583,companyfacts CIK896159 + donnees/brut/prix/*.parquet,juste,
+2022-12-30,DHR,2022-12,Y,cours,265.4200041503906,,donnees/brut/prix/*.parquet 2022-12-30,juste,pas de cours 13F ; cours recoupé par la capitalisation SEC (écart < 5 %)
+2022-12-30,DHR,2022-12,Y,cap,193.21585664,193.21586338616956,companyfacts CIK313616 + donnees/brut/prix/*.parquet,juste,
+2022-12-30,BA,2022-12,Y,cours,190.49000549316406,,donnees/brut/prix/*.parquet 2022-12-30,juste,pas de cours 13F ; cours recoupé par la capitalisation SEC (écart < 5 %)
+2022-12-30,BA,2022-12,Y,cap,113.589190656,113.52884151791345,companyfacts CIK12927 + donnees/brut/prix/*.parquet,juste,
+2022-12-30,KLAC,2022-12,Y,cours,377.02999114990234,,donnees/brut/prix/*.parquet 2022-12-30,juste,pas de cours 13F ; cours recoupé par la capitalisation SEC (écart < 5 %)
+2022-12-30,KLAC,2022-12,Y,cap,53.464358912,53.46436086502075,companyfacts CIK319201 + donnees/brut/prix/*.parquet,juste,
+2022-12-30,EOG,2022-12,Y,cours,129.52000427246094,,donnees/brut/prix/*.parquet 2022-12-30,juste,pas de cours 13F ; cours recoupé par la capitalisation SEC (écart < 5 %)
+2022-12-30,EOG,2022-12,Y,cap,75.510161408,76.07869003151868,companyfacts CIK821189 + donnees/brut/prix/*.parquet,juste,
+2023-12-29,IPG,2023-12,T,cours,32.64,,donnees/brut/prix_tiingo/IPG.parquet 2023-12-29,juste,pas de cours 13F ; cours recoupé par la capitalisation SEC (écart < 5 %)
+2023-12-29,IPG,2023-12,T,cap,12.520704,12.50125483584,companyfacts CIK51644 + donnees/brut/prix_tiingo/IPG.parquet,juste,
+2023-12-29,VTR,2023-12,Y,cours,49.84000015258789,,donnees/brut/prix/*.parquet 2023-12-29,juste,pas de cours 13F ; cours recoupé par la capitalisation SEC (écart < 5 %)
+2023-12-29,VTR,2023-12,Y,cap,20.054669312,20.054669101398467,companyfacts CIK740260 + donnees/brut/prix/*.parquet,juste,
+2023-12-29,BBWI,2023-12,Y,cours,43.15999984741211,,donnees/brut/prix/*.parquet 2023-12-29,juste,pas de cours 13F ; cours recoupé par la capitalisation SEC (écart < 5 %)
+2023-12-29,BBWI,2023-12,Y,cap,9.79731968,9.797319965362549,companyfacts CIK701985 + donnees/brut/prix/*.parquet,juste,
+2023-12-29,NI,2023-12,Y,cours,26.549999237060547,,donnees/brut/prix/*.parquet 2023-12-29,juste,pas de cours 13F ; cours recoupé par la capitalisation SEC (écart < 5 %)
+2023-12-29,NI,2023-12,Y,cap,10.6234112,10.97376800050835,companyfacts CIK1111711 + donnees/brut/prix/*.parquet,juste,
+2023-12-29,NRG,2023-12,Y,cours,51.70000076293945,,donnees/brut/prix/*.parquet 2023-12-29,juste,pas de cours 13F ; cours recoupé par la capitalisation SEC (écart < 5 %)
+2023-12-29,NRG,2023-12,Y,cap,11.856715776,11.856715475070134,companyfacts CIK1013871 + donnees/brut/prix/*.parquet,juste,
+2023-12-29,CNP,2023-12,Y,cours,28.56999969482422,,donnees/brut/prix/*.parquet 2023-12-29,juste,pas de cours 13F ; cours recoupé par la capitalisation SEC (écart < 5 %)
+2023-12-29,CNP,2023-12,Y,cap,18.033668096,18.033668421710008,companyfacts CIK1130310 + donnees/brut/prix/*.parquet,juste,
+2023-12-29,DG,2023-12,Y,cours,135.9499969482422,,donnees/brut/prix/*.parquet 2023-12-29,juste,pas de cours 13F ; cours recoupé par la capitalisation SEC (écart < 5 %)
+2023-12-29,DG,2023-12,Y,cap,29.83830528,29.84065101144754,companyfacts CIK29534 + donnees/brut/prix/*.parquet,juste,
+2023-12-29,CMI,2023-12,Y,cours,239.57000732421875,,donnees/brut/prix/*.parquet 2023-12-29,juste,pas de cours 13F ; cours recoupé par la capitalisation SEC (écart < 5 %)
+2023-12-29,CMI,2023-12,Y,cap,33.964423168,33.95781786708039,companyfacts CIK26172 + donnees/brut/prix/*.parquet,juste,
+2023-12-29,APTV,2023-12,Y,cours,89.72000122070312,,donnees/brut/prix/*.parquet 2023-12-29,juste,pas de cours 13F ; cours recoupé par la capitalisation SEC (écart < 5 %)
+2023-12-29,APTV,2023-12,Y,cap,25.376405504,25.374995195444487,companyfacts CIK1521332 + donnees/brut/prix/*.parquet,juste,
+2023-12-29,DXCM,2023-12,Y,cours,124.08999633789062,,donnees/brut/prix/*.parquet 2023-12-29,juste,pas de cours 13F ; cours recoupé par la capitalisation SEC (écart < 5 %)
+2023-12-29,DXCM,2023-12,Y,cap,47.948374016,47.94837458496094,companyfacts CIK1093557 + donnees/brut/prix/*.parquet,juste,
+2023-12-29,COF,2023-12,Y,cours,131.1199951171875,,donnees/brut/prix/*.parquet 2023-12-29,juste,pas de cours 13F ; cours recoupé par la capitalisation SEC (écart < 5 %)
+2023-12-29,COF,2023-12,Y,cap,49.955557376,49.95555772769165,companyfacts CIK927628 + donnees/brut/prix/*.parquet,juste,
+2023-12-29,WEC,2023-12,Y,cours,84.16999816894531,,donnees/brut/prix/*.parquet 2023-12-29,juste,pas de cours 13F ; cours recoupé par la capitalisation SEC (écart < 5 %)
+2023-12-29,WEC,2023-12,Y,cap,26.550124544,26.550123896692124,companyfacts CIK783325 + donnees/brut/prix/*.parquet,juste,
+2023-12-29,MSCI,2023-12,Y,cours,565.6500244140625,,donnees/brut/prix/*.parquet 2023-12-29,juste,pas de cours 13F ; cours recoupé par la capitalisation SEC (écart < 5 %)
+2023-12-29,MSCI,2023-12,Y,cap,44.737933312,44.737933554437255,companyfacts CIK1408198 + donnees/brut/prix/*.parquet,juste,
+2023-12-29,WELL,2023-12,Y,cours,90.16999816894531,,donnees/brut/prix/*.parquet 2023-12-29,juste,pas de cours 13F ; cours recoupé par la capitalisation SEC (écart < 5 %)
+2023-12-29,WELL,2023-12,Y,cap,47.994646528,47.9946480473273,companyfacts CIK766704 + donnees/brut/prix/*.parquet,juste,
+2023-12-29,HPQ,2023-12,Y,cours,30.09000015258789,,donnees/brut/prix/*.parquet 2023-12-29,juste,pas de cours 13F ; cours recoupé par la capitalisation SEC (écart < 5 %)
+2023-12-29,HPQ,2023-12,Y,cap,29.816254464,29.816254841609716,companyfacts CIK47217 + donnees/brut/prix/*.parquet,juste,
+2023-12-29,KLAC,2023-12,Y,cours,581.3000106811523,,donnees/brut/prix/*.parquet 2023-12-29,juste,pas de cours 13F ; cours recoupé par la capitalisation SEC (écart < 5 %)
+2023-12-29,KLAC,2023-12,Y,cap,79.296299008,79.49277646064758,companyfacts CIK319201 + donnees/brut/prix/*.parquet,juste,
+2023-12-29,HD,2023-12,Y,cours,346.54998779296875,,donnees/brut/prix/*.parquet 2023-12-29,juste,pas de cours 13F ; cours recoupé par la capitalisation SEC (écart < 5 %)
+2023-12-29,HD,2023-12,Y,cap,345.163792384,345.1637878417969,companyfacts CIK354950 + donnees/brut/prix/*.parquet,juste,
+2023-12-29,JPM,2023-12,Y,cours,170.10000610351562,,donnees/brut/prix/*.parquet 2023-12-29,juste,pas de cours 13F ; cours recoupé par la capitalisation SEC (écart < 5 %)
+2023-12-29,JPM,2023-12,Y,cap,497.96775936,499.10743790893554,companyfacts CIK19617 + donnees/brut/prix/*.parquet,juste,
+2023-12-29,CI,2023-12,Y,cours,299.45001220703125,,donnees/brut/prix/*.parquet 2023-12-29,juste,pas de cours 13F ; cours recoupé par la capitalisation SEC (écart < 5 %)
+2023-12-29,CI,2023-12,Y,cap,88.531795968,89.43853184594727,companyfacts CIK1739940 + donnees/brut/prix/*.parquet,juste,
+2023-12-29,INTU,2023-12,Y,cours,625.030029296875,,donnees/brut/prix/*.parquet 2023-12-29,juste,pas de cours 13F ; cours recoupé par la capitalisation SEC (écart < 5 %)
+2023-12-29,INTU,2023-12,Y,cap,175.008415744,174.96840628125,companyfacts CIK896878 + donnees/brut/prix/*.parquet,juste,
+2023-12-29,AMGN,2023-12,Y,cours,288.0199890136719,,donnees/brut/prix/*.parquet 2023-12-29,juste,pas de cours 13F ; cours recoupé par la capitalisation SEC (écart < 5 %)
+2023-12-29,AMGN,2023-12,Y,cap,154.119503872,154.11949612121583,companyfacts CIK318154 + donnees/brut/prix/*.parquet,juste,
+2023-12-29,ADBE,2023-12,Y,cours,596.5999755859375,,donnees/brut/prix/*.parquet 2023-12-29,juste,pas de cours 13F ; cours recoupé par la capitalisation SEC (écart < 5 %)
+2023-12-29,ADBE,2023-12,Y,cap,272.049586176,272.0495888671875,companyfacts CIK796343 + donnees/brut/prix/*.parquet,juste,
+2023-12-29,PCAR,2023-12,Y,cours,97.6500015258789,,donnees/brut/prix/*.parquet 2023-12-29,juste,pas de cours 13F ; cours recoupé par la capitalisation SEC (écart < 5 %)
+2023-12-29,PCAR,2023-12,Y,cap,51.12836096,51.078356769450394,companyfacts CIK75362 + donnees/brut/prix/*.parquet,juste,
+2023-12-29,SBUX,2023-12,Y,cours,96.01000213623047,,donnees/brut/prix/*.parquet 2023-12-29,juste,pas de cours 13F ; cours recoupé par la capitalisation SEC (écart < 5 %)
+2023-12-29,SBUX,2023-12,Y,cap,109.701029888,109.70102844085693,companyfacts CIK829224 + donnees/brut/prix/*.parquet,juste,
+2010-12-31,DOW-201708,2010-12,K,sortie,présent 2010-12; mois présents après 2017-08: 0,sorties_index dernier=2017-08-31; wiki: 2017-09-01 The Dow Chemical Company renamed to DowD,donnees/derive/sorties_index.csv;wikipedia/sp500_changements_historiques.csv,juste,
+2012-12-31,MWV-201507,2012-12,T,sortie,présent 2012-12; mois présents après 2015-07: 0,sorties_index dernier=2015-07-01; wiki: absent wikipedia,donnees/derive/sorties_index.csv;wikipedia/sp500_changements_historiques.csv,juste,
+2014-12-31,POM-201603,2014-12,K,sortie,présent 2014-12; mois présents après 2016-03: 0,sorties_index dernier=2016-03-18; wiki: 2016-03-30 Exelon acquired Pepco.,donnees/derive/sorties_index.csv;wikipedia/sp500_changements_historiques.csv,juste,
+2014-12-31,SE-201702,2014-12,K,sortie,présent 2014-12; mois présents après 2017-02: 0,sorties_index dernier=2017-02-24; wiki: 2017-02-28 SE was acquired by ENB,donnees/derive/sorties_index.csv;wikipedia/sp500_changements_historiques.csv,juste,
+2014-12-31,DD-201708,2014-12,K,sortie,présent 2014-12; mois présents après 2017-08: 0,sorties_index dernier=2017-08-31; wiki: 2017-09-01 The Dow Chemical Company acquired DuPont,donnees/derive/sorties_index.csv;wikipedia/sp500_changements_historiques.csv,juste,
+2014-12-31,LVLT-201710,2014-12,T,sortie,présent 2014-12; mois présents après 2017-10: 0,sorties_index dernier=2017-10-10; wiki: 2017-10-13 CenturyLink acquired Level 3 Communicati,donnees/derive/sorties_index.csv;wikipedia/sp500_changements_historiques.csv,juste,
+2014-12-31,STJ-201701,2014-12,T,sortie,présent 2014-12; mois présents après 2017-01: 0,sorties_index dernier=2017-01-03; wiki: 2017-01-05 Abbott Laboratories acquired St. Jude Me,donnees/derive/sorties_index.csv;wikipedia/sp500_changements_historiques.csv,juste,
+2014-12-31,TWC-201605,2014-12,T,sortie,présent 2014-12; mois présents après 2016-05: 0,sorties_index dernier=2016-05-17; wiki: 2016-05-18 Time Warner Cable was acquired by Charte,donnees/derive/sorties_index.csv;wikipedia/sp500_changements_historiques.csv,juste,
+2016-12-30,DOW-201708,2016-12,K,sortie,présent 2016-12; mois présents après 2017-08: 0,sorties_index dernier=2017-08-31; wiki: 2017-09-01 The Dow Chemical Company renamed to DowD,donnees/derive/sorties_index.csv;wikipedia/sp500_changements_historiques.csv,juste,

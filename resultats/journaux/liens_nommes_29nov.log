@@ -1,0 +1,25 @@
+rapprochements de noms : 482 membres distincts → 273 entreprises
+type   banque  client  contrepartie  participation  partie_liee
+annee                                                          
+2010        1       7             0              1            0
+2011       14      29             0              5           13
+2012       23      56             3              5           22
+2013       17      67             5              7           27
+2014       17      59            18              8           20
+2015       22      63            19             10           24
+2016       18      66            25              9           25
+2017       21      69            27             11           26
+2018       14      66            31             12           22
+2019       18      73            32             12           21
+2020       19      71            28             11           18
+2021       18      71            32             11           16
+2022       20      72            29             18           11
+2023       18      67            30             22           12
+2024       18      69            31             18            7
+2025       17      61            35             15            5
+2026       17      50            39             12            3
+-- client PG→WMT(17), BWA→F(16), MAT→WMT(16), GILD→ABC(16), GILD→CAH(16), MAT→TGT(16), GILD→MCK(16), CPB→WMT(15), INTC→T:DELL-201310(15), HRL→WMT(15), BALL→KO(15), HAS→WMT(15), CHD→WMT(15), T:HBI→WMT(14), PEP→WMT(14), TSN→WMT(14), FBHS→HD(14), GIS→WMT(13), CLX→WMT(13), TRIP→EXPE(13), JBL→AAPL(12), T:EA→MSFT(12), KMB→WMT(12), HAS→TGT(11), MAR→HST(11)
+-- banque APTV→JPM(15), SMCI→BAC(12), PAYX→PNC(11), CBRE→BAC(11), PAYX→JPM(11), CBRE→JPM(10), WYND→BAC(9), IFF→C(9), T:DDR→PNC(9), URBN→JPM(7), MLM→T:CMA(7), MLM→RF(7), MLM→NTRS(7), MLM→JPM(7), MLM→STI(7), CMG→JPM(7), TMUS→JPM(6), TER→BBT(6), CHRW→USB(6), T:SCG→JPM(5), EQT→PNC(5), TPR→JPM(5), MAR→KEY(5), T→BAC(5), COHR→BAC(5)
+-- contrepartie BRK.B→JEF(13), SMCI→T:CPWR-201412(12), FNMA→ACGL(9), MNST→KO(9), JPM→V(8), DISCA→T:TRB-200712(8), TMUS→CCI(8), MNST→T:CMA(8), BHGE→GE(7), BRK.B→AIG(7), MRNA→MRK(7), T:SOV-200901→BAC(6), T:LVLT-201710→CTL(6), IRM→JPM(6), ABC→T:WBA(6), PFE→LLY(6), T→CCI(6), PFE→VTRS(6), SSP→BRK.B(5), MRK→BMY(5), GDDY→T:DELL-201310(5), PM→MO(5), GE→BHGE(5), HRB→FB(5), TRMB→JPM(5)
+-- partie_liee T:UCC-199904→T:DOW-201708(15), T:DISH→ECHO(15), ECHO→T:DISH(13), ZTS→PFE(12), SPGI→CME(12), T:XEC→HP(11), WEC→T:TEG-201506(10), PAYX→T:SPLS-201709(9), MNST→KO(9), SO→T:GAS-201606(8), MPC→T:MRO(8), T:MNK→T:COV-201501(6), CDAY→MCO(6), T:WCG→GHC(5), T:TWTR→XYZ(5), WYND→CAR(5), T:LSI-201405→STX(4), DOW→DD(4), CBRE→BAC(4), T:HSH-201408→WMT(4), HLT→BX(4), MET→BHF(3), T:AV-200710→CIEN(3), T:CTLT→BX(3), STX→MSFT(3)
+-- participation BRK.B→KHC(13), T:WBA→ABC(11), KO→MNST(10), INTC→T:MFE-201102(8), KIM→T:ABS-200606(8), GE→BHGE(8), GHC→BRK.B(7), T:ALXN→MRNA(7), MDLZ→KDP(7), MDLZ→T:GMCR-201603(6), T→T:DTV-201507(6), VIAV→LITE(6), BRK.B→OXY(5), SLG→VNO(5), GLW→PPG(4), GE→GEHC(4), EXC→T:CEG-201203(4), EXC→T:TEG-201506(3), BAC→T:FDC-200709(3), T:DDR→BX(3), KIM→T:SVU(3), DLR→BX(3), SPG→T:JCP(2), T:GGP→CBRE(2), INTC→T:ALTR-201512(2)

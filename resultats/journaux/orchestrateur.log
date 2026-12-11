@@ -1,0 +1,13 @@
+orchestrateur : début Dim 29 nov 2026 21:55:09 CET
+Fino1 fini Lun 30 nov 2026 16:47:31 CET
+D1 complément fini Lun 30 nov 2026 16:49:08 CET
+suite finie Lun 30 nov 2026 17:13:39 CET : PDF fini Lun 30 nov 2026 17:13:39 CET
+contrôles automatiques : ÉCHEC (voir controles_apres_reconstruction.log), aucun entraînement Lun 30 nov 2026 17:14:46 CET
+relance après correction ciks() (21st Century Fox sans comptes SEC) Lun 30 nov 2026 18:52:22 CET
+contrôles automatiques : tous OK Lun 30 nov 2026 19:16:52 CET
+vérifications validées Lun 30 nov 2026 19:17:41 CET
+entraînements finis Lun 30 nov 2026 21:34:28 CET
+ARRÊT manuel de l'entraînement Lun 30 nov 2026 21:34:33 CET : W_etat contient des NaN (noeuds_annexes.etat, somme de séries mal alignées) → poids du scoreur NaN dès le 1er pas
+relance 2 Lun 30 nov 2026 21:35:24 CET : W_etat corrigé + D2/D3 bis/D4 bis + barrière à 14 contrôles
+contrôles automatiques : tous OK Lun 30 nov 2026 22:05:04 CET
+entraînement lancé Lun 30 nov 2026 22:05:04 CET

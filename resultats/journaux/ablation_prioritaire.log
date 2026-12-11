@@ -1,0 +1,19 @@
+complet            graine 0 : excédent -1.69 %/an, IR -0.66, IC -0.0222 (617 s)
+complet            graine 1 : excédent -0.97 %/an, IR -0.48, IC -0.0190 (617 s)
+complet            graine 2 : excédent -0.10 %/an, IR -0.04, IC -0.0086 (498 s)
+sans_tous_ajouts   graine 0 : excédent -1.63 %/an, IR -0.71, IC -0.0096 (384 s)
+sans_tous_ajouts   graine 1 : excédent -1.14 %/an, IR -0.46, IC -0.0108 (399 s)
+sans_tous_ajouts   graine 2 : excédent +0.25 %/an, IR +0.14, IC +0.0034 (362 s)
+sans_gnn           graine 0 : excédent +1.14 %/an, IR +0.54, IC +0.0181 (51 s)
+sans_gnn           graine 1 : excédent -0.00 %/an, IR -0.00, IC +0.0165 (50 s)
+sans_gnn           graine 2 : excédent +1.63 %/an, IR +0.98, IC +0.0298 (55 s)
+complet_blocs2     graine 0 : excédent -1.33 %/an, IR -0.56, IC -0.0135 (1519 s)
+complet_blocs2     graine 1 : excédent -1.47 %/an, IR -0.60, IC -0.0163 (1518 s)
+complet_blocs2     graine 2 : excédent -0.96 %/an, IR -0.43, IC -0.0237 (675 s)
+
+                  excedent_an  excedent_sd      ir   ir_sd      ic  graines  delta_ir_vs_complet
+variante                                                                                        
+complet               -0.0092       0.0079 -0.3927  0.3164 -0.0166        3               0.0000
+sans_tous_ajouts      -0.0084       0.0098 -0.3459  0.4342 -0.0057        3               0.0468
+sans_gnn               0.0092       0.0084  0.5069  0.4920  0.0215        3               0.8996
+complet_blocs2        -0.0126       0.0026 -0.5297  0.0908 -0.0178        3              -0.1369

@@ -1,0 +1,89 @@
+début Thu Dec 10 10:25:46 AM UTC 2026 : liste m_d32_lin50,m_d32_lin50_sans_voisins,m_gnn_d32_lin50, 30 graines, pas 1, 5 processus × 3 fils
+m_d32_lin50        graine 0 : excédent +3.20 %/an, IR +1.00, IC +0.0102 (398 s)
+m_d32_lin50        graine 1 : excédent +4.44 %/an, IR +1.24, IC +0.0104 (380 s)
+m_d32_lin50        graine 2 : excédent +3.54 %/an, IR +1.13, IC +0.0152 (379 s)
+m_d32_lin50        graine 3 : excédent +2.90 %/an, IR +0.95, IC +0.0090 (380 s)
+m_d32_lin50        graine 4 : excédent +0.09 %/an, IR +0.02, IC +0.0055 (380 s)
+m_d32_lin50        graine 5 : excédent +2.40 %/an, IR +0.73, IC +0.0123 (391 s)
+m_d32_lin50        graine 6 : excédent +3.08 %/an, IR +1.05, IC +0.0144 (395 s)
+m_d32_lin50        graine 7 : excédent +3.69 %/an, IR +1.20, IC +0.0125 (398 s)
+m_d32_lin50        graine 8 : excédent +2.52 %/an, IR +0.69, IC +0.0145 (400 s)
+m_d32_lin50        graine 9 : excédent +1.96 %/an, IR +1.05, IC +0.0088 (401 s)
+m_d32_lin50        graine 10 : excédent +2.93 %/an, IR +1.02, IC +0.0171 (415 s)
+m_d32_lin50        graine 11 : excédent +2.77 %/an, IR +0.88, IC +0.0153 (424 s)
+m_d32_lin50        graine 12 : excédent +1.85 %/an, IR +0.68, IC +0.0130 (423 s)
+m_d32_lin50        graine 13 : excédent +1.89 %/an, IR +0.67, IC +0.0166 (416 s)
+m_d32_lin50        graine 14 : excédent +2.92 %/an, IR +0.88, IC +0.0129 (433 s)
+m_d32_lin50        graine 15 : excédent +1.99 %/an, IR +0.67, IC +0.0068 (403 s)
+m_d32_lin50        graine 16 : excédent +3.94 %/an, IR +1.28, IC +0.0195 (397 s)
+m_d32_lin50        graine 17 : excédent +1.97 %/an, IR +0.61, IC +0.0110 (403 s)
+m_d32_lin50        graine 18 : excédent +1.54 %/an, IR +0.57, IC +0.0041 (404 s)
+m_d32_lin50        graine 19 : excédent +2.42 %/an, IR +0.70, IC +0.0123 (396 s)
+m_d32_lin50        graine 20 : excédent +3.02 %/an, IR +0.87, IC +0.0180 (380 s)
+m_d32_lin50        graine 21 : excédent +2.01 %/an, IR +0.53, IC +0.0090 (379 s)
+m_d32_lin50        graine 22 : excédent +3.10 %/an, IR +1.14, IC +0.0099 (379 s)
+m_d32_lin50        graine 23 : excédent +2.18 %/an, IR +0.71, IC +0.0045 (382 s)
+m_d32_lin50        graine 24 : excédent +3.45 %/an, IR +1.09, IC +0.0204 (376 s)
+m_d32_lin50        graine 25 : excédent +4.23 %/an, IR +1.13, IC +0.0153 (374 s)
+m_d32_lin50        graine 26 : excédent +4.03 %/an, IR +1.23, IC +0.0242 (368 s)
+m_d32_lin50        graine 27 : excédent +3.88 %/an, IR +1.35, IC +0.0133 (372 s)
+m_d32_lin50        graine 28 : excédent +2.70 %/an, IR +1.01, IC +0.0133 (372 s)
+m_d32_lin50        graine 29 : excédent +2.38 %/an, IR +0.72, IC +0.0097 (372 s)
+m_d32_lin50_sans_voisins graine 0 : excédent +2.73 %/an, IR +0.92, IC +0.0070 (353 s)
+m_d32_lin50_sans_voisins graine 1 : excédent +4.39 %/an, IR +1.11, IC +0.0201 (356 s)
+m_d32_lin50_sans_voisins graine 2 : excédent +3.46 %/an, IR +1.12, IC +0.0099 (350 s)
+m_d32_lin50_sans_voisins graine 3 : excédent +3.69 %/an, IR +1.13, IC +0.0113 (355 s)
+m_d32_lin50_sans_voisins graine 4 : excédent +2.43 %/an, IR +0.77, IC +0.0111 (353 s)
+m_d32_lin50_sans_voisins graine 5 : excédent +3.20 %/an, IR +1.11, IC +0.0158 (336 s)
+m_d32_lin50_sans_voisins graine 6 : excédent +3.22 %/an, IR +0.99, IC +0.0144 (340 s)
+m_d32_lin50_sans_voisins graine 7 : excédent +1.72 %/an, IR +0.49, IC +0.0132 (337 s)
+m_d32_lin50_sans_voisins graine 8 : excédent +1.90 %/an, IR +0.61, IC +0.0117 (338 s)
+m_d32_lin50_sans_voisins graine 9 : excédent +1.33 %/an, IR +0.76, IC +0.0042 (338 s)
+m_d32_lin50_sans_voisins graine 10 : excédent +2.97 %/an, IR +1.02, IC +0.0135 (340 s)
+m_d32_lin50_sans_voisins graine 11 : excédent +3.31 %/an, IR +1.06, IC +0.0165 (348 s)
+m_d32_lin50_sans_voisins graine 12 : excédent +2.83 %/an, IR +1.11, IC +0.0098 (347 s)
+m_d32_lin50_sans_voisins graine 13 : excédent +2.55 %/an, IR +0.90, IC +0.0022 (340 s)
+m_d32_lin50_sans_voisins graine 14 : excédent +2.23 %/an, IR +0.74, IC +0.0136 (348 s)
+m_d32_lin50_sans_voisins graine 15 : excédent +3.79 %/an, IR +1.06, IC +0.0136 (347 s)
+m_d32_lin50_sans_voisins graine 16 : excédent +3.48 %/an, IR +1.10, IC +0.0129 (346 s)
+m_d32_lin50_sans_voisins graine 17 : excédent +2.99 %/an, IR +0.98, IC +0.0153 (348 s)
+m_d32_lin50_sans_voisins graine 18 : excédent +2.96 %/an, IR +1.05, IC -0.0004 (348 s)
+m_d32_lin50_sans_voisins graine 19 : excédent +3.97 %/an, IR +1.07, IC +0.0156 (347 s)
+m_d32_lin50_sans_voisins graine 20 : excédent +3.29 %/an, IR +0.83, IC +0.0140 (349 s)
+m_d32_lin50_sans_voisins graine 21 : excédent +4.49 %/an, IR +1.24, IC +0.0088 (347 s)
+m_d32_lin50_sans_voisins graine 22 : excédent +3.34 %/an, IR +1.21, IC +0.0126 (349 s)
+m_d32_lin50_sans_voisins graine 23 : excédent +3.70 %/an, IR +1.33, IC +0.0119 (346 s)
+m_d32_lin50_sans_voisins graine 24 : excédent +3.72 %/an, IR +1.26, IC +0.0159 (343 s)
+m_d32_lin50_sans_voisins graine 25 : excédent +3.32 %/an, IR +1.07, IC +0.0110 (353 s)
+m_d32_lin50_sans_voisins graine 26 : excédent +3.73 %/an, IR +1.17, IC +0.0162 (352 s)
+m_d32_lin50_sans_voisins graine 27 : excédent +2.34 %/an, IR +0.57, IC +0.0077 (356 s)
+m_d32_lin50_sans_voisins graine 28 : excédent +2.25 %/an, IR +0.84, IC +0.0089 (354 s)
+m_d32_lin50_sans_voisins graine 29 : excédent +3.06 %/an, IR +0.87, IC +0.0072 (356 s)
+m_gnn_d32_lin50    graine 0 : excédent +2.50 %/an, IR +0.93, IC +0.0111 (2268 s)
+m_gnn_d32_lin50    graine 1 : excédent +3.05 %/an, IR +1.02, IC +0.0152 (2240 s)
+m_gnn_d32_lin50    graine 2 : excédent +0.58 %/an, IR +0.25, IC +0.0098 (2351 s)
+m_gnn_d32_lin50    graine 3 : excédent +1.92 %/an, IR +0.70, IC +0.0083 (2259 s)
+m_gnn_d32_lin50    graine 4 : excédent +3.49 %/an, IR +1.28, IC +0.0131 (2280 s)
+Traceback (most recent call last):
+  File "/root/invest_graphe/scripts/ablation_sources.py", line 248, in <module>
+    main()
+    ~~~~^^
+  File "/root/invest_graphe/scripts/ablation_sources.py", line 219, in main
+    for r in ex.map(_tache, taches):
+             ~~~~~~^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.14/concurrent/futures/process.py", line 617, in _chain_from_iterable_of_lists
+    for element in iterable:
+                   ^^^^^^^^
+  File "/usr/lib/python3.14/concurrent/futures/_base.py", line 639, in result_iterator
+    yield _result_or_cancel(fs.pop())
+          ~~~~~~~~~~~~~~~~~^^^^^^^^^^
+  File "/usr/lib/python3.14/concurrent/futures/_base.py", line 311, in _result_or_cancel
+    return fut.result(timeout)
+           ~~~~~~~~~~^^^^^^^^^
+  File "/usr/lib/python3.14/concurrent/futures/_base.py", line 450, in result
+    return self.__get_result()
+           ~~~~~~~~~~~~~~~~~^^
+  File "/usr/lib/python3.14/concurrent/futures/_base.py", line 395, in __get_result
+    raise self._exception
+concurrent.futures.process.BrokenProcessPool: A process in the process pool was terminated abruptly while the future was running or pending.
+ÉCHEC ablation

@@ -1,0 +1,23 @@
+2013 : règle 1.15, cusum 1.15, scoreur 1.20 | PPO médian 1.19, ensemble 1.19
+2014 : règle 1.14, cusum 1.14, scoreur 1.45 | PPO médian 1.10, ensemble 1.10
+2015 : règle -0.37, cusum -0.37, scoreur -0.55 | PPO médian -0.31, ensemble -0.31
+2016 : règle 1.88, cusum 1.88, scoreur 1.97 | PPO médian 1.91, ensemble 1.91
+2017 : règle 2.60, cusum 2.60, scoreur 2.60 | PPO médian 2.49, ensemble 2.50
+2018 : règle 1.14, cusum 1.11, scoreur 1.04 | PPO médian 1.04, ensemble 1.03
+2019 : règle 1.38, cusum 1.38, scoreur 1.53 | PPO médian 1.27, ensemble 1.27
+2020 : règle 1.16, cusum 1.04, scoreur 1.55 | PPO médian 1.14, ensemble 1.12
+methode  cusum  ensemble  indice  scoreur  volatilite  ppo_median
+bloc                                                             
+2013      1.15      1.19   -0.38     1.20        1.15        1.19
+2014      1.14      1.10    0.25     1.45        1.14        1.10
+2015     -0.37     -0.31   -0.78    -0.55       -0.37       -0.31
+2016      1.88      1.91    2.58     1.97        1.88        1.91
+2017      2.60      2.50   -1.24     2.60        2.60        2.49
+2018      1.11      1.03   -0.12     1.04        1.14        1.04
+2019      1.38      1.27    0.27     1.53        1.38        1.27
+2020      1.04      1.12    0.43     1.55        1.16        1.14 
+    methode  blocs_gagnes  blocs  seuil  ecart_moyen_regle  ic80_bas  retenu  retenu_6_sur_8
+ppo_median             1      8      5             -0.029    -0.059   False           False
+  ensemble             1      8      5             -0.030    -0.061   False           False
+     cusum             0      8      5             -0.018    -0.036   False           False
+PPO v2 finaux enregistrés dans /root/invest_graphe/resultats/verification/final_scores_m_d32_sans_voisins (validation non lue)

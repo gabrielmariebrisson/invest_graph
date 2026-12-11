@@ -1,0 +1,15 @@
+  comptes : 0 / 754
+  comptes : 100 / 754
+  comptes : 200 / 754
+  comptes : 300 / 754
+  comptes : 400 / 754
+  comptes : 500 / 754
+  comptes : 600 / 754
+  comptes : 700 / 754
+   panneau : 334 mois, 891 entités, 196 attributs
+   tiingo : {'valide': 150, 'rejete': 45}
+   source_cap : {'actions': 93847, 'flottant': 725, 'aucune': 43651, 'splits_corriges': 120, 'corrige_historique': 36, 'saut_confirme': 136}
+   couverture_aretes : {'clients': 0.0815780569301696, 'fournisseurs': 0.05108277291375883, 'preteurs': 0.022818593241128452, 'emprunteurs': 0.012170621325550903, 'partenaires': 0.11231654189400668, 'actionnaires': 0.9433447532039081, 'tnic': 0.8367381465973015, 'technologie': 0.6207334094658038, 'ville': 0.976409508099649, 'secteur': 1.0}
+   secteur_repli_sic_actuel : 37252
+5 mois exportés, 7501 Ko
+LadybugDB : 151 mois, 651 entreprises, 68806 états, 920004 arêtes → /Users/gabrielmariebrisson/Documents/invest_graphe/resultats/export/graphe.lbdb (Parquet : /Users/gabrielmariebrisson/Documents/invest_graphe/resultats/export/parquet)

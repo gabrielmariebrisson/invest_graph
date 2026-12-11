@@ -1,0 +1,868 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Explorateur du graphe invest_graphe</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&family=Space+Grotesk:wght@500;600&display=swap">
+<style>
+/* Mise en page : barre de commandes en haut ; graphe à gauche, fiche détaillée à droite (dessous sur téléphone) */
+:root {
+  --bg: #f6f7f5; --surface: #ffffff; --fg: #15191c; --fg2: #4b545a; --muted: #7a848a; --line: #d9dedb;
+  --node: #8d969b; --node-sel: #15191c; --halo: #eda100; --grid: #eef0ef;
+  --r0: #2a78d6; --r1: #eb6834; --r2: #1baf7a; --r3: #c2185b; --r4: #00897b; --r5: #8d6e00; --r6: #5d4037; --r7: #546e7a; --r8: #8a4fd8; --r9: #b0006a; --r10: #0f7fa8; --r11: #6b6b00; --bar: #2a78d6; --bar-bg: #e4ebf3;
+  --a-etat: #b3261e; --a-banque: #0b6e4f; --a-region: #6750a4; --a-facteur: #c26a00; --a-theme: #00639b; --a-secteur: #7d5260; --a-fonds: #4f6b00; --p-indice: #7a848a; --p-algo: #2a78d6; --p-algo2: #eb6834;
+  --display: "Space Grotesk", "IBM Plex Sans", system-ui, sans-serif;
+  --body: "IBM Plex Sans", system-ui, -apple-system, sans-serif;
+  --mono: "IBM Plex Mono", ui-monospace, Menlo, monospace;
+}
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) {
+  --bg: #121414; --surface: #1a1b1b; --fg: #eeede9; --fg2: #c3c2b9; --muted: #8e938f; --line: #34383a;
+  --node: #7b8285; --node-sel: #f0efec; --halo: #c98500; --grid: #1f2222;
+  --r0: #3987e5; --r1: #d95926; --r2: #199e70; --r3: #f06292; --r4: #26a69a; --r5: #c9a227; --r6: #a1887f; --r7: #90a4ae; --r8: #a678ee; --r9: #e25da3; --r10: #4fb3d9; --r11: #b8b84a; --a-etat: #f28b82; --a-banque: #4dbf8f; --a-region: #b69df8; --a-facteur: #f0a33a; --a-theme: #6ab7e8; --a-secteur: #d29fb0; --a-fonds: #a5c25a; --p-indice: #8e938f; --p-algo: #3987e5; --p-algo2: #d95926; --bar: #3987e5; --bar-bg: #1d2a3a; color-scheme: dark } }
+:root[data-theme="dark"] {
+  --bg: #121414; --surface: #1a1b1b; --fg: #eeede9; --fg2: #c3c2b9; --muted: #8e938f; --line: #34383a;
+  --node: #7b8285; --node-sel: #f0efec; --halo: #c98500; --grid: #1f2222;
+  --r0: #3987e5; --r1: #d95926; --r2: #199e70; --r3: #f06292; --r4: #26a69a; --r5: #c9a227; --r6: #a1887f; --r7: #90a4ae; --r8: #a678ee; --r9: #e25da3; --r10: #4fb3d9; --r11: #b8b84a; --a-etat: #f28b82; --a-banque: #4dbf8f; --a-region: #b69df8; --a-facteur: #f0a33a; --a-theme: #6ab7e8; --a-secteur: #d29fb0; --a-fonds: #a5c25a; --p-indice: #8e938f; --p-algo: #3987e5; --p-algo2: #d95926; --bar: #3987e5; --bar-bg: #1d2a3a; color-scheme: dark }
+* { box-sizing: border-box }
+[hidden] { display: none !important }
+html, body { height: 100% }
+body { margin: 0; background: var(--bg); color: var(--fg); font: 14px/1.5 var(--body); padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px)); padding-block: 16px; display: flex; flex-direction: column; gap: 12px }
+body.template-mode { display: block; min-height: 100vh; height: auto; background: #f7f8f6; color: #15191c }
+.template-notice { max-width: 760px; margin: 12vh auto; padding: 24px; background: #fff; color: #15191c; border: 1px solid #dfe3e1; border-radius: 8px }
+.template-notice p { margin-top: 12px; color: #4d565c }
+header { display: grid; gap: 10px }
+h1 { font: 600 22px/1.2 var(--display); margin: 0 }
+.sub { color: var(--fg2); font-size: 13.5px; max-width: 90ch; margin: 0 }
+.barre { display: flex; flex-wrap: wrap; gap: 8px 16px; align-items: center }
+.grp { display: flex; flex-wrap: wrap; gap: 4px; align-items: center; min-width: 0 }
+.lbl { font: 500 11.5px var(--mono); letter-spacing: .05em; text-transform: uppercase; color: var(--muted); margin-right: 4px }
+button.chip { font: 500 13px var(--body); border: 1px solid var(--line); background: var(--surface); color: var(--fg); padding: 4px 10px; border-radius: 999px; cursor: pointer }
+button.chip[aria-pressed="true"] { background: var(--fg); color: var(--bg); border-color: var(--fg) }
+button.chip:focus-visible, input:focus-visible { outline: 2px solid var(--r0); outline-offset: 2px }
+.rel { display: inline-flex; align-items: center; gap: 6px }
+.rel i { width: 16px; height: 3px; border-radius: 2px; display: inline-block }
+input#cherche { font: 14px var(--body); padding: 5px 10px; border: 1px solid var(--line); border-radius: 6px; background: var(--surface); color: var(--fg); width: 260px; max-width: 100% }
+.vue-perf { flex: 1; background: var(--surface); border: 1px solid var(--line); border-radius: 8px; padding: 16px; overflow: auto }
+.vue-perf h2 { font: 600 18px/1.25 var(--display); margin: 0 0 4px }
+.vue-perf svg text { font: 11.5px var(--body); fill: var(--muted) }
+.perf-grille { display: grid; grid-template-columns: minmax(0, 1fr) 320px; gap: 16px }
+@media (max-width: 900px) { .perf-grille { grid-template-columns: 1fr } }
+table.res { border-collapse: collapse; font-size: 13px; width: 100% }
+table.res th, table.res td { border-bottom: 1px solid var(--line); padding: 4px 6px; text-align: right; font-variant-numeric: tabular-nums }
+table.res th:first-child, table.res td:first-child { text-align: left }
+.legende { display: flex; flex-wrap: wrap; gap: 6px 16px; font-size: 13px; margin: 6px 0 }
+.legende i { display: inline-block; width: 18px; height: 3px; border-radius: 2px; vertical-align: middle; margin-right: 5px }
+.mois-ctl { display: flex; align-items: center; gap: 6px; flex-wrap: wrap }
+.mois-ctl select { font: 500 13.5px var(--body); padding: 3px 6px; border: 1px solid var(--line); border-radius: 6px; background: var(--surface); color: var(--fg) }
+.frise { display: flex; gap: 3px; align-items: flex-end; padding: 2px 0; overflow-x: auto; max-width: 100% }
+.frise .an { display: grid; gap: 2px }
+.frise .an span { font: 500 10.5px var(--mono); color: var(--muted); text-align: center }
+.frise .cases { display: grid; grid-template-columns: repeat(12, 7px); gap: 1px }
+.frise button { all: unset; width: 7px; height: 18px; border-radius: 1.5px; cursor: pointer; background: var(--line) }
+.frise button.e { background: color-mix(in srgb, var(--p-indice) 55%, transparent) }
+.frise button.v { background: color-mix(in srgb, var(--p-algo) 70%, transparent) }
+.frise button.s { background: color-mix(in srgb, var(--a-etat) 75%, transparent) }
+.frise button.t { background: repeating-linear-gradient(45deg, color-mix(in srgb, var(--a-region) 60%, transparent) 0 2px, transparent 2px 4px) }
+.frise button.p { background: repeating-linear-gradient(135deg, color-mix(in srgb, var(--p-indice) 45%, transparent) 0 2px, transparent 2px 4px) }
+.avert { border: 1px solid var(--halo); background: color-mix(in srgb, var(--halo) 12%, transparent); border-radius: 6px; padding: 6px 10px; font-size: 13px; max-width: 110ch }
+.frise button.absent { opacity: .25; cursor: default }
+.frise button:hover:not(.absent) { outline: 2px solid var(--fg); outline-offset: 0 }
+.frise button.cur { background: var(--halo); outline: 2px solid var(--halo); outline-offset: 1px }
+.frise button:focus-visible { outline: 2px solid var(--r0) }
+.frise-leg { font-size: 12px; color: var(--muted); display: flex; gap: 10px; flex-wrap: wrap; align-items: center }
+.frise-leg i { display: inline-block; width: 9px; height: 9px; border-radius: 2px; margin-right: 4px; vertical-align: -1px }
+.mois-ctl input[type=range] { width: 260px; max-width: 40vw }
+.mois-ctl output { font: 500 14px var(--mono); min-width: 66px; text-align: center }
+.ann i { width: 10px; height: 10px; border-radius: 2px; display: inline-block }
+.zone { flex: 1; min-height: 520px; display: grid; grid-template-columns: minmax(0, 1fr) 360px; gap: 12px }
+@media (max-width: 820px) { .zone { grid-template-columns: 1fr; } }
+.toile { position: relative; background: var(--surface); border: 1px solid var(--line); border-radius: 8px; overflow: hidden; min-height: 460px; touch-action: none }
+canvas { position: absolute; inset: 0; width: 100%; height: 100%; cursor: grab }
+canvas.drag { cursor: grabbing }
+.aide { position: absolute; left: 10px; bottom: 8px; font-size: 12px; color: var(--muted); pointer-events: none }
+#bulle { position: absolute; pointer-events: none; background: var(--surface); border: 1px solid var(--line); border-radius: 6px; padding: 4px 8px; font-size: 12.5px; box-shadow: 0 3px 10px rgba(0,0,0,.12) }
+aside { background: var(--surface); border: 1px solid var(--line); border-radius: 8px; padding: 14px; overflow-y: auto; max-height: calc(100vh - 170px); min-width: 0 }
+@media (max-width: 820px) { aside { max-height: none } }
+aside h2 { font: 600 18px/1.25 var(--display); margin: 0 0 2px }
+.kv { display: grid; grid-template-columns: auto 1fr; gap: 3px 12px; font-size: 13.5px; margin: 10px 0 }
+.kv dt { color: var(--muted) } .kv dd { margin: 0; font-variant-numeric: tabular-nums }
+details { border-top: 1px solid var(--line); padding: 6px 0 }
+summary { cursor: pointer; font-weight: 500; font-size: 13.5px; padding: 3px 0 }
+.attr { display: grid; grid-template-columns: minmax(0, 1fr) 84px 56px 26px; gap: 8px; align-items: center; font-size: 12.5px; padding: 2px 0 }
+.attr strong { font-weight: 500; text-align: right; font-variant-numeric: tabular-nums; white-space: nowrap }
+.leg { font-size: 12px; color: var(--muted); margin: 4px 0 6px }
+.attr span:first-child { color: var(--fg2); overflow: hidden; text-overflow: ellipsis; white-space: nowrap }
+.jauge { height: 7px; background: var(--bar-bg); border-radius: 4px; position: relative }
+.jauge b { position: absolute; left: 0; top: 0; bottom: 0; background: var(--bar); border-radius: 4px }
+.attr em { font-style: normal; text-align: right; font-variant-numeric: tabular-nums; color: var(--fg2) }
+.badge { display: inline-block; font: 500 11px var(--mono); padding: 1px 7px; border-radius: 999px; border: 1px solid var(--line); color: var(--fg2) }
+ul.vois { list-style: none; margin: 4px 0; padding: 0; display: grid; gap: 2px }
+ul.vois button { all: unset; cursor: pointer; font-size: 13px; color: var(--fg); display: flex; justify-content: space-between; gap: 8px; width: 100% }
+ul.vois button:hover, ul.vois button:focus-visible { text-decoration: underline }
+.vide { color: var(--muted); font-size: 13.5px }
+details.a { border: 0; padding: 0 }
+details.a > summary { list-style: none; cursor: pointer; border-radius: 4px }
+details.a > summary::-webkit-details-marker { display: none }
+details.a > summary:hover { background: var(--bg) }
+details.a[open] > summary span:first-child { color: var(--fg); font-weight: 500 }
+.det { font-size: 12.5px; line-height: 1.45; color: var(--fg2); background: var(--bg); border: 1px solid var(--line); border-radius: 6px; padding: 8px 10px; margin: 3px 0 8px; display: grid; gap: 5px; overflow-wrap: anywhere }
+.det b, .src b { color: var(--fg); font-weight: 600 }
+.gexpl { font-size: 12.5px; color: var(--fg2); margin: 4px 0 8px; line-height: 1.45 }
+.src { border-top: 1px solid var(--line); padding: 10px 0 }
+.src h3 { font: 600 15px/1.3 var(--display); margin: 0 }
+.src .four { color: var(--fg2); font-size: 13px; margin: 2px 0 6px }
+.src .kv { margin: 4px 0; font-size: 13px; grid-template-columns: 82px 1fr }
+aside a { color: var(--r0) }
+aside p { font-size: 13.5px }
+ul.puces { margin: 4px 0 8px; padding-left: 18px; font-size: 13.5px; display: grid; gap: 4px }
+</style>
+</head>
+<body>
+
+<header>
+  <h1>Explorateur du graphe mensuel</h1>
+  <p class="sub" id="sous-titre"></p>
+  <p class="avert" id="avert" hidden></p>
+  <div class="barre">
+    <div class="grp"><button class="chip" id="v-graphe" aria-pressed="true">Graphe</button><button class="chip" id="v-perf" aria-pressed="false">Performance face au S&amp;P 500</button></div>
+    <div class="grp mois-ctl" id="mois"><span class="lbl">Mois</span><button class="chip" id="m-prec" aria-label="Mois précédent">◀</button><select id="m-mois" aria-label="Mois"></select><select id="m-an" aria-label="Année"></select><button class="chip" id="m-suiv" aria-label="Mois suivant">▶</button><output id="m-lab" style="color:var(--muted);font-size:12.5px"></output><button class="chip" id="m-lecture" aria-pressed="false" title="Faire défiler les mois">▷ défiler</button></div>
+  </div>
+  <div class="grp" style="gap:10px;align-items:flex-end"><div class="frise" id="frise" role="group" aria-label="Frise des mois : cliquer pour afficher un mois"></div>
+    <div class="frise-leg"><span><i style="background:repeating-linear-gradient(135deg, color-mix(in srgb, var(--p-indice) 45%, transparent) 0 2px, transparent 2px 4px)"></i>avant 2010-06 : données partielles</span><span><i style="background:color-mix(in srgb, var(--p-indice) 55%, transparent)"></i>entraînement</span><span><i style="background:color-mix(in srgb, var(--a-etat) 75%, transparent)"></i>stress 2020</span><span><i style="background:color-mix(in srgb, var(--p-algo) 70%, transparent)"></i>validation</span><span><i style="background:repeating-linear-gradient(45deg, color-mix(in srgb, var(--a-region) 60%, transparent) 0 2px, transparent 2px 4px)"></i>test 2023+ (graphe seulement)</span><span><i style="background:var(--halo)"></i>mois affiché</span><span id="frise-survol" style="font:500 12.5px var(--mono);color:var(--fg)"></span></div>
+    <div class="grp" id="rels"><span class="lbl">Arêtes</span><button class="chip" id="rels-tout">tout / rien</button></div>
+    <div class="grp" id="anns"><span class="lbl">Entités</span></div>
+    <div class="grp" id="filtre-ac"><span class="lbl">Actionnaires communs</span>
+      <label style="font-size:13px">k <input id="ac-k" type="range" min="1" max="20" step="1" style="vertical-align:middle;width:110px"> <output id="ac-kv" style="font-variant-numeric:tabular-nums"></output></label>
+      <label style="font-size:13px"><input id="ac-ind" type="checkbox"> avec les fonds indiciels</label>
+    </div>
+    <div class="grp"><button class="chip" id="b-sources">Données et sources</button><button class="chip" id="b-lire">Comment lire</button><button class="chip" id="b-lexique">Lexique</button></div>
+    <input id="cherche" type="search" placeholder="Entreprise, ticker ou entité…" list="liste-noms" aria-label="Chercher une entreprise">
+    <datalist id="liste-noms"></datalist>
+  </div>
+</header>
+
+<div class="zone">
+  <div class="toile" id="toile">
+    <canvas id="c" role="img" aria-label="Graphe des membres du S&P 500 du mois choisi : nœuds = entreprises, arêtes = corrélation, concurrents, brevets, clients, fournisseurs, banques, partenaires, actionnaires communs"></canvas>
+    <div id="bulle" hidden></div>
+    <div class="aide">molette : zoom · glisser : déplacer · clic : nœud ou arête</div>
+  </div>
+  <aside id="fiche" aria-live="polite"></aside>
+</div>
+<section class="vue-perf" id="perf" hidden></section>
+
+<script id="donnees" type="application/json">__DONNEES__</script>
+<script>
+const source = document.getElementById('donnees').textContent.trim();
+if (!source.startsWith('{')) {
+  document.body.classList.add('template-mode');
+  document.body.innerHTML = '<main class="template-notice"><h1>Modèle de génération</h1><p>Ce fichier n’est pas la page à consulter. Ouvrez <code>explorateur.html</code> pour voir l’explorateur généré.</p><p>Le script <code>scripts/exporter_explorateur.py</code> injecte les données dans ce modèle.</p></main>';
+} else {
+const D = JSON.parse(source);
+const css = n => getComputedStyle(document.documentElement).getPropertyValue(n).trim();
+const COUL = () => D.relations.map((_, k) => css('--r' + k));
+const CA = t => css('--a-' + t);
+const NR = D.relations.length, R_AC = NR - 1; // dernière relation : actionnaires communs, filtrée dans la page
+const moisListe = D.liste_mois, CACHE = {}, ATTENTE = {};
+// par défaut : les liens économiques directs (les plus lisibles) ; corrélation, VTNIC, dirigeants, presse, 13F à cocher
+const PAR_DEFAUT = /^(Concurrents|Clients nommés|Fournisseurs \(Notes|Contrats|Événements)/;
+let M = moisListe[moisListe.length - 1], G = null, actives = D.relations.map(r => PAR_DEFAUT.test(r));
+// entités annexes affichées par défaut : État, banques, régions (les plus lisibles) ; les autres se cochent
+const annActives = Object.fromEntries((D.ordre_annexes || []).map(t => [t, ['etat', 'banque', 'region'].includes(t)]));
+// filtres d'affichage de l'arête « actionnaires communs » : valeurs par défaut = config.yaml, modifiables ici
+const AC = { k: (D.ac_defaut || {}).k || 5, avec: !!(D.ac_defaut || {}).avec_indiciels };
+let vue = { s: 1, x: 0, y: 0 }, sel = null; // sel = {type:'n', i} | {type:'a', k}
+const c = document.getElementById('c'), ctx = c.getContext('2d'), toile = document.getElementById('toile');
+const fiche = document.getElementById('fiche'), bulle = document.getElementById('bulle');
+const pct = x => (100 * x).toFixed(x < 0.001 ? 3 : 2) + ' %';
+// valeur brute → texte avec unité (formats : ig/donnees/unites.py)
+function argent(x) { const a = Math.abs(x); return a >= 1e12 ? (x / 1e12).toFixed(2) + ' T$' : a >= 1e9 ? (x / 1e9).toFixed(1) + ' Md$' : a >= 1e6 ? (x / 1e6).toFixed(1) + ' M$' : Math.round(x).toLocaleString('fr-FR') + ' $'; }
+function sig(x) { const a = Math.abs(x); if (x === 0) return "0"; return a >= 1000 ? Math.round(x).toLocaleString('fr-FR') : a >= 10 ? x.toFixed(1) : a >= 1 ? x.toFixed(2) : x.toPrecision(2); }
+function fmt(f, x, rang) {
+  if (f === 'presence') return rang >= 50 ? 'oui' : 'non';
+  if (x === null || x === undefined) return '–';
+  switch (f) {
+    case 'pct': return (x * 100).toFixed(Math.abs(x) < 0.1 ? 2 : 1) + ' %';
+    case 'pp': return (x >= 0 ? '+' : '') + (x * 100).toFixed(1) + ' pts';
+    case 'x': return sig(x) + ' ×';
+    case 'jours': return Math.round(x) + ' j';
+    case 'usd_log': return argent(Math.exp(x));
+    case 'usd_log1p': return argent(Math.expm1(x));
+    case 'compte_log1p': return Math.round(Math.expm1(x)).toLocaleString('fr-FR');
+    default: return sig(x);
+  }
+}
+const esc = s => String(s).replace(/[&<>"]/g, ch => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[ch]));
+
+// --- commandes
+const mlab = document.getElementById('m-lab'), selAn = document.getElementById('m-an'), selMois = document.getElementById('m-mois'), frise = document.getElementById('frise');
+const NOMS_MOIS = ['janvier', 'février', 'mars', 'avril', 'mai', 'juin', 'juillet', 'août', 'septembre', 'octobre', 'novembre', 'décembre'];
+const ENS = new Set(moisListe), ANNEES = [...new Set(moisListe.map(m => m.slice(0, 4)))];
+// période du mois de RENDEMENT qui suit la décision (entraînement ≤ 2020-12 hors stress 2020-02 → 2020-06 ; validation 2021-2022)
+const periodeDe = m => m < (D.debut_complet || '2010-06') ? 'p' : m > (D.fin_validation || '2022-12') ? 't' : periodeDe0(m);
+const periodeDe0 = m => { const [a, q] = m.split('-').map(Number), r = q === 12 ? (a + 1) + '-01' : a + '-' + String(q + 1).padStart(2, '0'); return r >= '2020-02' && r <= '2020-06' ? 's' : r >= '2021-01' ? 'v' : 'e'; };
+const libMois = m => NOMS_MOIS[+m.slice(5) - 1] + ' ' + m.slice(0, 4);
+selAn.innerHTML = ANNEES.map(a => `<option>${a}</option>`).join('');
+selMois.innerHTML = NOMS_MOIS.map((n, q) => `<option value="${String(q + 1).padStart(2, '0')}">${n}</option>`).join('');
+function versMois(a, q) {   // mois demandé, sinon le plus proche disponible
+  const m = a + '-' + q; if (ENS.has(m)) return m;
+  return moisListe.reduce((b, x) => Math.abs(new Date(x + '-01') - new Date(m + '-01')) < Math.abs(new Date(b + '-01') - new Date(m + '-01')) ? x : b);
+}
+selAn.onchange = () => charger(versMois(selAn.value, selMois.value));
+selMois.onchange = () => charger(versMois(selAn.value, selMois.value));
+frise.innerHTML = ANNEES.map(a => `<div class="an"><div class="cases">${NOMS_MOIS.map((n, q) => { const m = a + '-' + String(q + 1).padStart(2, '0'); return ENS.has(m) ? `<button data-m="${m}" class="${periodeDe(m)}" title="${libMois(m)}" aria-label="${libMois(m)}"></button>` : `<button class="absent" tabindex="-1" aria-hidden="true"></button>`; }).join('')}</div><span>${a}</span></div>`).join('');
+const survol = document.getElementById('frise-survol');
+frise.querySelectorAll('button[data-m]').forEach(b => {
+  b.onclick = () => charger(b.dataset.m);
+  b.onmouseenter = () => { survol.textContent = libMois(b.dataset.m) + ({ t: ' · période de test : graphe seulement', p: ' · données partielles (avant 2010-06)', e: ' · entraînement', s: ' · stress', v: ' · validation' })[b.className.split(' ')[0]]; };
+  b.onmouseleave = () => { survol.textContent = ''; };
+});
+function majSelecteurs(m) {
+  selAn.value = m.slice(0, 4); selMois.value = m.slice(5);
+  frise.querySelectorAll('button.cur').forEach(b => b.classList.remove('cur'));
+  const b = frise.querySelector(`button[data-m="${m}"]`); if (b) { b.classList.add('cur'); b.scrollIntoView({ block: 'nearest', inline: 'nearest' }); }
+}
+const decaler = d => { const k = Math.max(0, Math.min(moisListe.length - 1, moisListe.indexOf(M) + d)); if (moisListe[k] !== M) charger(moisListe[k]); };
+document.getElementById('m-prec').onclick = () => decaler(-1);
+document.getElementById('m-suiv').onclick = () => decaler(1);
+let minuterie = null;
+document.getElementById('m-lecture').onclick = e => {
+  const b = e.currentTarget;
+  if (minuterie) { clearInterval(minuterie); minuterie = null; b.setAttribute('aria-pressed', 'false'); b.textContent = '▷ défiler'; return; }
+  b.setAttribute('aria-pressed', 'true'); b.textContent = '❚❚ pause';
+  minuterie = setInterval(() => { if (moisListe.indexOf(M) >= moisListe.length - 1) { b.click(); return; } decaler(1); }, 1400);
+};
+document.addEventListener('keydown', e => { if (['INPUT', 'SELECT', 'TEXTAREA'].includes(e.target.tagName)) return; if (e.key === 'ArrowLeft') { decaler(-1); e.preventDefault(); } if (e.key === 'ArrowRight') { decaler(1); e.preventDefault(); } });
+// chargement d'un mois : fichier explorateur_mois/AAAA-MM.js (JSON gzip en base64), par balise <script> (marche sans serveur)
+window.chargerMoisDonnees = async (m, b64) => {
+  const oct = Uint8Array.from(atob(b64), ch => ch.charCodeAt(0));
+  const txt = await new Response(new Blob([oct]).stream().pipeThrough(new DecompressionStream('gzip'))).text();
+  CACHE[m] = JSON.parse(txt);
+  (ATTENTE[m] || []).forEach(f => f()); delete ATTENTE[m];
+};
+function lireMois(m) {
+  return new Promise((ok, ko) => {
+    if (CACHE[m]) return ok(CACHE[m]);
+    if (ATTENTE[m]) { ATTENTE[m].push(() => ok(CACHE[m])); return; }
+    ATTENTE[m] = [() => ok(CACHE[m])];
+    const sc = document.createElement('script'); sc.src = 'explorateur_mois/' + m + '.js';
+    sc.onerror = () => { delete ATTENTE[m]; ko(new Error('fichier du mois introuvable : explorateur_mois/' + m + '.js')); };
+    document.head.appendChild(sc);
+  });
+}
+const zr = document.getElementById('rels');
+document.getElementById('rels-tout').onclick = () => { const v = !actives.every(Boolean); actives = actives.map(() => v); zr.querySelectorAll('button.rel').forEach(b => b.setAttribute('aria-pressed', v)); dessiner(); };
+const za = document.getElementById('anns');
+(D.ordre_annexes || []).forEach(t => { const b = document.createElement('button'); b.className = 'chip rel ann'; b.dataset.t = t; b.setAttribute('aria-pressed', annActives[t]); b.innerHTML = `<i style="background:var(--a-${t})"></i>${esc(D.annexes[t].libelle)} <span class="cnt"></span>`; b.onclick = () => { annActives[t] = !annActives[t]; b.setAttribute('aria-pressed', annActives[t]); dessiner(); }; za.appendChild(b); });
+D.relations.forEach((r, k) => { const b = document.createElement('button'); b.className = 'chip rel'; b.setAttribute('aria-pressed', String(actives[k])); b.innerHTML = `<i style="background:var(--r${k})"></i>${esc(r)} <span class="cnt"></span>`; b.onclick = () => { actives[k] = !actives[k]; b.setAttribute('aria-pressed', actives[k]); dessiner(); }; zr.appendChild(b); });
+
+async function charger(m) {
+  mlab.textContent = 'chargement…'; majSelecteurs(m);
+  let g;
+  try { g = await lireMois(m); } catch (e) { mlab.textContent = ''; majSelecteurs(M); document.getElementById('sous-titre').textContent = e.message; return; }
+  const ancien = sel && sel.type === 'n' && G ? G.noeuds[sel.i].t : (sel && sel.type === 'x' && G ? G.annexes[sel.k].type + '|' + G.annexes[sel.k].nom : null);
+  M = m; G = g; majSelecteurs(m); mlab.textContent = '';
+  // la sélection suit l'entreprise (ou l'entité) d'un mois à l'autre
+  sel = null;
+  if (ancien) { const i = G.noeuds.findIndex(n => n.t === ancien); if (i >= 0) sel = { type: 'n', i }; else { const k = G.annexes.findIndex(x => x.type + '|' + x.nom === ancien); if (k >= 0) sel = { type: 'x', k }; } }
+  // index inverse : pour chaque entreprise, ses liens vers les entités annexes
+  G.annLiens = G.noeuds.map(() => []);
+  G.annexes.forEach((x, k) => x.l.forEach(([j, w]) => G.annLiens[j].push([k, w])));
+  const pre = moisListe.indexOf(m); [pre - 1, pre + 1].filter(q => q >= 0 && q < moisListe.length).forEach(q => lireMois(moisListe[q]).catch(() => {}));
+  const n = G.noeuds.length, rad = G.noeuds.filter(x => x.radie).length;
+  appliquerAC();
+  const cnt = D.relations.map(() => 0); G.aretes.forEach(a => cnt[a[2]]++);
+  zr.querySelectorAll('.cnt').forEach((s, k) => s.textContent = '(' + cnt[k] + ')');
+  const av = document.getElementById('avert');
+  if (m < (D.debut_complet || '2010-06')) {
+    const manque = Object.entries(G.couverture || {}).filter(([, v]) => v < 0.01).map(([r]) => r.replace(/ \(.*$/, ''));
+    av.hidden = false;
+    av.innerHTML = `<b>Données partielles avant juin 2010.</b> ${n} membres ont des cours ce mois-ci (environ 500 dans l'indice) ; ${G.rempli !== null && G.rempli !== undefined ? Math.round(100 * G.rempli) + ' % des attributs sont renseignés' : ''} (les comptes détaillés de la SEC ne commencent qu'en 2009). Liens absents ce mois-ci : ${manque.length ? esc(manque.join(', ')) : 'aucun'}. Ces mois ne servent pas à l'évaluation ; ils montrent ce qu'on savait déjà à l'époque.`;
+  } else if (m > (D.fin_validation || '2022-12')) {
+    av.hidden = false;
+    av.innerHTML = `<b>Période de test (2023 et après) : graphe seulement.</b> On voit les membres, les liens et les attributs connus à la fin du mois ; aucun rendement ni aucune performance n'est montré, et ces mois ne servent à aucun réglage. Les co-mentions de presse s'arrêtent en janvier 2024, les liens concurrents (TNIC) en 2023.`;
+  } else av.hidden = true;
+  const cntA = {}; G.annexes.forEach(x => cntA[x.type] = (cntA[x.type] || 0) + 1);
+  za.querySelectorAll('button[data-t]').forEach(b => b.querySelector('.cnt').textContent = '(' + (cntA[b.dataset.t] || 0) + ')');
+  document.getElementById('sous-titre').textContent = `Décision du ${G.date_decision} : ${n} membres disponibles (dont ${rad} aujourd'hui radiés), ${G.aretes.length} arêtes, ${G.annexes.length} entités (État, banques, régions, facteurs…) en couronne. Taille d'un point : poids dans l'indice. Les attributs sont les rangs du mois, en centiles (0 = le plus bas, 100 = le plus haut).`;
+  document.getElementById('liste-noms').innerHTML = G.noeuds.map(x => `<option value="${esc(x.t)} · ${esc(x.nom)}">`).join('') + G.annexes.map(x => `<option value="${esc(x.nom)}">`).join('');
+  const v = vue; ajuster(); if (G.dejaVu) vue = v; G.dejaVu = true; afficherFiche(); dessiner(); if (!document.getElementById('perf').hidden) dessinerPerf();
+}
+
+// Arête « actionnaires communs » : k plus forts voisins de chaque entreprise selon la mesure choisie
+// (avec ou sans gérants indiciels). G.ac = paires candidates [a, b, fcap_tous, fcap_hors_indiciels, n_gérants_communs].
+function appliquerAC() {
+  G.aretes = (G.aretes_base || (G.aretes_base = G.aretes.slice()));
+  const ac = G.ac || [], col = AC.avec ? 2 : 3, par = G.noeuds.map(() => []);
+  ac.forEach((p, k) => { if (p[col] > 0) { par[p[0]].push(k); par[p[1]].push(k); } });
+  const garde = new Set();
+  par.forEach(ks => ks.sort((x, y) => ac[y][col] - ac[x][col]).slice(0, AC.k).forEach(k => garde.add(k)));
+  G.aretes = G.aretes.concat([...garde].map(k => { const p = ac[k]; return [p[0], p[1], R_AC, p[col], p[2], p[3], p[4]]; }));
+  G.vois = G.noeuds.map(() => []);
+  G.aretes.forEach((a, k) => { G.vois[a[0]].push(k); G.vois[a[1]].push(k); });
+}
+document.getElementById('b-sources').onclick = () => { sel = { type: 'src' }; afficherFiche(); dessiner(); fiche.scrollTop = 0; };
+document.getElementById('b-lexique').onclick = () => { sel = { type: 'lex' }; afficherFiche(); dessiner(); fiche.scrollTop = 0; };
+document.getElementById('b-lire').onclick = () => { sel = { type: 'lire' }; afficherFiche(); dessiner(); fiche.scrollTop = 0; };
+const kIn = document.getElementById('ac-k'), kOut = document.getElementById('ac-kv'), indIn = document.getElementById('ac-ind');
+kIn.value = AC.k; kOut.textContent = AC.k; indIn.checked = AC.avec;
+kIn.oninput = () => { AC.k = +kIn.value; kOut.textContent = AC.k; sel = null; charger(M); };
+indIn.onchange = () => { AC.avec = indIn.checked; sel = null; charger(M); };
+
+// --- coordonnées
+let W = 0, H = 0, bornes = null;
+function ajuster() {
+  const r = toile.getBoundingClientRect(), dpr = window.devicePixelRatio || 1;
+  W = r.width; H = r.height; c.width = W * dpr; c.height = H * dpr; ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+  bornes = [-1.5, 1.5, -1.5, 1.5];          // membres dans le disque de rayon ~1, entités sur la couronne (1,32)
+  vue = { s: 1, x: 0, y: 0 };
+}
+function ecran(n) {
+  const [x0, x1, y0, y1] = bornes, m = 30, k = Math.min((W - 2 * m) / (x1 - x0 || 1), (H - 2 * m) / (y1 - y0 || 1));
+  const px = m + (n.x - x0) * k + (W - 2 * m - (x1 - x0) * k) / 2, py = m + (n.y - y0) * k + (H - 2 * m - (y1 - y0) * k) / 2;
+  return [px * vue.s + vue.x, py * vue.s + vue.y];
+}
+const rayon = n => Math.max(2.5, Math.sqrt(n.w) * 90) * Math.sqrt(vue.s);
+
+// --- dessin
+const selCourant = () => sel;
+function annVisible(x) { return annActives[x.type]; }
+// couronne : les entités AFFICHÉES se partagent tout le cercle, regroupées par type (un blanc entre deux types)
+function placerAnnexes() {
+  if (!G) return;
+  const vis = G.annexes.filter(annVisible), types = [...new Set(vis.map(x => x.type))];
+  const pas = 2 * Math.PI / Math.max(vis.length + 1.5 * types.length, 1);
+  let ang = -Math.PI / 2;
+  types.forEach(t => { ang += 0.75 * pas; vis.filter(x => x.type === t).forEach(x => { x.x = 1.3 * Math.cos(ang); x.y = 1.3 * Math.sin(ang); ang += pas; }); ang += 0.75 * pas; });
+}
+function dessiner() {
+  if (!G) return;
+  placerAnnexes();
+  const s0 = selCourant(), sel = (s0 && ['n', 'a', 'x'].includes(s0.type)) ? s0 : null; // panneaux sources / lecture : rien n'est grisé
+  const cc = COUL(); ctx.clearRect(0, 0, W, H);
+  const P = G.noeuds.map(ecran), PA = G.annexes.map(ecran);
+  const lieS = sel && sel.type === 'n' ? new Set(G.vois[sel.i]) : null;
+  const secS = sel && sel.type === 'n' ? G.noeuds[sel.i].s : null;
+  // entreprises reliées à l'entité annexe choisie
+  const lieX = sel && sel.type === 'x' ? new Map(G.annexes[sel.k].l.map(([j, w]) => [j, w])) : null;
+  // arêtes entre entreprises
+  G.aretes.forEach((a, k) => {
+    if (!actives[a[2]]) return;
+    const on = (lieS && lieS.has(k)) || (sel && sel.type === 'a' && sel.k === k);
+    ctx.strokeStyle = cc[a[2]]; ctx.globalAlpha = sel ? (on ? 0.95 : 0.04) : 0.18; ctx.lineWidth = on ? 2 : 0.7;
+    ctx.beginPath(); ctx.moveTo(...P[a[0]]); ctx.lineTo(...P[a[1]]); ctx.stroke();
+  });
+  // liens entreprise → entité : ceux de l'entité choisie, ou ceux de l'entreprise choisie
+  const liensAnn = [];
+  if (lieX) G.annexes[sel.k].l.forEach(([j, w]) => liensAnn.push([sel.k, j, w]));
+  if (sel && sel.type === 'n') G.annLiens[sel.i].forEach(([k, w]) => { if (annVisible(G.annexes[k])) liensAnn.push([k, sel.i, w]); });
+  liensAnn.forEach(([k, j, w]) => {
+    const x = G.annexes[k], mx = Math.max(...x.l.map(l => Math.abs(l[1])), 1e-9);
+    ctx.strokeStyle = CA(x.type); ctx.globalAlpha = 0.25 + 0.6 * Math.abs(w) / mx; ctx.lineWidth = 0.6 + 2 * Math.abs(w) / mx;
+    if (w < 0) ctx.setLineDash([4, 3]);
+    ctx.beginPath(); ctx.moveTo(...PA[k]); ctx.lineTo(...P[j]); ctx.stroke(); ctx.setLineDash([]);
+  });
+  ctx.globalAlpha = 1;
+  const etiq = [];   // étiquettes : posées à la fin, sans chevauchement, par priorité
+  G.noeuds.forEach((n, i) => {
+    const [x, y] = P[i], r = rayon(n);
+    const voisin = lieS && G.vois[i].some(k => lieS.has(k));
+    const memeSect = secS !== null && n.s === secS && n.s >= 0;
+    const relieX = lieX && lieX.has(i);
+    const vis = !sel || voisin || memeSect || relieX || (sel.type === 'n' && sel.i === i) || (sel.type === 'a' && (G.aretes[sel.k][0] === i || G.aretes[sel.k][1] === i));
+    ctx.globalAlpha = vis ? 1 : 0.2;
+    ctx.beginPath(); ctx.arc(x, y, r, 0, 7);
+    ctx.fillStyle = (sel && sel.type === 'n' && sel.i === i) ? css('--node-sel') : relieX ? CA(G.annexes[sel.k].type) : css('--node'); ctx.fill();
+    if (memeSect) { ctx.lineWidth = 2; ctx.strokeStyle = css('--halo'); ctx.stroke(); }
+    if (n.radie) { ctx.setLineDash([2, 2]); ctx.lineWidth = 1.2; ctx.strokeStyle = css('--fg'); ctx.stroke(); ctx.setLineDash([]); }
+    const choisi = sel && sel.type === 'n' && sel.i === i;
+    if (vis && (r > 6 || choisi || voisin || relieX)) etiq.push({ t: n.t, x, y: y - r - 3, al: 'center', prio: (choisi ? 1e6 : 0) + (voisin || relieX ? 1e3 : 0) + (relieX ? 100 * Math.abs(lieX.get(i)) : 0) + r, gras: choisi, coul: css('--fg') });
+  });
+  // entités annexes : carrés de couleur sur la couronne, nom affiché (court) pour les types peu nombreux
+  const dejaLie = sel && sel.type === 'n' ? new Set(G.annLiens[sel.i].map(l => l[0])) : null;
+  G.annexes.forEach((x, k) => {
+    if (!annVisible(x)) return;
+    const [px, py] = PA[k], on = (sel && sel.type === 'x' && sel.k === k) || (dejaLie && dejaLie.has(k));
+    const r = (x.type === 'fonds' || x.type === 'secteur' ? 4 : 6.5) * Math.sqrt(vue.s);
+    ctx.globalAlpha = sel && !on ? 0.35 : 1;
+    ctx.fillStyle = CA(x.type); ctx.beginPath();
+    ctx.roundRect ? ctx.roundRect(px - r, py - r, 2 * r, 2 * r, 2) : ctx.rect(px - r, py - r, 2 * r, 2 * r); ctx.fill();
+    if (on) { ctx.lineWidth = 2; ctx.strokeStyle = css('--fg'); ctx.stroke(); }
+    const ang = Math.atan2(x.y, x.x), droite = Math.cos(ang) >= 0;
+    const lab = x.nom.length > 34 ? x.nom.slice(0, 33).replace(/[\s,]+\S*$/, '') + '…' : x.nom;
+    etiq.push({ t: lab, x: px + (droite ? r + 4 : -r - 4), y: py + 3.5, al: droite ? 'left' : 'right', prio: (on ? 2e6 : 5e3) + (['etat', 'region', 'banque', 'facteur'].includes(x.type) ? 50 : 0), gras: on, coul: on ? css('--fg') : css('--fg2'), petit: true });
+  });
+  ctx.globalAlpha = 1;
+  // pose des étiquettes : la plus prioritaire d'abord, on saute celles qui chevauchent une étiquette déjà posée
+  const poses = [];
+  etiq.sort((a, b) => b.prio - a.prio).forEach(e => {
+    ctx.font = (e.gras ? '600 ' : '') + (e.petit ? '10.5px' : '11px') + ' IBM Plex Sans, sans-serif';
+    const w = ctx.measureText(e.t).width, h = 12, x0 = e.al === 'center' ? e.x - w / 2 : e.al === 'left' ? e.x : e.x - w;
+    const bx = [x0 - 2, e.y - h + 2, x0 + w + 2, e.y + 3];
+    if (bx[2] < 0 || bx[0] > W || bx[3] < 0 || bx[1] > H) return;
+    if (poses.some(q => bx[0] < q[2] && bx[2] > q[0] && bx[1] < q[3] && bx[3] > q[1])) return;
+    poses.push(bx);
+    ctx.lineWidth = 3; ctx.strokeStyle = css('--surface'); ctx.textAlign = e.al; ctx.strokeText(e.t, e.x, e.y);   // liseré : lisible sur les traits
+    ctx.fillStyle = e.coul; ctx.fillText(e.t, e.x, e.y);
+  });
+}
+
+// --- détection
+function trouver(mx, my) {
+  const P = G.noeuds.map(ecran);
+  let best = null, d = 1e9;
+  G.annexes.forEach((x, k) => { if (!annVisible(x)) return; const [px, py] = ecran(x), dd = Math.hypot(px - mx, py - my); if (dd < 9 && dd < d) { d = dd; best = { type: 'x', k }; } });
+  if (best) return best;
+  G.noeuds.forEach((n, i) => { const dd = Math.hypot(P[i][0] - mx, P[i][1] - my); if (dd < Math.max(rayon(n) + 3, 6) && dd < d) { d = dd; best = { type: 'n', i }; } });
+  if (best) return best;
+  d = 6;
+  G.aretes.forEach((a, k) => {
+    if (!actives[a[2]]) return;
+    const [x1, y1] = P[a[0]], [x2, y2] = P[a[1]], vx = x2 - x1, vy = y2 - y1, l = vx * vx + vy * vy || 1;
+    const t = Math.max(0, Math.min(1, ((mx - x1) * vx + (my - y1) * vy) / l)), dd = Math.hypot(x1 + t * vx - mx, y1 + t * vy - my);
+    if (dd < d) { d = dd; best = { type: 'a', k }; }
+  });
+  return best;
+}
+
+// --- fiche
+// Explications de chaque type de lien, écrites pour être comprises sans connaissance de la finance.
+// Ordre : en une phrase, une image, comment on le mesure, lecture des chiffres, pourquoi ça compte, limites, exemple,
+// puis le détail technique replié.
+const EXPLD = {
+  'Corrélation résiduelle (12 mois)': {
+    phrase: "Deux actions dont les prix montent et baissent souvent les mêmes jours, en dehors des mouvements de toute la Bourse.",
+    image: "Imaginez deux bouchons sur l'eau. Quand une vague passe (la Bourse entière monte ou baisse), tous les bouchons bougent : ça ne dit rien de particulier. Mais si deux bouchons bougent encore ensemble une fois la vague retirée, c'est qu'un même courant les relie.",
+    mesure: "Chaque jour, on regarde de combien chaque action a monté ou baissé, puis on retire ce qui s'explique par le mouvement général de la Bourse. On compare ensuite ces « mouvements propres » sur la dernière année. Chaque entreprise est reliée aux 5 entreprises qui bougent le plus comme elle. On refait le calcul chaque mois.",
+    lecture: "Le chiffre va de 0 (aucun lien) à 1 (elles bougent exactement ensemble). Vers 0,2 : lien faible. Vers 0,5 : elles partagent beaucoup de leurs mouvements. Au-delà de 0,8 : presque le même titre (par exemple deux catégories d'actions d'une même société). Le « rang du mois » dit si ce lien est fort comparé aux autres liens du même mois.",
+    pourquoi: "Deux actions qui bougent ensemble subissent souvent les mêmes influences (prix du pétrole, taux d'intérêt, mode d'investissement). Pour un portefeuille, c'est surtout une question de prudence : détenir les deux, c'est presque parier deux fois sur la même chose.",
+    limites: "C'est un constat sur le passé, pas une promesse pour l'avenir. Ce lien change beaucoup d'un mois à l'autre. Il ne dit pas laquelle des deux entreprises influence l'autre.",
+    exemple: "Deux compagnies pétrolières, deux banques régionales, deux fabricants de puces électroniques.",
+    technique: "Rendements quotidiens résiduels d'un modèle de marché (r_i − β_i r_m) sur 252 séances, corrélation de Pearson, k = 5 plus fortes ; cours connus à la date de décision seulement. Force transmise au modèle : rang du mois parmi les arêtes de ce type."
+  },
+  'Concurrents (TNIC)': {
+    phrase: "Deux entreprises qui vendent des produits semblables : des concurrentes.",
+    image: "Si deux magasins décrivent leurs rayons avec presque les mêmes mots, il y a de fortes chances qu'ils vendent la même chose et se disputent les mêmes clients.",
+    mesure: "Chaque année, toute entreprise cotée en Bourse américaine publie un rapport annuel où elle décrit ses produits. Deux chercheurs (Hoberg et Phillips) comparent ces descriptions mot à mot : plus le vocabulaire se ressemble, plus les produits sont proches. Chaque entreprise est reliée à ses 5 concurrentes les plus proches, d'après le rapport déjà publié au moment de la décision.",
+    lecture: "Le chiffre va de 0 à 1 ; il est en général petit (0,01 à 0,3) car deux rapports ne sont jamais identiques. Plus il est grand, plus les produits sont interchangeables.",
+    pourquoi: "Ce qui arrive à une concurrente concerne l'autre : une guerre des prix touche les deux ; un concurrent en difficulté peut laisser des clients à prendre.",
+    limites: "Fondé sur les mots : deux entreprises qui emploient le même jargon peuvent être reliées sans vraiment se concurrencer. Les données s'arrêtent en 2023.",
+    exemple: "Visa et Mastercard, Home Depot et Lowe's, Coca-Cola et PepsiCo.",
+    technique: "TNIC-3 (Hoberg & Phillips 2010, 2016) : similarité cosinus des vecteurs de mots de la section Business du 10-K ; année publiée avant la décision ; k = 5."
+  },
+  'Brevets (KPSS)': {
+    phrase: "Deux entreprises qui inventent dans les mêmes domaines techniques.",
+    image: "Si deux entreprises déposent leurs inventions dans les mêmes « rayons » d'une bibliothèque des brevets (informatique, médicaments, moteurs…), elles travaillent sur des technologies voisines, même si elles ne vendent pas la même chose.",
+    mesure: "Un brevet est un titre qui protège une invention ; chacun est classé dans un domaine technique. Pour chaque entreprise, on regarde comment ses brevets des 5 dernières années se répartissent entre domaines, puis on compare ces répartitions. Il faut au moins 20 brevets en 5 ans pour avoir ce lien.",
+    lecture: "Le chiffre va de 0 à 1. Au-dessus de 0,9, les deux entreprises innovent presque dans les mêmes domaines. Ces liens changent lentement.",
+    pourquoi: "Des chercheurs ont montré que le prix d'une action suit, avec du retard, celui des entreprises qui partagent ses technologies : les investisseurs voient mal ces liens entre secteurs différents.",
+    limites: "Les entreprises qui déposent peu de brevets (banques, magasins) n'ont pas ce lien. Les données s'arrêtent fin 2025.",
+    exemple: "Apple reliée à Microsoft, Intel ou Oracle.",
+    technique: "Base KPSS (Kogan, Papanikolaou, Seru, Stoffman) ; classes CPC à 4 caractères, brevets délivrés sur 5 ans, similarité cosinus ; seuil de 20 brevets (config.yaml → brevets.min_brevets). Lee, Sun, Wang & Zhang (2019)."
+  },
+  'Clients nommés (Notes SEC)': {
+    phrase: "Une entreprise (le fournisseur) déclare que l'autre est l'un de ses plus gros clients.",
+    image: "C'est comme un artisan qui réalise une grosse part de son chiffre d'affaires avec un seul grand magasin : si le magasin va mal ou change de fournisseur, l'artisan en souffre directement.",
+    mesure: "Les règles américaines obligent une entreprise à signaler tout client qui représente au moins 10 % de ses ventes. On lit ces déclarations dans ses comptes, on reconnaît le nom du client parmi les entreprises suivies (en vérifiant que ce n'est pas une autre société au nom proche), et on relève la part de ses ventes réalisée avec ce client. Le lien apparaît le jour où le document est publié et disparaît s'il n'est pas confirmé dans les 15 mois.",
+    lecture: "Le chiffre est la part des ventes du fournisseur faite avec ce client : 20 % veut dire qu'un cinquième de ses ventes dépend de ce seul client. « Part non publiée » : le client est nommé sans pourcentage, donc au moins 10 %. « Âge de l'information » : depuis combien de mois le document qui établit le lien est paru.",
+    pourquoi: "C'est le lien le mieux étudié : quand un gros client annonce de bonnes ou mauvaises nouvelles, le prix de l'action du fournisseur réagit souvent avec retard, parce que les investisseurs ne font pas tout de suite le lien.",
+    limites: "Seuls les clients pesant au moins 10 % sont connus, et seuls ceux qui font partie de l'indice deviennent des liens. Il y a donc peu de liens.",
+    exemple: "Clorox, General Mills ou Procter & Gamble → Walmart ; Skyworks ou Qorvo → Apple.",
+    technique: "Notes XBRL de la SEC, axe MajorCustomers, parts ConcentrationRiskPercentage sur le chiffre d'affaires total (parts de segment écartées) ; rapprochement des noms au CIK ; validité 15 mois. Cohen & Frazzini (2008)."
+  },
+  'Fournisseurs (Notes SEC)': {
+    phrase: "Le même lien, vu de l'autre côté : cette entreprise est citée comme gros client par ce fournisseur.",
+    image: "Le grand magasin de l'exemple précédent : il a un artisan qui dépend beaucoup de lui. Si l'artisan disparaît, le magasin doit trouver un remplaçant, ce qui est plus ou moins facile selon le produit.",
+    mesure: "Mêmes déclarations que pour le lien « clients », lues dans l'autre sens. Le chiffre affiché reste la part des ventes du FOURNISSEUR (les achats du client ne sont pas publiés).",
+    lecture: "Un chiffre élevé veut dire que le fournisseur dépend beaucoup de ce client ; pour le client, la question est de savoir si ce fournisseur est facile à remplacer.",
+    pourquoi: "Un problème chez un fournisseur difficile à remplacer (pièce unique, savoir-faire rare) peut perturber le client.",
+    limites: "Un client a souvent des dizaines de fournisseurs qui ne le citent pas (ils sont sous le seuil de 10 %).",
+    exemple: "Walmart a pour fournisseurs Clorox, General Mills, Hasbro…",
+    technique: "Arête client inversée ; force = part des ventes du fournisseur. Barrot & Sauvagnat (2016) sur la propagation des chocs fournisseurs."
+  },
+  'Participations (mise en équivalence)': {
+    phrase: "L'une des deux entreprises possède une part importante de l'autre (en général entre 20 % et 50 %).",
+    image: "Comme un investisseur qui possède un tiers d'une boulangerie : il n'en décide pas tout, mais une part des bénéfices de la boulangerie lui revient chaque année.",
+    mesure: "Les entreprises indiquent dans leurs comptes les sociétés dont elles détiennent une part importante. On relève ces noms et on les rattache aux entreprises suivies.",
+    lecture: "Lien présent ou absent, sans chiffre de force. L'âge de l'information indique depuis quand le dernier document le confirme.",
+    pourquoi: "Les résultats de la société détenue remontent en partie dans les comptes de l'actionnaire : les nouvelles de l'une touchent l'autre.",
+    limites: "Très peu de liens, et seulement entre entreprises de l'indice.",
+    exemple: "Berkshire Hathaway et Kraft Heinz ; Coca-Cola et Monster Beverage.",
+    technique: "Notes XBRL, axe EquityMethodInvesteeName ; validité 15 mois ; arête non orientée de force fixe (rang 1)."
+  },
+  'Contrats importants (8-K 1.01)': {
+    phrase: "Les deux entreprises ont signé ensemble un accord commercial important (fourniture, distribution, licence, partenariat) qu'elles ont dû déclarer publiquement.",
+    image: "Quand une entreprise signe un très gros contrat (fourniture, distribution, licence, rachat), elle doit l'annoncer aux investisseurs dans un communiqué officiel. Ce lien repère les deux signataires.",
+    mesure: "On lit le texte de ces annonces officielles (rubrique « accord important ») et on cherche le nom exact d'une autre entreprise suivie. On écarte les banques (comptées à part comme prêteurs), les agences de notation et les fournisseurs d'indices, qui sont cités sans être de vrais partenaires. Les fusions, rachats et scissions annoncés sont aussi écartés : ce sont des événements ponctuels, comptés à part dans la caractéristique « opération annoncée » de chaque entreprise. Le lien reste 15 mois.",
+    lecture: "La force est le nombre d'accords qui citent les deux entreprises sur 15 mois, plus log(1 + montant en millions de dollars) quand le montant est connu : un accord de 1 milliard de dollars pèse environ 8 de plus qu'un accord sans montant. Un lien récent signale un accord tout neuf.",
+    pourquoi: "Un gros contrat crée une dépendance (revenus attendus, engagements) que les comptes ne montreront que plus tard.",
+    limites: "Le montant est lu par un modèle de langue spécialisé en finance (Fino1-8B, sur la machine) et gardé seulement si une citation exacte du texte le confirme : connu pour environ la moitié des accords. Peu de liens (3,5 % des entreprises-mois).",
+    exemple: "Un fabricant qui signe un contrat de fourniture sur plusieurs années avec un grand distributeur.",
+    technique: "Textes des 8-K de la SEC, section Item 1.01 ; nom exact (forme juridique exigée pour un nom d'un mot) ; scripts/extraire_contreparties_8k.py ; validité 15 mois. Fino1-8B (scripts/fino1_contrats.py) : nature, montant, durée, non-annulabilité, chaque valeur appuyée par une citation vérifiée mot pour mot (DEC-48, DEC-97) ; force = nombre d'accords + log(1 + montant / 1 M$)."
+  },
+  'Fournisseurs probables (VTNIC)': {
+    phrase: "Une entreprise qui fabrique probablement ce dont l'autre a besoin pour produire : un fournisseur « en amont », déduit des descriptions d'activité.",
+    image: "Une boulangerie a besoin de farine : même si elle ne nomme pas son meunier, on peut deviner que les meuniers sont ses fournisseurs probables.",
+    mesure: "Les chercheurs Frésard, Hoberg et Phillips comparent le vocabulaire des rapports annuels avec la table officielle des échanges entre industries (qui achète quoi à qui dans l'économie américaine). Ils en déduisent, pour chaque paire d'entreprises, la probabilité que l'une fournisse l'autre.",
+    lecture: "Le chiffre est un score de proximité verticale : plus il est haut, plus il est probable que l'une fournisse l'autre.",
+    pourquoi: "Les chocs se propagent le long de la chaîne d'approvisionnement : une hausse de la demande chez le client finit par toucher ses fournisseurs, souvent avec retard en Bourse.",
+    limites: "C'est une probabilité tirée des mots, pas un contrat déclaré. Données annuelles.",
+    exemple: "Un fabricant de puces relié à un fabricant d'ordinateurs.",
+    technique: "VTNIC (Frésard, Hoberg & Phillips 2020) : similarité 10-K × tableaux entrées-sorties du BEA ; année publiée avant la décision ; k plus forts."
+  },
+  'Clients probables (VTNIC)': {
+    phrase: "Le même lien vu de l'autre côté : une entreprise qui achète probablement les produits de l'autre (« en aval »).",
+    image: "Le meunier de l'exemple : les boulangeries sont ses clients probables.",
+    mesure: "Même calcul que pour les fournisseurs probables, lu dans l'autre sens.",
+    lecture: "Score de proximité verticale : plus il est haut, plus l'autre entreprise est un débouché probable.",
+    pourquoi: "Quand les clients probables vont bien, les ventes futures du fournisseur suivent.",
+    limites: "Probabilité tirée des descriptions, pas un contrat déclaré.",
+    exemple: "Un fabricant d'ordinateurs relié à un fabricant de puces.",
+    technique: "VTNIC (Frésard, Hoberg & Phillips 2020), direction aval."
+  },
+  'Dirigeants communs (formulaires 3/4/5)': {
+    phrase: "Une même personne siège ou dirige dans les deux entreprises (administrateur, directeur…).",
+    image: "Comme une personne qui fait partie de deux conseils de quartier : ce qui se décide dans l'un passe naturellement dans l'autre.",
+    mesure: "Les dirigeants et administrateurs doivent déclarer à la SEC leurs actions dans l'entreprise (formulaires 3, 4 et 5). On repère les personnes qui déclarent pour deux entreprises de l'indice. Les « personnes » liées à plus de 5 membres (fonds, sociétés holding) sont écartées.",
+    lecture: "Le chiffre est le nombre de personnes en commun.",
+    pourquoi: "Les entreprises qui partagent des administrateurs adoptent souvent les mêmes pratiques (rachats d'actions, rémunérations, acquisitions) et l'information circule entre elles.",
+    limites: "Un lien de gouvernance, pas d'activité. Le nom de la personne n'est pas affiché.",
+    exemple: "Deux grandes entreprises qui partagent un administrateur indépendant.",
+    technique: "Formulaires SEC 3/4/5 (rapportant), validité 24 mois ; plafonnement à 5 membres par personne (scripts/extraire_insiders.py)."
+  },
+  'Événements (8-K 1.01 fusion, 1.02, 2.01 ; ½ par mois)': {
+    phrase: "Les deux entreprises sont citées ensemble dans une annonce d'opération : fusion, rachat, fin d'un accord important.",
+    image: "Un faire-part : il signale qu'il vient de se passer quelque chose entre deux familles, mais l'effet s'estompe avec le temps.",
+    mesure: "On relève les annonces officielles (8-K) de fusion, de rachat d'actifs ou de fin d'accord qui citent une autre entreprise suivie. Le lien perd la moitié de sa force chaque mois.",
+    lecture: "La force vaut 1 le mois de l'annonce, puis 0,5, 0,25… : un lien fort est un événement récent.",
+    pourquoi: "Une opération entre deux entreprises change leurs perspectives à toutes les deux, et le marché met parfois du temps à l'intégrer.",
+    limites: "Très peu de liens (1,4 % des entreprises-mois).",
+    exemple: "Un rachat annoncé entre deux membres de l'indice.",
+    technique: "8-K items 1.01 (fusion), 1.02, 2.01 ; demi-vie d'un mois (DEC-80)."
+  },
+  'Co-mentions dans la presse (FNSPID, 3 mois)': {
+    phrase: "Les deux entreprises apparaissent souvent ensemble dans les mêmes articles de presse financière.",
+    image: "Si deux noms reviennent souvent dans les mêmes conversations, c'est que les gens les associent : concurrents, partenaires, ou simplement le même sujet du moment.",
+    mesure: "On compte, sur les 3 derniers mois, les articles de presse financière qui citent les deux entreprises (base FNSPID, près de 2 millions d'articles rattachés).",
+    lecture: "Le chiffre est le nombre d'articles en commun sur 3 mois.",
+    pourquoi: "Les investisseurs qui lisent une nouvelle sur l'une pensent à l'autre : l'attention et les flux d'achat se répartissent entre les deux.",
+    limites: "La base s'arrête en janvier 2024. Les très grandes entreprises sont citées partout.",
+    exemple: "Apple et Samsung, Boeing et Airbus.",
+    technique: "FNSPID (Dong et al. 2024), fenêtre glissante de 3 mois, date de publication de l'article."
+  },
+  'Actionnaires communs (13F)': {
+    phrase: "Deux entreprises dont les actions appartiennent en grande partie aux mêmes gestionnaires de fonds.",
+    image: "Pensez à deux maisons dont les mêmes propriétaires possèdent une grande part. Si ces propriétaires ont soudain besoin d'argent, ils vendront un peu des deux maisons en même temps, et les deux prix baisseront ensemble, même si rien n'a changé dans les maisons elles-mêmes.",
+    mesure: "Les grands gestionnaires de fonds (ceux qui gèrent plus de 100 millions de dollars) doivent publier tous les trois mois la liste des actions qu'ils détiennent. Pour deux entreprises, on repère les gestionnaires qui possèdent les deux, et on calcule quelle part de la valeur totale des deux entreprises ils détiennent ensemble. On met à part les fonds « indiciels » (qui achètent automatiquement toutes les entreprises de l'indice, comme Vanguard ou BlackRock) : ils sont présents partout, donc ils ne distinguent aucune paire. Chaque entreprise est reliée à ses 5 paires les plus fortes. Les listes ne sont publiées que 45 jours après la fin du trimestre : on attend ce délai.",
+    lecture: "Un chiffre de 38 % veut dire : les gestionnaires présents dans les deux entreprises possèdent ensemble 38 % de leur valeur totale. Pour les liens affichés, il est presque toujours entre 30 % et 50 %, d'où l'intérêt du « rang du mois » pour comparer. « Gestionnaires en commun » : combien de fonds différents détiennent les deux. Peu de gestionnaires pour un chiffre élevé = quelques gros propriétaires, donc un risque de ventes simultanées plus fort. La case « avec les gérants passifs » montre ce que donnerait la mesure en comptant aussi les fonds indiciels.",
+    pourquoi: "Trois raisons. 1) Ventes en même temps : quand des fonds doivent rendre de l'argent à leurs clients, ils vendent un peu de tout ce qu'ils possèdent ; les deux actions baissent alors ensemble sans raison liée aux entreprises. 2) Ces baisses « forcées » sont souvent suivies d'un rebond : des chercheurs ont montré que ces paires bougent ensemble plus que de raison, puis que cet excès se corrige. 3) Même style : les mêmes fonds aiment le même genre d'entreprises (croissance rapide, dividendes réguliers…) ; quand ce genre passe de mode, toutes baissent ensemble, quel que soit leur secteur.",
+    limites: "Les très grandes entreprises sont presque toujours reliées entre elles, simplement parce que tous les grands fonds les possèdent : le lien dit alors « deux géantes », pas « deux entreprises qui se ressemblent ». Dans nos tests (2010–2020), ce lien ne permet pas à lui seul de prévoir la hausse ou la baisse du mois suivant. Il est surtout utile pour repérer des actions qui risquent de baisser ensemble.",
+    exemple: "Netflix reliée à Salesforce, Activision ou Illumina : des entreprises de croissance aimées des mêmes fonds (lien de « style »). Apple reliée à Visa, Microsoft, JPMorgan : des géantes présentes dans tous les portefeuilles (lien de taille).",
+    technique: "Déclarations 13F (base Backus-Conlon-Sinkinson jusqu'en 2013, puis jeux SEC) ; mesure d'Antón & Polk (2014) : FCAP(i, j) = Σ sur les gérants communs de (V_i + V_j) / (capitalisation_i + capitalisation_j) ; part des gérants passifs (Vanguard, BlackRock, State Street et gérants à part active < 30 %) retirée par défaut ; visible 45 jours après le trimestre ; k = 5 (réglable). Valeur détenue par entreprise plafonnée à sa capitalisation. Coval & Stafford (2007), Lou (2012) sur les ventes forcées."
+  }
+};
+const EXPL = Object.fromEntries(Object.entries(EXPLD).map(([k, v]) => [k, v.phrase]));
+function sectionsExpl(r) {
+  const e = EXPLD[r];
+  if (!e) return '';
+  const S = [['Une image pour comprendre', 'image'], ['Comment on le mesure', 'mesure'], ['Comment lire les chiffres', 'lecture'],
+             ['Pourquoi ça peut compter', 'pourquoi'], ['À garder en tête', 'limites'], ['Exemple', 'exemple'],
+             ['Pour aller plus loin (technique)', 'technique']];
+  return `<p class="gexpl" style="font-size:13.5px;color:var(--fg)"><b>En une phrase.</b> ${esc(e.phrase)}</p>` +
+    S.filter(([, k]) => e[k]).map(([t, k], q) => `<details ${q < 1 ? 'open' : ''}><summary>${esc(t)}</summary><p class="gexpl">${esc(e[k])}</p></details>`).join('');
+}
+function moisTexte(x) { return x >= 0.999 ? '3 ans ou plus' : Math.max(1, Math.round(x * 36)) + ' mois'; }
+const LEXIQUE = [
+  ['Action', "Petite part du capital d'une entreprise, qui s'achète et se vend en Bourse. Son prix monte et baisse chaque jour."],
+  ['Capitalisation boursière', "Valeur totale d'une entreprise en Bourse : prix d'une action × nombre d'actions. Apple valait environ 1 300 milliards de dollars fin 2019."],
+  ['Indice S&P 500', "Liste des 500 plus grandes entreprises cotées aux États-Unis, utilisée comme référence de la Bourse américaine. Ce graphe montre ses membres chaque mois."],
+  ['Poids dans l\'indice', "Place d'une entreprise dans l'indice, proportionnelle à sa valeur en Bourse (en ne comptant que les actions qui s'échangent librement). La taille de chaque point du graphe."],
+  ['Rendement', "Gain ou perte sur une période, en pourcentage : une action qui passe de 100 à 105 $ a un rendement de +5 %."],
+  ['Mouvement « hors marché »', "Ce qui reste du mouvement d'une action une fois retiré celui de toute la Bourse : ce qui lui est propre."],
+  ['Corrélation', "Mesure de 0 à 1 (ou −1 à 1) de la tendance de deux séries à bouger ensemble."],
+  ['Rang du mois / centile', "Classement d'une valeur parmi toutes les entreprises du mois, ramené de 0 (la plus basse) à 100 (la plus haute). 75 veut dire : plus haute que 75 % des entreprises. C'est ce que le modèle reçoit, pour que les mois restent comparables."],
+  ['Secteur', "Grand domaine d'activité (banques, pétrole, santé…). Ici, 49 secteurs définis par les chercheurs Fama et French, d'après le code d'activité déclaré par l'entreprise."],
+  ['SEC', "Le gendarme de la Bourse américaine. Les entreprises cotées doivent lui transmettre leurs comptes et annonces, publiés ensuite pour tous."],
+  ['Rapport annuel (10-K)', "Document obligatoire publié chaque année par une entreprise cotée : activité, risques, comptes complets."],
+  ['Annonce officielle (8-K)', "Communiqué obligatoire publié dans les jours qui suivent un événement important : résultats, contrat majeur, changement de dirigeant, rachat…"],
+  ['Déclaration 13F', "Liste des actions détenues, publiée chaque trimestre par tout gestionnaire de fonds de plus de 100 millions de dollars."],
+  ['Gestionnaire de fonds actif', "Professionnel qui choisit lui-même les actions à acheter pour ses clients."],
+  ['Fonds indiciel (passif)', "Fonds qui achète automatiquement toutes les entreprises d'un indice dans leurs proportions (Vanguard, BlackRock…), sans choisir."],
+  ['Bêta', "Sensibilité d'une action à un facteur : un bêta de 2 au pétrole veut dire que l'action tend à monter de 2 % quand le pétrole monte de 1 %."],
+  ['Momentum', "Tendance récente du prix : une action qui a beaucoup monté sur un an a un fort momentum."],
+  ['Volatilité', "Ampleur des variations de prix : une action très volatile monte et baisse fortement."],
+  ['Valorisation', "Prix payé par rapport à ce que l'entreprise rapporte (bénéfices, ventes, trésorerie). « Peu chère » = prix bas par rapport à ses résultats."],
+  ['Marge', "Part de chaque dollar de ventes qui reste à l'entreprise après ses coûts."],
+  ['Flux de trésorerie', "Argent réellement encaissé par l'entreprise sur une période, plus difficile à embellir que le bénéfice comptable."],
+  ['Vente à découvert', "Pari sur la baisse : emprunter une action pour la vendre, en espérant la racheter moins cher plus tard."],
+  ['Brevet', "Titre qui protège une invention pendant environ 20 ans."],
+  ['Mise en équivalence', "Façon de compter une participation de 20 à 50 % dans une autre société : on intègre sa part de ses bénéfices."],
+  ['Date de connaissance (point-in-time)', "Règle de ce graphe : une information n'est utilisée qu'à partir du jour où elle a été publiée. On ne voit jamais l'avenir."],
+  ['Signal académique (OSAP)', "Mesure publiée par des chercheurs comme associée aux rendements futurs, recalculée par le projet Open Source Asset Pricing."]
+];
+function panneauLexique() {
+  fiche.innerHTML = `<p class="lbl">Les mots du graphe</p><h2>Lexique</h2><p class="gexpl">Les termes utilisés dans cet explorateur, expliqués simplement.</p>
+    <dl class="kv" style="grid-template-columns:1fr">${LEXIQUE.map(([m, d]) => `<dt style="color:var(--fg);font-weight:600;margin-top:6px">${esc(m)}</dt><dd>${esc(d)}</dd>`).join('')}</dl>`;
+}
+
+function srcLignes(keys) {
+  return keys.map(k => (D.sources || {})[k]).filter(Boolean).map(x => `<b>${esc(x.nom)}</b> — ${esc(x.fournisseur)}. ${esc(x.datation)}`).join('<br>') || '–';
+}
+// libellé court d'un attribut : sa définition (unites.py), coupée au premier détail entre parenthèses ou à 60 caractères
+function libCourt(col, u) {
+  let t = (u && u[1]) || col;
+  if (col.startsWith('osap_') || t === col) return col.replace(/^osap_/, '').replace(/_/g, ' ');
+  t = t.split(/ \(|[:;]/)[0].trim();
+  return t.length > 60 ? t.slice(0, 59).replace(/\s+\S*$/, '') + '…' : t;
+}
+function detailAttr(k, col, u, b, v) {
+  const o = col.startsWith('osap_') ? (D.osap_doc || {})[col.slice(5)] : null;
+  const pres = u[0] === 'presence';
+  let h = `<div><b>Définition.</b> ${esc(u[1])}</div><div><b>Nom technique.</b> <code>${esc(col)}</code></div>`;
+  if (o) h += `<div><b>Article d'origine.</b> ${esc(o[0])}${o[1] ? ' : ' + esc(o[1]) : ''}.</div>` + (o[2] ? `<div><b>Calcul (OSAP, en anglais).</b> ${esc(o[2])}</div>` : '');
+  h += `<div><b>Unité.</b> ${esc((D.formats || {})[u[0]] || '')}${!pres && b !== null && b !== undefined ? ' Valeur ce mois-ci : ' + esc(fmt(u[0], b, v)) + '.' : ''}</div>`;
+  h += pres ? `<div><b>Rang.</b> 100 = présente, 0 = absente.</div>`
+    : (b === null || b === undefined) ? `<div><b>Rang.</b> Donnée absente ce mois-ci : le rang est mis au milieu (50) et un drapeau signale l'absence.</div>`
+    : `<div><b>Rang.</b> ${v} / 100 : environ ${v} % des membres du mois ont une valeur plus basse.</div>`;
+  h += `<div><b>Source.</b> ${srcLignes((D.src_cols || [])[k] || [])}</div>`;
+  return `<div class="det">${h}</div>`;
+}
+function panneauSources() {
+  const nb = {}, grp = {}, rel = {};
+  D.colonnes.forEach((c, k) => ((D.src_cols || [])[k] || []).forEach(s => { nb[s] = (nb[s] || 0) + 1; (grp[s] = grp[s] || new Set()).add(D.groupes_colonnes[k]); }));
+  (D.src_rel || []).forEach((l, r) => l.forEach(s => (rel[s] = rel[s] || []).push(D.relations[r])));
+  const cartes = Object.entries(D.sources || {}).filter(([k]) => nb[k] || rel[k]).sort((a, b) => ((nb[b[0]] || 0) + 10 * (rel[b[0]] || []).length) - ((nb[a[0]] || 0) + 10 * (rel[a[0]] || []).length)).map(([k, x]) => {
+    const al = [nb[k] ? `${nb[k]} attribut${nb[k] > 1 ? 's' : ''} (${[...grp[k]].map(esc).join(' ; ')})` : '', rel[k] ? 'arêtes : ' + rel[k].map(esc).join(', ') : ''].filter(Boolean).join(' · ');
+    return `<div class="src"><h3>${esc(x.nom)}</h3><p class="four">${esc(x.fournisseur)}</p><dl class="kv"><dt>Contenu</dt><dd>${esc(x.contenu)}</dd><dt>Datation</dt><dd>${esc(x.datation)}</dd><dt>Période</dt><dd>${esc(x.periode)}</dd><dt>Alimente</dt><dd>${al}</dd></dl>${x.lien ? `<a href="${esc(x.lien)}" target="_blank" rel="noopener">${esc(x.lien.replace(/^https?:\/\//, ''))}</a>` : ''}</div>`;
+  }).join('');
+  fiche.innerHTML = `<p class="lbl">Provenance</p><h2>Données et sources</h2>
+    <p>Toutes les données sont publiques et gratuites. Règle commune : une donnée n'est utilisée qu'à partir du jour où elle a été publiée (« point-in-time ») ; un chiffre corrigé plus tard n'efface jamais la première version. Le graphe ne montre aucun rendement futur.</p>
+    <p>Corrections faites à la main ou au cas par cas (fichiers dans <code>donnees/brut/sp500/</code>) : vrais ratios de split quand Yahoo enregistre une scission comme un split, renommages et prédécesseurs des tickers, dépôts 13F en mauvaise unité.</p>${cartes}`;
+}
+function panneauLire() {
+  fiche.innerHTML = `<p class="lbl">Mode d'emploi</p><h2>Comment lire le graphe</h2>
+    <h3 style="font:600 15px var(--display);margin:10px 0 4px">Ce que montre ce graphe</h3>
+    <p class="gexpl" style="font-size:13.5px">Chaque point est une des 500 plus grandes entreprises américaines (l'indice S&P 500), telle qu'on pouvait la connaître à la fin d'un mois donné. Chaque trait relie deux entreprises qui ont un lien : elles se font concurrence, l'une est cliente de l'autre, elles bougent ensemble en Bourse, elles ont les mêmes actionnaires… L'idée du projet : une nouvelle qui touche une entreprise finit souvent par toucher celles qui lui sont liées, et le marché met parfois du temps à faire le lien.</p>
+    <h3 style="font:600 15px var(--display);margin:10px 0 4px">Les éléments à l'écran</h3>
+    <ul class="puces"><li><b>Le choix du mois</b> : cliquer une case de la frise (une case par mois, une colonne par année ; gris = entraînement, rouge = stress 2020, bleu = validation), ou choisir le mois et l'année dans les menus, ou avancer avec ◀ ▶ (ou les flèches du clavier). Chaque mois, de 2010 à fin 2022, est une photo de la situation à la fin du mois. On n'y voit que ce qui était déjà publié ce jour-là, jamais l'avenir. « Défiler » fait avancer les mois tout seul ; l'entreprise choisie reste sélectionnée d'un mois à l'autre.</li>
+    <li><b>Les carrés de couleur sur le pourtour</b> sont les entités qui ne sont pas des entreprises : l'État fédéral (Défense, agences civiles), les banques, les régions du monde, les facteurs économiques, les thèmes d'investissement, les secteurs, les grands fonds. Les boutons « Entités » les affichent ou les masquent. Cliquer sur un carré montre son état du mois et les entreprises qui en dépendent (elles se colorent) ; cliquer sur une entreprise montre ses entités liées.</li>
+    <li><b>L'onglet « Performance face au S&P 500 »</b> : ce qu'aurait rapporté 1 $ placé selon l'algorithme, comparé à l'indice, mois par mois, sans jamais utiliser l'avenir.</li>
+    <li><b>Un point</b> = une entreprise. Plus il est gros, plus l'entreprise pèse lourd dans l'indice (sa valeur en Bourse). Contour en pointillés : entreprise qui a depuis quitté la Bourse (rachetée, en faillite…). Halo orange : entreprises du même secteur que celle sélectionnée.</li>
+    <li><b>Un trait</b> = un lien entre deux entreprises. Chaque couleur est un type de lien ; on peut les afficher ou les masquer avec les boutons « Arêtes ». Cliquer sur un trait ouvre sa fiche, avec une phrase qui dit ce que ce lien signifie.</li>
+    <li><b>Cliquer sur un point</b> ouvre la fiche de l'entreprise : son poids, son secteur, sa ville, ses voisines par type de lien, puis ses caractéristiques (environ 300), rangées par famille. Cliquer sur une caractéristique l'explique.</li>
+    <li><b>Les chiffres d'une caractéristique</b> : d'abord la valeur réelle avec son unité (par exemple « 12,5 % »), puis une barre et un nombre de 0 à 100 qui classe l'entreprise parmi toutes les autres ce mois-là (100 = la plus haute). C'est ce classement que reçoit le modèle d'intelligence artificielle. Quand une donnée manque, l'entreprise est placée au milieu (50) et un « drapeau » signale l'absence.</li>
+    <li><b>Les réglages « Actionnaires communs »</b> : le curseur k choisit combien de liens garder par entreprise, et la case dit s'il faut compter les fonds indiciels. Ce sont des choix laissés à l'utilisateur.</li>
+    <li><b>Les boutons « Données et sources »</b> et <b>« Lexique »</b> : d'où vient chaque donnée, et les mots expliqués simplement.</li></ul>
+    <h3 style="font:600 15px var(--display);margin:12px 0 4px">Les ${D.relations.length} types de liens</h3>
+    <p class="gexpl">Chaque type a sa fiche : ce que c'est, le calcul, la lecture des chiffres, pourquoi il peut compter pour les rendements, ses limites et un exemple. Cliquer sur un trait du graphe ouvre la même fiche avec une lecture guidée des valeurs du lien.</p>
+    ${D.relations.map((r, k) => `<details><summary><span style="color:var(--r${k})">■</span> ${esc(r)}</summary>${sectionsExpl(r)}<p style="color:var(--muted);font-size:12.5px">Source : ${((D.src_rel || [])[k] || []).map(s => esc((D.sources[s] || {}).nom || s)).join(', ')}</p></details>`).join('')}
+    <h3 style="font:600 15px var(--display);margin:12px 0 4px">Les informations portées par chaque lien</h3>
+    <ul class="puces"><li><b>Force brute</b> : la mesure d'origine (corrélation, similarité, part des ventes, FCAP…), dans son unité.</li>
+    <li><b>Rang du mois</b> : ce que lit le modèle. La force classée parmi les liens du même type ce mois-là, de 0 à 1. Il rend les mois comparables (la corrélation moyenne des actions, par exemple, monte en période de crise).</li>
+    <li><b>Ancienneté</b> : depuis combien de mois consécutifs le lien existe. Un lien ancien traduit une relation durable ; un lien neuf, un changement.</li>
+    <li><b>Variation du rang sur 12 mois</b> : le lien se renforce (+) ou s'affaiblit (−). Un nouveau lien a une variation égale à son rang.</li>
+    <li><b>Âge de l'information</b> : pour les liens tirés des dépôts SEC (clients, fournisseurs, participations, contrats), mois écoulés depuis le dépôt qui l'établit.</li></ul>`;
+}
+// --- entités annexes (plan 09 §3.1) : ce qu'elles sont, en une phrase, et comment lire leur état et leurs liens
+const ANN_EXPL = {
+  etat: { phrase: "L'État fédéral américain comme client : deux entités, la Défense (Pentagone) et les autres agences (santé, énergie, NASA…).", lien: "Une entreprise est reliée à l'État par ses contrats fédéraux des 12 derniers mois, rapportés à son chiffre d'affaires : 0,78 pour Lockheed Martin veut dire que les contrats fédéraux représentent l'équivalent de 78 % de ses ventes.", etat: "L'état de l'entité dit si les dépenses fédérales accélèrent ou ralentissent (croissance sur 3 et 12 mois) et quelle part va aux membres de l'indice.", source: "USAspending.gov (contrats ≥ 1 M$), société mère enregistrée au moment du contrat ; visible 3 mois après la fin du trimestre (publication différée de la Défense).", fmt: ['nb', 'nb', 'pct', 'presence'] },
+  banque: { phrase: "Les grandes banques américaines, vues comme des nœuds : quand une banque va mal, ses emprunteurs peuvent perdre leur ligne de crédit.", lien: "Une entreprise est reliée à une banque quand celle-ci est nommée comme prêteuse dans un accord de crédit (annonces 8-K, notes des comptes).", etat: "La santé de la banque : taille, dépendance aux dépôts, solidité (Tier 1), pertes latentes sur ses obligations, croissance de ses prêts, part des dépôts non assurés (ce qui a fait tomber SVB en 2023).", source: "Fed (Y-9C, visible 60 jours après le trimestre) et FFIEC (Call Reports).", fmt: ['nb', 'pct', 'pct', 'pct', 'pct', 'pct', 'presence', 'presence'] },
+  region: { phrase: "Les grandes zones du monde où les entreprises vendent : États-Unis, Europe, Asie, Amériques hors États-Unis.", lien: "Une entreprise est reliée à une région par la part de son chiffre d'affaires qu'elle y réalise (comptes publiés).", etat: "Le marché boursier de la région sur 1, 3 et 12 mois, le risque géopolitique (indice GPR), et les prévisions du FMI telles que publiées à l'époque (croissance de cette année et de la suivante, révision depuis la publication précédente, inflation) : une crise en Asie touche d'abord les entreprises qui y vendent beaucoup.", source: "Notes des comptes SEC (CA par zone) ; indices boursiers régionaux ; GPR (Caldara & Iacoviello) ; World Economic Outlook du FMI (37 millésimes, 2006 → 2024, pays pondérés par leur PIB).", fmt: ['pct', 'pct', 'pct', 'nb', 'presence', 'pct', 'pct', 'pct', 'pct', 'presence'] },
+  facteur: { phrase: "Les grandes variables économiques qui font bouger toute la Bourse : taux d'intérêt, pétrole, dollar, inflation, emploi…", lien: "Le lien est l'exposition de l'entreprise au facteur, classée parmi les membres du mois (−0,5 = la plus opposée, +0,5 = la plus sensible). Trait plein : monte avec le facteur ; pointillé : baisse quand il monte. Seules les 80 plus fortes sont dessinées.", etat: "La variation récente du facteur (1, 3 et 12 mois), en écarts-types : +2 veut dire un mouvement inhabituellement fort à la hausse. Les séries révisées (emploi, inflation) sont lues telles qu'elles étaient publiées à la date de décision (millésimes ALFRED).", source: "FRED / ALFRED (Fed de Saint-Louis), Trésor américain.", fmt: ['nb', 'nb', 'nb'] },
+  theme: { phrase: "Des « styles » d'investissement suivis par les chercheurs : valeur (actions peu chères), momentum (actions qui montent), qualité, faible risque…", lien: "Le lien est l'exposition de l'entreprise au thème, classée parmi les membres du mois (−0,5 à +0,5). Seules les 80 plus fortes sont dessinées.", etat: "Le rendement du thème sur 1, 3 et 12 mois : il dit quel style est à la mode.", source: "OSAP (Chen & Zimmermann), JKP (Jensen, Kelly & Pedersen), AQR.", fmt: ['pct', 'pct', 'pct'] },
+  secteur: { phrase: "Les 49 secteurs d'activité de Fama et French (banques, pétrole, logiciels…).", lien: "Une entreprise est reliée à son secteur (code d'activité de son dernier rapport annuel).", etat: "Le rendement du secteur sur 1, 3 et 12 mois.", source: "Kenneth French (portefeuilles sectoriels) ; code SIC daté des 10-K.", fmt: ['pct', 'pct', 'pct'] },
+  fonds: { phrase: "Les 100 plus gros gestionnaires de fonds (déclarations 13F) : quand l'un d'eux vend massivement, toutes ses actions en souffrent.", lien: "Le lien est la part de l'entreprise que le fonds détient.", etat: "Son rang de taille, la rotation de son portefeuille (part renouvelée) et ses flux (argent qui entre ou sort, hors performance).", source: "Déclarations 13F (SEC), visibles 45 jours après la fin du trimestre.", fmt: ['nb', 'pct', 'pct'] }
+};
+function fmtAnn(f, x) { return f === 'presence' ? (x > 0.5 ? 'oui' : 'non') : f === 'pct' ? (x * 100).toFixed(Math.abs(x) < 0.1 ? 2 : 1) + ' %' : sig(x); }
+function ficheAnnexe(k) {
+  const x = G.annexes[k], d = D.annexes[x.type], e = ANN_EXPL[x.type] || {};
+  const mx = Math.max(...x.l.map(l => Math.abs(l[1])), 1e-9);
+  const lignes = x.l.map(([j, w]) => `<li><button data-n="${j}"><span>${esc(G.noeuds[j].t)} · ${esc(G.noeuds[j].nom)}</span><span style="color:var(--muted);font-variant-numeric:tabular-nums">${x.type === 'secteur' ? '' : (['etat', 'region', 'fonds'].includes(x.type) ? (w * 100).toFixed(w < 0.01 ? 2 : 1) + ' %' : (w >= 0 ? '+' : '') + w.toFixed(2))}</span></button></li>`).join('');
+  fiche.innerHTML = `<p class="lbl" style="color:var(--a-${x.type})">${esc(d.libelle)}</p><h2>${esc(x.nom)}</h2>
+    <p class="gexpl" style="font-size:13.5px;color:var(--fg)">${esc(e.phrase || '')}</p>
+    <h3 style="font:600 15px var(--display);margin:10px 0 4px">État ce mois-ci (${M})</h3>
+    <dl class="kv">${d.etat.map((lib, q) => `<dt>${esc(lib)}</dt><dd>${esc(fmtAnn((e.fmt || [])[q] || 'nb', x.z[q]))}</dd>`).join('')}</dl>
+    <p class="gexpl">${esc(e.etat || '')}</p>
+    <details open><summary>Entreprises reliées (${x.l.length}${x.l.length >= 80 ? ', les 80 plus fortes' : ''})</summary><p class="gexpl">${esc(e.lien || d.lien)}</p><ul class="vois">${lignes || '<li class="vide">aucune ce mois-ci</li>'}</ul></details>
+    <details><summary>Source des données</summary><p class="gexpl">${esc(e.source || '')}</p></details>`;
+}
+function nomSect(s) { return s >= 0 ? (D.secteurs[s] || ('secteur ' + (s + 1))) : 'inconnu'; }
+function annexesEntreprise(i) {
+  const par = {};
+  G.annLiens[i].forEach(([k, w]) => { const x = G.annexes[k]; (par[x.type] = par[x.type] || []).push([k, w]); });
+  const types = (D.ordre_annexes || []).filter(t => par[t]);
+  if (!types.length) return '';
+  return `<details open><summary>Entités liées (État, banques, régions…)</summary>${types.map(t => `<p class="lbl" style="margin:6px 0 2px;color:var(--a-${t})">${esc(D.annexes[t].libelle)}</p><ul class="vois">${par[t].sort((a, b) => Math.abs(b[1]) - Math.abs(a[1])).slice(0, 8).map(([k, w]) => `<li><button data-x="${k}"><span>${esc(G.annexes[k].nom)}</span><span style="color:var(--muted)">${t === 'secteur' ? '' : (['etat', 'region', 'fonds'].includes(t) ? (w * 100).toFixed(w < 0.01 ? 2 : 1) + ' %' : (w >= 0 ? '+' : '') + w.toFixed(2))}</span></button></li>`).join('')}</ul>`).join('')}</details>`;
+}
+function ligneVoisin(k, i) {
+  const a = G.aretes[k], j = a[0] === i ? a[1] : a[0], n = G.noeuds[j];
+  return `<li><button data-n="${j}"><span>${esc(n.t)} · ${esc(n.nom)}</span><span style="color:var(--muted)">${a[3].toFixed(3)}</span></button></li>`;
+}
+function afficherFiche() {
+  if (sel && sel.type === 'src') { panneauSources(); return; }
+  if (sel && sel.type === 'lire') { panneauLire(); return; }
+  if (sel && sel.type === 'lex') { panneauLexique(); return; }
+  if (!sel) {
+    fiche.innerHTML = `<h2>Choisis un nœud ou une arête</h2><p class="vide">Clique sur une entreprise pour voir ses ${D.colonnes.length} attributs, son secteur et sa ville datés, ses voisins et ses entités liées (État, banques, régions…). Clique sur un carré du pourtour pour voir une entité et les entreprises qui en dépendent. Clique sur un trait pour voir le lien qu'il représente. Contour pointillé : entreprise aujourd'hui radiée (cours Tiingo). Halo : même secteur que l'entreprise choisie.</p><p class="vide">Boutons <b>Comment lire</b>, <b>Lexique</b> et <b>Données et sources</b> en haut : mode d'emploi, mots expliqués et provenance de chaque donnée.</p>
+      <h3 style="font:600 15px var(--display);margin:14px 0 4px">Disponibilité des sources ce mois-ci</h3>
+      <p class="gexpl">Certaines données n'existent qu'à partir d'une date (une nouvelle règle comptable, une source qui commence) ou s'arrêtent (une base qui n'est plus mise à jour). Le modèle reçoit ces parts dans son contexte : il sait ainsi quand une source apparaît ou disparaît, au lieu de prendre ce changement pour un signal.</p>
+      ${Object.entries(G.regimes || {}).map(([k, v]) => `<div class="attr" style="grid-template-columns:minmax(0,1fr) 92px 44px"><span style="font-family:var(--body);white-space:normal;overflow:visible">${esc(({regime_vad: 'Ventes à découvert (FINRA, depuis fin 2017)', regime_loyers_asc842: 'Dettes de location (norme comptable de 2019)', regime_carnet_asc606: 'Carnet de commandes (norme comptable de 2018)', regime_ca_geo: 'Chiffre d’affaires par région', regime_13f: 'Détention par les fonds (13F)', regime_osap: 'Signaux académiques (OSAP, jusqu’en 2024)', regime_tnic: 'Liens concurrents (jusqu’en 2023)', regime_brevets: 'Liens brevets (jusqu’en 2025)'})[k] || k)}</span><div class="jauge"><b style="width:${Math.round(100 * v)}%"></b></div><em>${Math.round(100 * v)} %</em></div>`).join('')}`;
+    return;
+  }
+  if (sel.type === 'x') { ficheAnnexe(sel.k); fiche.querySelectorAll('button[data-n]').forEach(b => b.onclick = () => { sel = { type: 'n', i: +b.dataset.n }; afficherFiche(); dessiner(); }); return; }
+  if (sel.type === 'a') {
+    const a = G.aretes[sel.k], n1 = G.noeuds[a[0]], n2 = G.noeuds[a[1]], r = D.relations[a[2]];
+    const estAC = a[2] === R_AC, client = r.startsWith('Clients') || r.startsWith('Fournisseurs');
+    let kv = '', guide = '';
+    if (estAC) {
+      const tous = a[4], hors = a[5], part = tous > 0 ? 1 - hors / tous : NaN;
+      const col = AC.avec ? 2 : 3, vals = (G.ac || []).map(p => p[col]).filter(v => v > 0).sort((x, y) => x - y);
+      const pc = vals.length ? Math.round(100 * vals.filter(v => v <= a[3]).length / vals.length) : NaN;
+      kv = `<dt>Part détenue par les fonds communs</dt><dd>${(a[3] * 100).toFixed(1)} % (${AC.avec ? 'en comptant' : 'sans'} les fonds indiciels)</dd>
+        <dt>En comptant les fonds indiciels</dt><dd>${(tous * 100).toFixed(1)} %</dd><dt>Sans les fonds indiciels</dt><dd>${(hors * 100).toFixed(1)} %</dd>
+        <dt>Part due aux fonds indiciels</dt><dd>${isFinite(part) ? Math.round(100 * part) + ' %' : '–'}</dd><dt>Gestionnaires en commun</dt><dd>${a[6]}</dd>
+        <dt>Position parmi les paires du mois</dt><dd>${isFinite(pc) ? 'plus forte que ' + pc + ' % des paires candidates' : '–'}</dd>`;
+      guide = `Les gestionnaires de fonds ${AC.avec ? '' : 'actifs '}qui possèdent à la fois ${esc(n1.t)} et ${esc(n2.t)} détiennent ensemble <b>${(a[3] * 100).toFixed(1)} %</b> de la valeur totale des deux entreprises. ${isFinite(part) ? `Les fonds indiciels (qui achètent tout l'indice automatiquement) représentent ${Math.round(100 * part)} % de la mesure complète${part > 0.8 ? ' : ce lien vient surtout d\'eux et dit peu de chose' : ''}. ` : ''}${a[6]} gestionnaires différents possèdent les deux${a[6] < 40 ? ' : c\'est peu, donc si quelques-uns vendent, les deux actions peuvent baisser ensemble' : ''}. ${(n1.w > 0.01 && n2.w > 0.01) ? 'Ce sont deux géantes de la Bourse : presque tous les grands fonds les possèdent, donc ce lien dit surtout « deux grandes entreprises » (effet de taille).' : 'Ce ne sont pas deux géantes : ce lien indique plutôt que les mêmes fonds apprécient ce genre d\'entreprises (même style d\'investissement).'}`;
+    } else {
+      const force = client ? (Math.abs(a[3] - 0.0999) < 1e-4 ? 'part non publiée (au moins 10 % des ventes)' : (a[3] * 100).toFixed(1) + ' % des ventes du fournisseur')
+        : (r.startsWith('Participations') ? 'lien présent' : r.startsWith('Contrats') ? a[3].toFixed(2) + ' (accords sur 15 mois + log(1 + montant en M$))' : a[3].toFixed(3));
+      const anc = a[5], vr = a[6], age = a[7];
+      kv = `<dt>Valeur du lien</dt><dd>${esc(force)}</dd><dt>Rang du mois (lu par le modèle)</dt><dd>${a[4] !== undefined ? a[4].toFixed(2) + ' (1 = parmi les plus forts de ce type)' : '–'}</dd>
+        <dt>Ancienneté</dt><dd>${anc !== undefined ? moisTexte(anc) + ' sans interruption' : '–'}</dd>
+        <dt>Variation du rang sur 12 mois</dt><dd>${vr !== undefined ? (vr >= 0 ? '+' : '') + vr.toFixed(2) + (anc < 0.34 ? ' (lien nouveau)' : '') : '–'}</dd>
+        <dt>Âge de l'information</dt><dd>${age ? Math.round(age * 15) + ' mois depuis le dépôt source' : 'recalculé chaque mois'}</dd>`;
+      guide = `${esc(n1.t)} et ${esc(n2.t)} sont reliées ${anc >= 0.999 ? 'depuis au moins 3 ans' : 'depuis ' + moisTexte(anc)}. ${a[4] >= 0.8 ? 'C\'est l\'un des liens les plus forts de ce type ce mois-ci.' : a[4] <= 0.2 ? 'C\'est l\'un des liens les plus faibles de ce type ce mois-ci.' : 'Ce lien est d\'intensité moyenne pour ce type.'} ${client ? (r.startsWith('Clients') ? `${esc(n1.t)} (le fournisseur) déclare que ${esc(n2.t)} représente ${Math.abs(a[3] - 0.0999) < 1e-4 ? 'au moins 10 %' : (a[3] * 100).toFixed(0) + ' %'} de ses ventes.` : `${esc(n2.t)} (le fournisseur) déclare que ${esc(n1.t)} représente ${Math.abs(a[3] - 0.0999) < 1e-4 ? 'au moins 10 %' : (a[3] * 100).toFixed(0) + ' %'} de ses ventes.`) : ''}${vr > 0.3 && anc > 0.34 ? ' Il s\'est nettement renforcé en un an.' : vr < -0.3 ? ' Il s\'est affaibli en un an.' : ''}`;
+    }
+    fiche.innerHTML = `<p class="lbl" style="color:var(--r${a[2]})">Arête</p><h2>${esc(r)}</h2>
+      <ul class="vois">${[a[0], a[1]].map(j => `<li><button data-n="${j}"><span>${esc(G.noeuds[j].t)} · ${esc(G.noeuds[j].nom)}</span><span>${pct(G.noeuds[j].w)}</span></button></li>`).join('')}</ul>
+      <dl class="kv">${kv}<dt>Mois</dt><dd>${M}</dd></dl>
+      <p class="gexpl" style="font-size:13.5px;color:var(--fg)"><b>Ce que dit ce lien.</b> ${guide}</p>
+      ${sectionsExpl(r)}
+      <details><summary>Source des données</summary><p class="gexpl">${srcLignes((D.src_rel || [])[a[2]] || [])}</p></details>`;
+  } else {
+    const i = sel.i, n = G.noeuds[i];
+    const grp = {};
+    D.colonnes.forEach((col, k) => { const g = D.groupes_colonnes[k]; (grp[g] = grp[g] || []).push([col, n.f[k], n.b ? n.b[k] : null, (D.unites || [])[k] || ['nb', col], k]); });
+    const parRel = D.relations.map((_, r) => r).map(r => G.vois[i].filter(k => G.aretes[k][2] === r));
+    fiche.innerHTML = `<p class="lbl">Entreprise ${n.radie ? '<span class="badge">radiée aujourd\'hui</span>' : ''}</p><h2>${esc(n.t)}</h2><p class="sub">${esc(n.nom)}</p>
+      <dl class="kv"><dt>Poids dans l'indice</dt><dd>${pct(n.w)}</dd><dt>Secteur (FF49, daté)</dt><dd>${esc(nomSect(n.s))}</dd>
+      <dt>Ville du siège (datée)</dt><dd>${esc(D.villes[n.v] || 'inconnue')}</dd><dt>Mois</dt><dd>${M}</dd></dl>
+      ${annexesEntreprise(i)}
+      ${parRel.map((ks, r) => `<details ${ks.length ? 'open' : ''}><summary><span style="color:var(--r${r})">■</span> ${esc(D.relations[r])} (${ks.length})</summary>${ks.length ? '<ul class="vois">' + ks.map(k => ligneVoisin(k, i)).join('') + '</ul>' : '<p class="vide">aucun voisin ce mois-ci</p>'}</details>`).join('')}
+      <p class="leg">Pour chaque attribut : valeur réelle avec son unité, puis rang du mois parmi les membres (0 = le plus bas, 100 = le plus haut). Le modèle ne reçoit que le rang. Cliquer sur une ligne pour sa définition, son unité et la source des données.</p>
+      ${Object.entries(grp).map(([g, l]) => `<details><summary>${esc(g)} (${l.length})</summary>${D.groupes_expl && D.groupes_expl[g] ? `<p class="gexpl">${esc(D.groupes_expl[g])}</p>` : ''}${l.map(([col, v, b, u, k]) => `<details class="a"><summary class="attr"><span title="${esc(col)}" style="font-family:var(--body)">${esc(libCourt(col, u))}</span><strong>${esc(fmt(u[0], b, v))}</strong><div class="jauge" title="rang du mois : ${v} / 100"><b style="width:${v}%"></b></div><em>${v}</em></summary>${detailAttr(k, col, u, b, v)}</details>`).join('')}</details>`).join('')}`;
+  }
+  fiche.querySelectorAll('button[data-n]').forEach(b => b.onclick = () => { sel = { type: 'n', i: +b.dataset.n }; afficherFiche(); dessiner(); });
+  fiche.querySelectorAll('button[data-x]').forEach(b => b.onclick = () => { const k = +b.dataset.x; annActives[G.annexes[k].type] = true; za.querySelector(`button[data-t="${G.annexes[k].type}"]`).setAttribute('aria-pressed', 'true'); sel = { type: 'x', k }; afficherFiche(); dessiner(); });
+}
+
+// --- vue « Performance » : 1 $ placé dans l'indice et selon le scoreur (walk-forward, hors échantillon)
+const vG = document.getElementById('v-graphe'), vP = document.getElementById('v-perf'), zonePerf = document.getElementById('perf'), zoneG = document.querySelector('.zone');
+function vueActive(perf) {
+  vG.setAttribute('aria-pressed', !perf); vP.setAttribute('aria-pressed', perf);
+  zonePerf.hidden = !perf; zoneG.hidden = perf;
+  ['rels', 'anns', 'filtre-ac'].forEach(id => document.getElementById(id).style.display = perf ? 'none' : '');
+  if (perf) dessinerPerf(); else { ajuster(); dessiner(); }
+}
+vG.onclick = () => vueActive(false); vP.onclick = () => vueActive(true);
+const NOMS_VAR = { complet: 'Notre algorithme (graphe complet)', sans_gnn: 'Variante sans GNN', sans_tous_ajouts: 'Variante sans les ajouts' };
+const NOMS_PER = { entrainement: 'Hors échantillon (entraînement)', validation: 'Validation 2021–2022', stress: 'Stress (2020-02 → 2020-06)' };
+function dessinerPerf() {
+  const P = D.perf;
+  if (!P || !P.serie || !P.serie.length) { zonePerf.innerHTML = '<p class="vide">Aucune évaluation disponible.</p>'; return; }
+  const S = P.serie.filter(x => x.indice !== null), vars = P.variantes.filter(v => S.some(x => x[v] !== undefined));
+  // cumuls : indice = Π(1 + r), algorithme = Π(1 + r + excédent)
+  const cum = { indice: [] }; vars.forEach(v => cum[v] = []);
+  let ci = 1, ca = Object.fromEntries(vars.map(v => [v, 1])), ce = Object.fromEntries(vars.map(v => [v, 0]));
+  const exc = Object.fromEntries(vars.map(v => [v, []]));
+  S.forEach(x => { ci *= 1 + x.indice; cum.indice.push(ci); vars.forEach(v => { ca[v] *= 1 + x.indice + (x[v] || 0); cum[v].push(ca[v]); ce[v] += (x[v] || 0); exc[v].push(ce[v]); }); });
+  const Wd = Math.max(520, zonePerf.clientWidth - (zonePerf.clientWidth > 900 ? 380 : 40)), Hd = 300, Hx = 170, ml = 52, mr = 14, mt = 12, mb = 26;
+  const n = S.length, X = k => ml + (Wd - ml - mr) * k / Math.max(n - 1, 1);
+  const tous = [].concat(cum.indice, ...vars.map(v => cum[v])), y0 = Math.min(...tous) * 0.95, y1 = Math.max(...tous) * 1.03;
+  const Y = v => mt + (Hd - mt - mb) * (1 - (Math.log(v) - Math.log(y0)) / (Math.log(y1) - Math.log(y0)));
+  const ex = [].concat(...vars.map(v => exc[v]), [0]), e0 = Math.min(...ex) - 0.01, e1 = Math.max(...ex) + 0.01;
+  const YE = v => mt + (Hx - mt - mb) * (1 - (v - e0) / (e1 - e0));
+  const coul = { indice: 'var(--p-indice)', complet: 'var(--p-algo)' }; vars.filter(v => v !== 'complet').forEach((v, q) => coul[v] = q ? 'var(--r2)' : 'var(--p-algo2)');
+  const chemin = (arr, f) => arr.map((v, k) => (k ? 'L' : 'M') + X(k).toFixed(1) + ',' + f(v).toFixed(1)).join('');
+  // bandes de périodes
+  const bandes = []; let deb = 0;
+  for (let k = 1; k <= n; k++) if (k === n || S[k].periode !== S[deb].periode) { bandes.push([deb, k - 1, S[deb].periode]); deb = k; }
+  const fond = (h) => bandes.map(([a, b, per]) => per === 'entrainement' ? '' : `<rect x="${X(a) - 2}" y="${mt}" width="${X(b) - X(a) + 4}" height="${h - mt - mb}" fill="${per === 'stress' ? 'var(--a-etat)' : 'var(--p-algo)'}" opacity="0.08"/>`).join('');
+  const annees = S.map((x, k) => [x.mois, k]).filter(([m]) => m.endsWith('-01'));
+  const axeX = h => annees.map(([m, k]) => `<line x1="${X(k)}" x2="${X(k)}" y1="${mt}" y2="${h - mb}" stroke="var(--grid)"/><text x="${X(k)}" y="${h - 8}" text-anchor="middle">${m.slice(0, 4)}</text>`).join('');
+  const gradY = [0.5, 1, 1.5, 2, 3, 4, 5].filter(v => v >= y0 && v <= y1).map(v => `<line x1="${ml}" x2="${Wd - mr}" y1="${Y(v)}" y2="${Y(v)}" stroke="var(--grid)"/><text x="${ml - 6}" y="${Y(v) + 4}" text-anchor="end">${v.toFixed(1)} $</text>`).join('');
+  const gradE = [-0.2, -0.1, -0.05, 0, 0.05, 0.1, 0.2].filter(v => v >= e0 && v <= e1).map(v => `<line x1="${ml}" x2="${Wd - mr}" y1="${YE(v)}" y2="${YE(v)}" stroke="${v === 0 ? 'var(--muted)' : 'var(--grid)'}"/><text x="${ml - 6}" y="${YE(v) + 4}" text-anchor="end">${(v * 100).toFixed(0)} %</text>`).join('');
+  const kM = S.findIndex(x => x.mois > M) - 1, kCur = kM >= 0 ? kM : (M > S[n - 1].mois ? n - 1 : -1);
+  const curseur = h => kCur >= 0 ? `<line x1="${X(kCur)}" x2="${X(kCur)}" y1="${mt}" y2="${h - mb}" stroke="var(--halo)" stroke-width="1.5"/>` : '';
+  const svg1 = `<svg id="sv1" width="${Wd}" height="${Hd}" role="img" aria-label="Valeur de 1 dollar placé dans l'indice et selon l'algorithme">${fond(Hd)}${gradY}${axeX(Hd)}
+    <path d="${chemin(cum.indice, Y)}" fill="none" stroke="${coul.indice}" stroke-width="2"/>${vars.map(v => `<path d="${chemin(cum[v], Y)}" fill="none" stroke="${coul[v]}" stroke-width="${v === 'complet' ? 2.2 : 1.5}" ${v === 'complet' ? '' : 'stroke-dasharray="5 3"'}/>`).join('')}${curseur(Hd)}<g id="pt1"></g></svg>`;
+  const svg2 = `<svg id="sv2" width="${Wd}" height="${Hx}" role="img" aria-label="Excédent cumulé sur l'indice">${fond(Hx)}${gradE}${axeX(Hx)}${vars.map(v => `<path d="${chemin(exc[v], YE)}" fill="none" stroke="${coul[v]}" stroke-width="${v === 'complet' ? 2.2 : 1.5}" ${v === 'complet' ? '' : 'stroke-dasharray="5 3"'}/>`).join('')}${curseur(Hx)}</svg>`;
+  const res = P.resume || [];
+  const tab = `<table class="res"><tr><th>Période</th><th>Mois</th>${vars.map(v => `<th>${esc(v === 'complet' ? 'Excédent / an' : 'sans GNN')}</th>`).join('')}<th>IR</th></tr>${['entrainement', 'validation', 'stress'].map(per => {
+    const l = vars.map(v => res.find(r => r.variante === v && r.periode === per)); if (!l[0]) return '';
+    return `<tr><td>${esc(NOMS_PER[per])}</td><td>${Math.round(l[0].mois)}</td>${l.map(r => `<td>${r ? (r.excedent_an >= 0 ? '+' : '') + (100 * r.excedent_an).toFixed(2) + ' %' : '–'}</td>`).join('')}<td>${l[0].ir !== undefined ? l[0].ir.toFixed(2) : '–'}</td></tr>`; }).join('')}</table>`;
+  const fin = S[n - 1], tot = v => ((cum[v][n - 1] - 1) * 100).toFixed(0);
+  const per = P.perime ? `<p class="avert"><b>Résultats à recalculer.</b> Cette évaluation date du ${esc(P.calcule_le)} ; le panneau a été reconstruit depuis (${esc(P.panneau_le)}) avec de nouvelles données (cours de radiés retrouvés, effectifs et somme des parties corrigés, prévisions du FMI…). La courbe montre donc l'algorithme d'avant ces ajouts.</p>` : `<p class="gexpl">Évaluation du ${esc(P.calcule_le || '')}, sur le panneau courant.</p>`;
+  zonePerf.innerHTML = `<h2>Notre algorithme face au S&P 500</h2>${per}
+    <p class="sub">Valeur de 1 $ placé en ${S[0].mois} (échelle logarithmique), jusqu'en ${fin.mois}. Chaque mois est noté par un modèle entraîné <b>uniquement sur le passé</b> (walk-forward, ${P.graines} graines, moyenne). La période de test (2023 et après) n'est jamais montrée.</p>
+    <div class="legende"><span><i style="background:${coul.indice}"></i>S&P 500 (rendement total) : +${tot('indice')} %</span>${vars.map(v => `<span><i style="background:${coul[v]}"></i>${esc(NOMS_VAR[v] || v)} : +${tot(v)} %</span>`).join('')}<span><i style="background:var(--p-algo);opacity:.25;height:10px"></i>validation</span><span><i style="background:var(--a-etat);opacity:.25;height:10px"></i>stress</span><span><i style="background:var(--halo)"></i>mois affiché dans le graphe</span></div>
+    <div class="perf-grille"><div>${svg1}<h3 style="font:600 15px var(--display);margin:12px 0 2px">Excédent cumulé sur l'indice (net de frais)</h3><p class="gexpl">Au-dessus de 0 : l'algorithme a fait mieux que l'indice depuis ${S[0].mois}. Cliquer sur une courbe affiche ce mois dans le graphe.</p>${svg2}<div id="bulle-perf" class="gexpl" style="min-height:22px"></div></div>
+    <div><h3 style="font:600 15px var(--display);margin:0 0 4px">Résumé par période</h3>${tab}
+    <p class="gexpl"><b>Ce que mesure la courbe.</b> Le scoreur note chaque entreprise du S&P 500 ; le portefeuille part des poids de l'indice et les penche vers les mieux notées (poids ∝ poids de l'indice × e<sup>note</sup>). L'excédent est la différence de rendement avec l'indice, frais de transaction (écart achat-vente × rotation) déduits. La courbe « algorithme » = rendement de l'indice + excédent.</p>
+    <p class="gexpl"><b>IR (ratio d'information)</b> : excédent annuel / sa volatilité. Au-dessus de 0,5 c'est bon ; vers 0, l'algorithme ne se distingue pas de l'indice.</p>
+    <p class="gexpl"><b>À garder en tête.</b> Les écarts restent petits (moins de 1 % par an hors stress) et pas significatifs statistiquement : l'algorithme suit de près l'indice. La variante sans GNN fait aussi bien (DEC-96). Le PPO (gestion active) n'a pas encore de série complète : il n'est pas montré ici.</p></div></div>`;
+  [document.getElementById('sv1'), document.getElementById('sv2')].forEach(sv => {
+    const k_ = e => Math.max(0, Math.min(n - 1, Math.round((e.offsetX - ml) / (Wd - ml - mr) * (n - 1))));
+    sv.onmousemove = e => { const k = k_(e), x = S[k]; document.getElementById('bulle-perf').innerHTML = `<b>${x.mois}</b> (${esc(NOMS_PER[x.periode] || x.periode)}) · S&P 500 ${(100 * x.indice).toFixed(2)} % ce mois · ${vars.map(v => `${esc(v === 'complet' ? 'algorithme' : v)} ${x[v] >= 0 ? '+' : ''}${(100 * x[v]).toFixed(2)} pts`).join(' · ')} · 1 $ → ${cum.indice[k].toFixed(2)} $ (indice), ${cum.complet ? cum.complet[k].toFixed(2) : '–'} $ (algorithme)`; };
+    sv.style.cursor = 'pointer';
+    sv.onclick = e => { const x = S[k_(e)], dec = moisListe.filter(m => m < x.mois).pop(); if (dec) { charger(dec).then(() => dessinerPerf()); } };
+  });
+}
+window.addEventListener('resize', () => { if (!zonePerf.hidden) dessinerPerf(); });
+
+// --- interactions
+let glisse = null, bouge = false;
+c.addEventListener('pointerdown', e => { glisse = { x: e.clientX, y: e.clientY, vx: vue.x, vy: vue.y }; bouge = false; c.setPointerCapture(e.pointerId); });
+c.addEventListener('pointermove', e => {
+  const r = c.getBoundingClientRect(), mx = e.clientX - r.left, my = e.clientY - r.top;
+  if (glisse) { const dx = e.clientX - glisse.x, dy = e.clientY - glisse.y; if (Math.abs(dx) + Math.abs(dy) > 3) { bouge = true; c.classList.add('drag'); vue.x = glisse.vx + dx; vue.y = glisse.vy + dy; dessiner(); } return; }
+  const h = trouver(mx, my);
+  if (h && h.type === 'x') { const x = G.annexes[h.k]; bulle.innerHTML = `<b>${esc(x.nom)}</b> · ${esc(D.annexes[x.type].libelle)} · ${x.l.length} entreprise(s) reliée(s)`; bulle.style.left = (mx + 12) + 'px'; bulle.style.top = (my + 10) + 'px'; bulle.hidden = false; }
+  else if (h && h.type === 'n') { const n = G.noeuds[h.i]; bulle.innerHTML = `<b>${esc(n.t)}</b> · ${esc(n.nom)}`; bulle.style.left = (mx + 12) + 'px'; bulle.style.top = (my + 10) + 'px'; bulle.hidden = false; }
+  else bulle.hidden = true;
+});
+c.addEventListener('pointerup', e => {
+  c.classList.remove('drag');
+  if (!bouge) { const r = c.getBoundingClientRect(); sel = trouver(e.clientX - r.left, e.clientY - r.top); afficherFiche(); dessiner(); }
+  glisse = null;
+});
+c.addEventListener('pointerleave', () => { bulle.hidden = true; });
+c.addEventListener('wheel', e => {
+  e.preventDefault(); const r = c.getBoundingClientRect(), mx = e.clientX - r.left, my = e.clientY - r.top;
+  const f = Math.exp(-e.deltaY * 0.0015), s2 = Math.min(12, Math.max(0.5, vue.s * f)), k = s2 / vue.s;
+  vue.x = mx - (mx - vue.x) * k; vue.y = my - (my - vue.y) * k; vue.s = s2; dessiner();
+}, { passive: false });
+document.getElementById('cherche').addEventListener('change', e => {
+  const q = e.target.value.split(' · ')[0].trim().toUpperCase();
+  const i = G.noeuds.findIndex(n => n.t.toUpperCase() === q || n.nom.toUpperCase().includes(q));
+  if (i >= 0) { sel = { type: 'n', i }; afficherFiche(); dessiner(); return; }
+  const k = G.annexes.findIndex(x => x.nom.toUpperCase().includes(q));
+  if (k >= 0) { annActives[G.annexes[k].type] = true; za.querySelector(`button[data-t="${G.annexes[k].type}"]`).setAttribute('aria-pressed', 'true'); sel = { type: 'x', k }; afficherFiche(); dessiner(); }
+});
+new ResizeObserver(() => { if (G) { const v = vue; ajuster(); vue = v; dessiner(); } }).observe(toile);
+matchMedia('(prefers-color-scheme: dark)').addEventListener('change', dessiner);
+// adresse : #mois=AAAA-MM&sel=nom ou ticker&vue=perf (lien direct vers une vue)
+const H0 = Object.fromEntries(location.hash.slice(1).split('&').filter(Boolean).map(x => x.split('=').map(decodeURIComponent)));
+if (H0.mois && moisListe.includes(H0.mois)) M = H0.mois;
+charger(M).then(() => {
+  if (H0.sel) { const q = H0.sel.toUpperCase(), i = G.noeuds.findIndex(n => n.t.toUpperCase() === q);
+    if (i >= 0) sel = { type: 'n', i }; else { const k = G.annexes.findIndex(x => x.nom.toUpperCase().includes(q)); if (k >= 0) { annActives[G.annexes[k].type] = true; za.querySelector(`button[data-t="${G.annexes[k].type}"]`).setAttribute('aria-pressed', 'true'); sel = { type: 'x', k }; } }
+    afficherFiche(); dessiner(); }
+  if (H0.vue === 'perf') vueActive(true);
+});
+}
+</script>
+</body>
+</html>

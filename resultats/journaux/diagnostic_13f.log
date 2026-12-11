@@ -1,0 +1,42 @@
+positions évaluables : 26159651 ; titres-trimestres > 100 % : 1751 ; positions signalées : 21906 (A 1841, B 19720, C 1397)
+ gerant                                        nom_gerant  cas  titres  trimestres    premier    dernier  part_max       signaux  positions_du_gerant
+ 102909                                VANGUARD GROUP INC 2264     278          66 2009-09-30 2025-12-31  0.441010   A,AB,B,BC,C                62909
+  93751                                 STATE STREET CORP 1991     282          68 2009-09-30 2026-06-30  0.286223   A,AB,B,BC,C                66316
+ 315066                                           FMR LLC 1081     209          68 2009-09-30 2026-06-30  0.276012   A,AB,B,BC,C                64794
+1364742                                    BlackRock Inc.  866     175          29 2017-03-31 2024-06-30  0.221157   A,AB,B,BC,C                43681
+1214717                     GEODE CAPITAL MANAGEMENT, LLC  778     183          32 2013-03-31 2026-06-30  0.056550           B,C                57781
+  80255                  PRICE T ROWE ASSOCIATES INC /MD/  766     180          68 2009-09-30 2026-06-30  0.340776   A,AB,B,BC,C                63308
+  19617                               JPMORGAN CHASE & CO  682     163          66 2009-09-30 2026-06-30  0.208894   A,AB,B,BC,C                64511
+ 913414       BlackRock Institutional Trust Company, N.A.  675     137          29 2009-12-31 2016-12-31  0.174951     AB,B,BC,C                27798
+ 914208                                      Invesco Ltd.  597     147          68 2009-09-30 2026-06-30  0.198001     AB,B,BC,C                54612
+ 902219                   WELLINGTON MANAGEMENT GROUP LLP  456     134          67 2009-09-30 2026-06-30  0.167849     AB,B,BC,C                51344
+ 895421                                    MORGAN STANLEY  423     137          59 2009-09-30 2026-06-30  0.175028      A,AB,B,C                66866
+1422849                           Capital World Investors  388      95          68 2009-09-30 2026-06-30  0.602348     AB,B,BC,C                18378
+1390777                      Bank of New York Mellon Corp  362      92          65 2009-09-30 2026-06-30  0.151898      A,B,BC,C                49255
+2012383                                   BlackRock, Inc.  359     134           8 2024-09-30 2026-06-30  0.189127      A,AB,B,C                 5441
+1284812                              COHEN & STEERS, INC.  352      31          67 2009-09-30 2026-06-30  0.194637      A,AB,B,C                11708
+1126328                     PRINCIPAL FINANCIAL GROUP INC  334      33          59 2011-06-30 2026-06-30  0.066130           B,C                58139
+1422848                 Capital Research Global Investors  293      68          67 2009-09-30 2026-06-30  0.376514          AB,B                16366
+ 912938          MASSACHUSETTS FINANCIAL SERVICES CO /MA/  244      70          62 2009-09-30 2026-06-30  0.219942          AB,B                34077
+1374170                                       NORGES BANK  234      43          49 2013-06-30 2026-06-30  0.098222          B,BC                35998
+1562230                   Capital International Investors  215      65          51 2013-06-30 2026-06-30  0.132207           B,C                 9965
+1323255                      APG Asset Management US Inc.  215      16          66 2009-09-30 2026-06-30  0.098068             B                 2727
+1481045                       Daiwa Securities Group Inc.  212      22          58 2011-06-30 2026-06-30  0.269172      ABC,B,BC                32973
+1006249                           BlackRock Fund Advisors  211      45          28 2009-12-31 2016-12-31  0.077233        B,BC,C                18559
+1067983                            Berkshire Hathaway Inc  211      13          58 2012-03-31 2026-06-30  0.447456      A,AB,B,C                 1782
+ 820027                          AMERIPRISE FINANCIAL INC  199      58          58 2009-12-31 2026-06-30  0.111329          B,BC                65149
+ 820478                                         STRS OHIO  191     190           1 2015-03-31 2015-03-31  0.837297 ABC,AC,B,BC,C                56297
+  70858                         BANK OF AMERICA CORP /DE/  162      55          54 2010-03-31 2026-06-30  0.114733        B,BC,C                66042
+ 886982                           GOLDMAN SACHS GROUP INC  150      71          51 2009-09-30 2026-06-30  0.189241     AB,B,BC,C                65877
+  38777                            FRANKLIN RESOURCES INC  148      47          60 2009-09-30 2026-06-30  0.169796     AB,B,BC,C                52977
+1897612         T. Rowe Price Investment Management, Inc.  133      37          16 2022-09-30 2026-06-30  0.335807     A,AB,B,BC                 3097
+  72971                          WELLS FARGO & COMPANY/MN  125      37          47 2010-03-31 2025-12-31  0.125935           B,C                64181
+ 354204                      DIMENSIONAL FUND ADVISORS LP  122      42          55 2010-09-30 2026-06-30  0.062543          B,BC                62221
+2100119                   VANGUARD CAPITAL MANAGEMENT LLC  116      91           2 2026-03-31 2026-06-30  0.133068           B,C                 1323
+ 200217                                       Dodge & Cox  110      34          50 2009-09-30 2026-06-30  0.234272        AB,B,C                14286
+2100121                 VANGUARD PORTFOLIO MANAGEMENT LLC  110      87           2 2026-03-31 2026-06-30  0.105723           B,C                 1312
+1033984 CBRE INVESTMENT MANAGEMENT LISTED REAL ASSETS LLC  109      15          37 2009-09-30 2018-12-31  0.100334             B                 3294
+ 948046                                 DEUTSCHE BANK AG\  109      37          50 2009-09-30 2026-06-30  0.084387        B,BC,C                61688
+1386060                                   Boston Partners   99      41          50 2009-09-30 2026-06-30  0.090532          B,BC                18510
+1274173                         JANUS HENDERSON GROUP PLC   96      22          31 2017-06-30 2026-03-31  0.121276             B                43767
+1109448                            ALLIANCEBERNSTEIN L.P.   94      34          47 2010-12-31 2026-06-30  0.095912        B,BC,C                41205

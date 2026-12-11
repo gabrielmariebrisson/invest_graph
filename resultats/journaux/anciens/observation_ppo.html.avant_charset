@@ -1,0 +1,277 @@
+<title>Observation du PPO invest_graphe</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&family=Space+Grotesk:wght@500;600&display=swap">
+<style>
+/* Mise en page : une colonne de lecture ; le schéma de gauche à droite (données → observation → réseau → poids) */
+:root {
+  --bg: #f6f7f5; --surface: #ffffff; --fg: #15191c; --fg2: #4b545a; --muted: #7a848a; --line: #d9dedb;
+  --obs: #2a78d6; --obs-bg: #e8f0fb; --net: #6250d6; --net-bg: #efedfb; --act: #1b8f63; --act-bg: #e6f4ee;
+  --dl: #b7791f; --dl-bg: #fbf3e4; --non: #b8bebb;
+  --display: "Space Grotesk", "IBM Plex Sans", system-ui, sans-serif;
+  --body: "IBM Plex Sans", system-ui, -apple-system, sans-serif;
+  --mono: "IBM Plex Mono", ui-monospace, Menlo, monospace;
+}
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) {
+  --bg: #121414; --surface: #1a1b1b; --fg: #eeede9; --fg2: #c3c2b9; --muted: #8e938f; --line: #34383a;
+  --obs: #5598e7; --obs-bg: #17263a; --net: #9085e9; --net-bg: #221f3a; --act: #3fb588; --act-bg: #14291f;
+  --dl: #d9a046; --dl-bg: #2e2412; --non: #575c5a; color-scheme: dark } }
+:root[data-theme="dark"] {
+  --bg: #121414; --surface: #1a1b1b; --fg: #eeede9; --fg2: #c3c2b9; --muted: #8e938f; --line: #34383a;
+  --obs: #5598e7; --obs-bg: #17263a; --net: #9085e9; --net-bg: #221f3a; --act: #3fb588; --act-bg: #14291f;
+  --dl: #d9a046; --dl-bg: #2e2412; --non: #575c5a; color-scheme: dark }
+* { box-sizing: border-box }
+body { background: var(--bg); color: var(--fg); font: 15px/1.55 var(--body); padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px)); padding-block: 28px 56px }
+main { max-width: 1120px; margin: 0 auto; display: grid; gap: 30px }
+h1 { font: 600 28px/1.15 var(--display); margin: 0; text-wrap: balance }
+h2 { font: 600 19px/1.25 var(--display); margin: 0 }
+p { margin: 0; max-width: 72ch; color: var(--fg2) }
+.eyebrow { font: 500 12px var(--mono); letter-spacing: .06em; text-transform: uppercase; color: var(--muted) }
+figure { margin: 0; background: var(--surface); border: 1px solid var(--line); border-radius: 8px; padding: 14px; display: grid; gap: 10px }
+.scroll { overflow-x: auto }
+svg { display: block; width: 100%; min-width: 900px; height: auto; color: var(--fg) }
+figcaption { font-size: 13.5px; color: var(--fg2); max-width: 90ch }
+svg text { font-family: var(--body); fill: currentColor }
+svg .t { font-size: 12.5px }
+svg .s { font-size: 11px; fill: var(--fg2) }
+svg .m { font-family: var(--mono); font-size: 11px; fill: var(--fg2) }
+svg .h { font: 600 13px var(--display); fill: currentColor }
+svg .col { font: 500 11px var(--mono); letter-spacing: .06em; fill: var(--muted) }
+svg .obs { fill: var(--obs-bg); stroke: var(--obs); stroke-width: 1.2 }
+svg .net { fill: var(--net-bg); stroke: var(--net); stroke-width: 1.2 }
+svg .act { fill: var(--act-bg); stroke: var(--act); stroke-width: 1.2 }
+svg .src { fill: var(--surface); stroke: var(--line); stroke-width: 1 }
+svg .dl { fill: var(--dl-bg); stroke: var(--dl); stroke-width: 1.2; stroke-dasharray: 5 4 }
+svg .fl { stroke: var(--fg2); stroke-width: 1.3; fill: none }
+svg .fld { stroke: var(--dl); stroke-width: 1.3; fill: none; stroke-dasharray: 5 4 }
+svg .ah { fill: var(--fg2) }
+svg .ahd { fill: var(--dl) }
+.leg { display: flex; flex-wrap: wrap; gap: 6px 18px; font-size: 13px; color: var(--fg2) }
+.leg i { display: inline-block; width: 22px; height: 12px; border-radius: 3px; margin-right: 6px; vertical-align: -1px }
+.tab { overflow-x: auto; background: var(--surface); border: 1px solid var(--line); border-radius: 8px }
+table { border-collapse: collapse; width: 100%; font-size: 13.5px }
+th, td { text-align: left; padding: 8px 12px; border-bottom: 1px solid var(--line); vertical-align: top }
+th { font: 500 12px var(--mono); color: var(--muted); letter-spacing: .04em; text-transform: uppercase }
+td.n { font-variant-numeric: tabular-nums; text-align: right; white-space: nowrap }
+tr:last-child td { border-bottom: 0 }
+.pill { display: inline-block; font: 500 11.5px var(--mono); padding: 1px 7px; border-radius: 999px; white-space: nowrap }
+.p-ok { background: var(--obs-bg); color: var(--obs) }
+.p-dl { background: var(--dl-bg); color: var(--dl) }
+.p-non { background: var(--bg); color: var(--muted); border: 1px solid var(--line) }
+code { font: 12.5px var(--mono) }
+.grid2 { display: grid; grid-template-columns: repeat(auto-fit, minmax(320px, 1fr)); gap: 16px }
+.grid2 > section { display: grid; gap: 10px; align-content: start; min-width: 0 }
+</style>
+
+<main>
+  <header style="display:grid;gap:8px">
+    <p class="eyebrow">invest_graphe v4 · état du code au 13/11/2026 · panneau en reconstruction</p>
+    <h1>Ce que voit le PPO à chaque fin de mois</h1>
+    <p>Une décision par mois. L'observation est un graphe : environ 500 entreprises membres du S&amp;P 500 ce mois-là, chacune décrite par ~156 nombres, reliées par 5 types d'arêtes, plus un vecteur de contexte économique. Le réseau en déduit un écart Δ à son poids d'indice pour chaque entreprise et une part de liquidités.</p>
+  </header>
+
+  <figure>
+    <div class="leg">
+      <span><i style="background:var(--obs-bg);border:1.2px solid var(--obs)"></i>dans l'observation (code écrit, panneau en reconstruction)</span>
+      <span><i style="background:var(--dl-bg);border:1.2px dashed var(--dl)"></i>téléchargé, pas encore dans l'observation</span>
+      <span><i style="background:var(--net-bg);border:1.2px solid var(--net)"></i>réseau</span>
+      <span><i style="background:var(--act-bg);border:1.2px solid var(--act)"></i>sortie : décision</span>
+    </div>
+    <div class="scroll">
+    <svg viewBox="0 0 1100 600" role="img" aria-label="Schéma de l'observation du PPO : sources de données, trois blocs d'observation (attributs par entreprise, structure du graphe, contexte global), encodeur GNN et attention, têtes de décision qui produisent les poids du portefeuille.">
+      <defs>
+        <marker id="fl" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="ah"/></marker>
+        <marker id="fld" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="ahd"/></marker>
+      </defs>
+
+      <!-- en-têtes de colonnes -->
+      <text x="20" y="22" class="col">SOURCES (POINT-IN-TIME)</text>
+      <text x="262" y="22" class="col">OBSERVATION  o_m</text>
+      <text x="676" y="22" class="col">RÉSEAU</text>
+      <text x="884" y="22" class="col">DÉCISION</text>
+
+      <!-- sources -->
+      <rect x="20" y="36" width="200" height="54" rx="6" class="src"/>
+      <text x="32" y="56" class="t">Cours Yahoo + Tiingo</text>
+      <text x="32" y="72" class="s">1999 → , radiés compris</text>
+      <text x="32" y="85" class="s">→ T-02, poids d'indice, masque</text>
+
+      <rect x="20" y="98" width="200" height="54" rx="6" class="src"/>
+      <text x="32" y="118" class="t">Comptes SEC (XBRL)</text>
+      <text x="32" y="134" class="s">2009 → , date de dépôt</text>
+      <text x="32" y="147" class="s">→ T-01 T-07 T-08 T-09 T-13 T-14</text>
+
+      <rect x="20" y="160" width="200" height="54" rx="6" class="src"/>
+      <text x="32" y="180" class="t">OSAP via PERMNO</text>
+      <text x="32" y="196" class="s">~200 signaux, analystes inclus</text>
+      <text x="32" y="209" class="s">→ jusqu'à 80 attributs</text>
+
+      <rect x="20" y="222" width="200" height="54" rx="6" class="src"/>
+      <text x="32" y="242" class="t">Scoreur T-12 (AIPM)</text>
+      <text x="32" y="258" class="s">10 graines, walk-forward</text>
+      <text x="32" y="271" class="s">→ note s_i, dispersion σ_i</text>
+
+      <rect x="20" y="284" width="200" height="66" rx="6" class="src"/>
+      <text x="32" y="304" class="t">En-têtes 10-K, TNIC, KPSS</text>
+      <text x="32" y="320" class="s">secteur et ville datés,</text>
+      <text x="32" y="333" class="s">concurrents, brevets</text>
+      <text x="32" y="346" class="s">→ arêtes</text>
+
+      <rect x="20" y="358" width="200" height="54" rx="6" class="src"/>
+      <text x="32" y="378" class="t">Marché + ALFRED</text>
+      <text x="32" y="394" class="s">S&amp;P, VIX, taux, macro publiée</text>
+      <text x="32" y="407" class="s">→ contexte global</text>
+
+      <rect x="20" y="420" width="200" height="40" rx="6" class="src"/>
+      <text x="32" y="438" class="t">Portefeuille courant</text>
+      <text x="32" y="452" class="s">poids après dérive, liquidités</text>
+
+      <!-- sources téléchargées, pas encore branchées -->
+      <rect x="20" y="478" width="200" height="104" rx="6" class="dl"/>
+      <text x="32" y="497" class="t">Pas encore branchés</text>
+      <text x="32" y="513" class="s">8-K (T-16, couche 1)</text>
+      <text x="32" y="527" class="s">13F : actionnaires communs</text>
+      <text x="32" y="541" class="s">Notes SEC : clients</text>
+      <text x="32" y="555" class="s">FINRA, Alpha Vantage</text>
+      <text x="32" y="569" class="s">textes 10-K, FNSPID</text>
+
+      <!-- flèches sources → observation -->
+      <line x1="220" y1="63" x2="258" y2="96" class="fl" marker-end="url(#fl)"/>
+      <line x1="220" y1="125" x2="258" y2="130" class="fl" marker-end="url(#fl)"/>
+      <line x1="220" y1="187" x2="258" y2="168" class="fl" marker-end="url(#fl)"/>
+      <line x1="220" y1="249" x2="258" y2="212" class="fl" marker-end="url(#fl)"/>
+      <line x1="220" y1="317" x2="258" y2="330" class="fl" marker-end="url(#fl)"/>
+      <line x1="220" y1="385" x2="258" y2="462" class="fl" marker-end="url(#fl)"/>
+      <line x1="220" y1="440" x2="258" y2="232" class="fl" marker-end="url(#fl)"/>
+      <path d="M220,530 C240,530 240,300 258,300" class="fld" marker-end="url(#fld)"/>
+
+      <!-- bloc 1 : attributs par entreprise -->
+      <rect x="260" y="36" width="380" height="226" rx="8" class="obs"/>
+      <text x="274" y="58" class="h">Attributs par entreprise   x_i  ∈ ℝ^~156</text>
+      <text x="274" y="74" class="s">un vecteur par membre disponible ; rangs du mois de −0,5 à +0,5, manquant = 0</text>
+      <text x="274" y="98" class="m">53  outils T-01…T-14 (prix, valorisation, dette,</text>
+      <text x="274" y="112" class="m">    qualité, dynamique, concurrence, drapeaux)</text>
+      <text x="274" y="134" class="m">≤81 OSAP (signaux académiques + présence)</text>
+      <text x="274" y="156" class="m"> 2  scoreur : note s_i, dispersion σ_i</text>
+      <text x="274" y="178" class="m"> 2  portefeuille : log(w_i / w_i^S&amp;P), taille</text>
+      <text x="274" y="200" class="m">18  contexte global recopié sur chaque nœud</text>
+      <text x="274" y="230" class="s">masque : membre de l'indice ce mois + cours + capitalisation</text>
+      <text x="274" y="246" class="s">aucune identité (ni ticker ni n°) : un nœud n'est que son état</text>
+
+      <!-- bloc 2 : structure du graphe -->
+      <rect x="260" y="276" width="380" height="164" rx="8" class="obs"/>
+      <text x="274" y="298" class="h">Structure du graphe  G_m</text>
+      <text x="274" y="314" class="s">reconstruit chaque mois avec les seules données publiées</text>
+      <text x="274" y="338" class="m">groupes : même secteur (FF49, daté)</text>
+      <text x="274" y="354" class="m">          même ville du siège (datée)</text>
+      <text x="274" y="378" class="m">k = 5 voisins : corrélation résiduelle 12 mois</text>
+      <text x="274" y="394" class="m">                concurrents (TNIC, ≤ 2023)</text>
+      <text x="274" y="410" class="m">                brevets (KPSS, 5 ans)</text>
+      <text x="274" y="430" class="s">+ attention libre entre tous les membres</text>
+
+      <!-- bloc 3 : contexte global -->
+      <rect x="260" y="454" width="380" height="100" rx="8" class="obs"/>
+      <text x="274" y="476" class="h">Contexte global  g_m  ∈ ℝ^18</text>
+      <text x="274" y="498" class="m">12 marché : S&amp;P 1/3/12 mois, volatilité, VIX,</text>
+      <text x="274" y="512" class="m">   taux court et long, pente, euro, dispersion</text>
+      <text x="274" y="530" class="m"> 5 macro ALFRED : chômage, inflation, production…</text>
+      <text x="274" y="544" class="m"> 1 part de liquidités actuelle</text>
+
+      <!-- flèches observation → réseau -->
+      <line x1="640" y1="149" x2="672" y2="200" class="fl" marker-end="url(#fl)"/>
+      <line x1="640" y1="358" x2="672" y2="250" class="fl" marker-end="url(#fl)"/>
+      <line x1="640" y1="504" x2="672" y2="380" class="fl" marker-end="url(#fl)"/>
+
+      <!-- réseau -->
+      <rect x="674" y="150" width="176" height="78" rx="8" class="net"/>
+      <text x="686" y="172" class="h">GNN relationnel</text>
+      <text x="686" y="190" class="s">messages des 5 types</text>
+      <text x="686" y="204" class="s">vus ensemble, effets</text>
+      <text x="686" y="218" class="s">signés (C13)</text>
+      <line x1="762" y1="228" x2="762" y2="248" class="fl" marker-end="url(#fl)"/>
+      <rect x="674" y="250" width="176" height="64" rx="8" class="net"/>
+      <text x="686" y="272" class="h">Attention libre</text>
+      <text x="686" y="290" class="s">1 tête entre tous</text>
+      <text x="686" y="304" class="s">les membres du mois</text>
+      <line x1="762" y1="314" x2="762" y2="334" class="fl" marker-end="url(#fl)"/>
+      <rect x="674" y="336" width="176" height="64" rx="8" class="net"/>
+      <text x="686" y="358" class="h">Plongement h_i</text>
+      <text x="686" y="376" class="s">même réseau pour chaque</text>
+      <text x="686" y="390" class="s">nœud (inductif)</text>
+
+      <!-- têtes -->
+      <line x1="850" y1="368" x2="882" y2="104" class="fl" marker-end="url(#fl)"/>
+      <line x1="850" y1="368" x2="882" y2="232" class="fl" marker-end="url(#fl)"/>
+      <line x1="850" y1="368" x2="882" y2="362" class="fl" marker-end="url(#fl)"/>
+      <text x="852" y="232" class="s" transform="rotate(-62 852 232)">par nœud</text>
+
+      <rect x="884" y="60" width="200" height="92" rx="8" class="act"/>
+      <text x="896" y="82" class="h">Écart Δ_i par entreprise</text>
+      <text x="896" y="100" class="s">gaussienne censurée</text>
+      <text x="896" y="114" class="m">Δ ∈ [−2,3 ; +2,3]</text>
+      <text x="896" y="130" class="s">Δ ≤ −2,3 → 0 % ; +2,3 → ×10</text>
+      <text x="896" y="144" class="s">Δ = 0 → poids d'indice</text>
+
+      <rect x="884" y="196" width="200" height="72" rx="8" class="act"/>
+      <text x="896" y="218" class="h">Liquidités c</text>
+      <text x="896" y="236" class="s">c = c_max · sigmoïde(z)</text>
+      <text x="896" y="250" class="s">à partir du plongement</text>
+      <text x="896" y="264" class="s">moyen + contexte</text>
+
+      <rect x="884" y="326" width="200" height="60" rx="8" class="act"/>
+      <text x="896" y="348" class="h">Valeur V(s)</text>
+      <text x="896" y="366" class="s">critique (entraînement</text>
+      <text x="896" y="380" class="s">seulement)</text>
+
+      <line x1="984" y1="152" x2="984" y2="190" class="fl" marker-end="url(#fl)"/>
+      <line x1="984" y1="268" x2="984" y2="300" class="fl"/>
+      <line x1="984" y1="300" x2="1094" y2="300" class="fl"/>
+      <line x1="1094" y1="300" x2="1094" y2="420" class="fl"/>
+      <line x1="1094" y1="420" x2="1086" y2="420" class="fl" marker-end="url(#fl)"/>
+      <rect x="884" y="404" width="200" height="88" rx="8" class="act"/>
+      <text x="896" y="426" class="h">Poids du mois</text>
+      <text x="896" y="444" class="m">w_i ∝ w_i^S&amp;P · e^(Δ_i)</text>
+      <text x="896" y="460" class="m">      × (1 − c)</text>
+      <text x="896" y="480" class="s">exécution à l'ouverture suivante</text>
+
+      <path d="M884,470 C700,470 700,420 220,440" class="fl" marker-end="url(#fl)" opacity=".55"/>
+      <text x="560" y="586" class="s" text-anchor="middle">les poids exécutés dérivent pendant le mois et reviennent dans l'observation du mois suivant</text>
+    </svg>
+    </div>
+    <figcaption>À chaque fin de mois, trois blocs entrent dans le réseau : un vecteur par entreprise, la structure du graphe de ce mois et le contexte économique. Le même petit réseau, appliqué à chaque nœud, produit un écart Δ_i au poids d'indice ; la normalisation commune couple les entreprises entre elles. Rien dans l'observation n'identifie une entreprise : le réseau ne peut pas apprendre « Apple », seulement des situations.</figcaption>
+  </figure>
+
+  <div class="grid2">
+    <section>
+      <h2>Composition du vecteur par entreprise</h2>
+      <div class="tab"><table>
+        <tr><th>Groupe</th><th>Nombre</th><th>Contenu</th></tr>
+        <tr><td>T-02 signaux de prix</td><td class="n">12</td><td>momentum 1, 3, 6-1, 12-1 mois ; volatilité ; bêta ; risque spécifique ; liquidité ; plus haut 52 semaines</td></tr>
+        <tr><td>T-13, T-07 valorisation</td><td class="n">9</td><td>taille, B/M, E/P, S/P, CF/P, EBITDA/EV, EBIT/EV, FCF/EV avant et après rémunération en actions</td></tr>
+        <tr><td>T-08 dette</td><td class="n">4</td><td>dette nette / EBITDA et / actifs, couverture des intérêts, levier</td></tr>
+        <tr><td>T-01, T-13 qualité</td><td class="n">11</td><td>marges, ROE, conversion FCF, accruals, marqueur non monétaire, croissances, émissions d'actions, investissements</td></tr>
+        <tr><td>T-14 dynamique, T-09 concurrence</td><td class="n">7</td><td>accélération du CA, effet ciseaux ; marge brute et sa stabilité, frais commerciaux, R&amp;D, revenus différés</td></tr>
+        <tr><td>Valorisation dans le secteur</td><td class="n">7</td><td>mêmes ratios, rangés à l'intérieur du secteur FF49</td></tr>
+        <tr><td>Drapeaux</td><td class="n">3</td><td>comptes présents, 12 mois d'historique, cotation récente</td></tr>
+        <tr><td>OSAP</td><td class="n">≤ 81</td><td>les signaux les plus renseignés, dont analystes (révisions, dispersion, surprise), + présence</td></tr>
+        <tr><td>Scoreur T-12</td><td class="n">2</td><td>note moyenne de 10 graines, dispersion entre graines</td></tr>
+        <tr><td>Portefeuille</td><td class="n">2</td><td>écart actuel au poids d'indice (log), taille dans l'indice</td></tr>
+        <tr><td>Contexte recopié</td><td class="n">18</td><td>le vecteur global, pour que chaque nœud le voie</td></tr>
+      </table></div>
+    </section>
+    <section>
+      <h2>Ce qui n'est pas encore dans l'observation</h2>
+      <div class="tab"><table>
+        <tr><th>Élément</th><th>État</th></tr>
+        <tr><td>T-16 actualités, couche 1 (8-K : type, date et heure)</td><td><span class="pill p-dl">index prêt</span></td></tr>
+        <tr><td>Arête « actionnaires communs » (13F, depuis 2013)</td><td><span class="pill p-dl">téléchargé</span></td></tr>
+        <tr><td>Arête « fournisseur → client » (Notes SEC)</td><td><span class="pill p-dl">téléchargé</span></td></tr>
+        <tr><td>Ventes à découvert (FINRA)</td><td><span class="pill p-dl">téléchargé</span></td></tr>
+        <tr><td>Surprises de résultats (Alpha Vantage)</td><td><span class="pill p-dl">en cours, 1 lot par jour</span></td></tr>
+        <tr><td>Lazy Prices (changements des 10-K)</td><td><span class="pill p-dl">textes téléchargés</span></td></tr>
+        <tr><td>T-16 couches 2 et 3 (encodage, Fino1)</td><td><span class="pill p-dl">8-K en téléchargement</span></td></tr>
+        <tr><td>Arête « analystes en commun »</td><td><span class="pill p-non">introuvable sans WRDS</span></td></tr>
+      </table></div>
+      <p style="font-size:13.5px">Les poids réels du fonds Vanguard 500 et les rendements de sortie des radiés ne sont pas des entrées du PPO : ils servent à calculer la référence et la récompense.</p>
+    </section>
+  </div>
+</main>

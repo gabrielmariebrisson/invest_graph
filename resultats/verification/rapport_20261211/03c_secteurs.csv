@@ -1,0 +1,257 @@
+methode,secteur,ecart_moyen_pts,mois_present
+GNN,Produits alimentaires,-0.2888644445065517,85
+GNN,Biens de consommation,-0.3683584065806967,64
+GNN,Équipement médical,-0.19128895821822336,85
+GNN,Pharmacie,0.6433159134448095,85
+GNN,Chimie,0.13045581793718872,85
+GNN,Machines,-0.04908851042747294,85
+GNN,Pétrole et gaz,-2.200397873845594,85
+GNN,Services aux collectivités,-1.9403614600154022,85
+GNN,Télécommunications,1.9309014008719563,65
+GNN,Services aux entreprises,0.19217851240620268,85
+GNN,Ordinateurs,2.4912676577103743,85
+GNN,Logiciels,-0.32279832984293466,85
+GNN,Équipement électronique,0.33945722079947105,85
+GNN,Instruments de mesure,-0.3232390660019343,62
+GNN,Transport,-0.63554934957776,85
+GNN,Commerce de gros,0.04232823526128224,64
+GNN,Commerce de détail,0.4009560497770605,85
+GNN,Banques,-0.5859111359469031,85
+GNN,Assurance,-0.29572260387599286,85
+GNN,Services financiers,1.2609859204635936,85
+GNN,Biens de consommation non durables (grand secteur : moins de 10 membres dans le secteur fin),-0.3010436823165662,85
+GNN,Biens de consommation durables (grand secteur : moins de 10 membres dans le secteur fin),-0.12479748008137888,85
+GNN,Industrie manufacturière (grand secteur : moins de 10 membres dans le secteur fin),-0.44800596086727534,85
+GNN,Énergie (grand secteur : moins de 10 membres dans le secteur fin),-0.005655944140517969,33
+GNN,Commerce (grand secteur : moins de 10 membres dans le secteur fin),0.03806765187700822,82
+GNN,Santé (grand secteur : moins de 10 membres dans le secteur fin),-0.09920788337450025,85
+GNN,Finance (grand secteur : moins de 10 membres dans le secteur fin),-0.012158589224015684,85
+GNN,Autres (grand secteur : moins de 10 membres dans le secteur fin),0.21136729077403194,85
+GNN,Équipement technologique (grand secteur : moins de 10 membres dans le secteur fin),-0.0814804403677944,23
+GNN,Chimie (grand secteur : moins de 10 membres dans le secteur fin),0.18487791879474336,21
+GNN,Restaurants et hôtels,0.05658711133774907,19
+GNN,Télécommunications (grand secteur : moins de 10 membres dans le secteur fin),0.3511834177560448,20
+L,Produits alimentaires,-0.3171027166318826,85
+L,Biens de consommation,-0.42920240807609145,64
+L,Équipement médical,-0.5195271463029713,85
+L,Pharmacie,-0.06888818532835124,85
+L,Chimie,0.3859205054975266,85
+L,Machines,0.01974730696072335,85
+L,Pétrole et gaz,-1.7770346564191444,85
+L,Services aux collectivités,-1.8019403104460927,85
+L,Télécommunications,1.9309939343887974,65
+L,Services aux entreprises,-0.4264842525283419,85
+L,Ordinateurs,3.134655314015681,85
+L,Logiciels,-0.48493717543398734,85
+L,Équipement électronique,0.15371977664968475,85
+L,Instruments de mesure,-0.21590149573925368,62
+L,Transport,-0.6096310433034706,85
+L,Commerce de gros,0.07456127016308375,64
+L,Commerce de détail,1.3223113937679716,85
+L,Banques,-1.0864495923325193,85
+L,Assurance,0.21014441791124047,85
+L,Services financiers,1.0702602434041057,85
+L,Biens de consommation non durables (grand secteur : moins de 10 membres dans le secteur fin),-0.9839653932891973,85
+L,Biens de consommation durables (grand secteur : moins de 10 membres dans le secteur fin),0.021076428780705158,85
+L,Industrie manufacturière (grand secteur : moins de 10 membres dans le secteur fin),0.2485880154605495,85
+L,Énergie (grand secteur : moins de 10 membres dans le secteur fin),-0.004382791068283168,33
+L,Commerce (grand secteur : moins de 10 membres dans le secteur fin),-0.0636173479220322,82
+L,Santé (grand secteur : moins de 10 membres dans le secteur fin),-0.113119088512132,85
+L,Finance (grand secteur : moins de 10 membres dans le secteur fin),-0.024598652827334686,85
+L,Autres (grand secteur : moins de 10 membres dans le secteur fin),0.0520858391852812,85
+L,Équipement technologique (grand secteur : moins de 10 membres dans le secteur fin),0.014279435767429318,23
+L,Chimie (grand secteur : moins de 10 membres dans le secteur fin),0.09775504194968075,21
+L,Restaurants et hôtels,0.06954664010396026,19
+L,Télécommunications (grand secteur : moins de 10 membres dans le secteur fin),0.1211366921546654,20
+S,Produits alimentaires,-0.287732582574348,85
+S,Biens de consommation,-0.4599054964515573,64
+S,Équipement médical,-0.46252642872385524,85
+S,Pharmacie,-0.08491352186104306,85
+S,Chimie,0.4342295001590099,85
+S,Machines,0.060489780293864606,85
+S,Pétrole et gaz,-1.8669021960890024,85
+S,Services aux collectivités,-1.8175291729267262,85
+S,Télécommunications,1.8002582471571895,65
+S,Services aux entreprises,-0.6507062458852657,85
+S,Ordinateurs,3.637336270779682,85
+S,Logiciels,-0.3708459544354267,85
+S,Équipement électronique,0.16653189460284884,85
+S,Instruments de mesure,-0.19857640754838446,62
+S,Transport,-0.6081738050817943,85
+S,Commerce de gros,0.11967377060899707,64
+S,Commerce de détail,1.460624519731263,85
+S,Banques,-1.1636464096595847,85
+S,Assurance,0.2568016195604547,85
+S,Services financiers,0.7861990089883755,85
+S,Biens de consommation non durables (grand secteur : moins de 10 membres dans le secteur fin),-1.0288422978871277,85
+S,Biens de consommation durables (grand secteur : moins de 10 membres dans le secteur fin),0.06474066516156268,85
+S,Industrie manufacturière (grand secteur : moins de 10 membres dans le secteur fin),0.3846108853781564,85
+S,Énergie (grand secteur : moins de 10 membres dans le secteur fin),-0.004651537677889157,33
+S,Commerce (grand secteur : moins de 10 membres dans le secteur fin),-0.2382141431530338,82
+S,Santé (grand secteur : moins de 10 membres dans le secteur fin),-0.10817549080418512,85
+S,Finance (grand secteur : moins de 10 membres dans le secteur fin),-0.0206933586038367,85
+S,Autres (grand secteur : moins de 10 membres dans le secteur fin),-0.004609148933653697,85
+S,Équipement technologique (grand secteur : moins de 10 membres dans le secteur fin),0.022268857014910347,23
+S,Chimie (grand secteur : moins de 10 membres dans le secteur fin),0.08328728693219545,21
+S,Restaurants et hôtels,-0.0012972974524245546,19
+S,Télécommunications (grand secteur : moins de 10 membres dans le secteur fin),0.10088918938062641,20
+regle_GNN,Produits alimentaires,-0.25413569170072253,85
+regle_GNN,Biens de consommation,-0.3563279527697047,64
+regle_GNN,Équipement médical,-0.22121221576225952,85
+regle_GNN,Pharmacie,0.43801929168168646,85
+regle_GNN,Chimie,0.1421295291832654,85
+regle_GNN,Machines,-0.020942167814036468,85
+regle_GNN,Pétrole et gaz,-1.9237159307710519,85
+regle_GNN,Services aux collectivités,-1.6498765705422163,85
+regle_GNN,Télécommunications,1.7126253929311939,65
+regle_GNN,Services aux entreprises,0.1663571058610436,85
+regle_GNN,Ordinateurs,2.222259140033824,85
+regle_GNN,Logiciels,-0.051961085814417295,85
+regle_GNN,Équipement électronique,0.2695056553127736,85
+regle_GNN,Instruments de mesure,-0.2579819599561594,62
+regle_GNN,Transport,-0.5481175382049605,85
+regle_GNN,Commerce de gros,0.03823589057478642,64
+regle_GNN,Commerce de détail,0.29495607235581456,85
+regle_GNN,Banques,-0.4512685320993761,85
+regle_GNN,Assurance,-0.2198977681592205,85
+regle_GNN,Services financiers,1.0881246586562163,85
+regle_GNN,Biens de consommation non durables (grand secteur : moins de 10 membres dans le secteur fin),-0.27860857368391617,85
+regle_GNN,Biens de consommation durables (grand secteur : moins de 10 membres dans le secteur fin),-0.11834729342203626,85
+regle_GNN,Industrie manufacturière (grand secteur : moins de 10 membres dans le secteur fin),-0.3803802762606568,85
+regle_GNN,Énergie (grand secteur : moins de 10 membres dans le secteur fin),-0.005012813610753238,33
+regle_GNN,Commerce (grand secteur : moins de 10 membres dans le secteur fin),-0.0008171217805531926,82
+regle_GNN,Santé (grand secteur : moins de 10 membres dans le secteur fin),-0.08101820448211317,85
+regle_GNN,Finance (grand secteur : moins de 10 membres dans le secteur fin),-0.009148222318734274,85
+regle_GNN,Autres (grand secteur : moins de 10 membres dans le secteur fin),0.17964485921289036,85
+regle_GNN,Équipement technologique (grand secteur : moins de 10 membres dans le secteur fin),-0.06670572981392867,23
+regle_GNN,Chimie (grand secteur : moins de 10 membres dans le secteur fin),0.11604555650345866,21
+regle_GNN,Restaurants et hôtels,0.026773718697359575,19
+regle_GNN,Télécommunications (grand secteur : moins de 10 membres dans le secteur fin),0.20079877796250464,20
+regle_L,Produits alimentaires,-0.2622757101241002,85
+regle_L,Biens de consommation,-0.39592819705683835,64
+regle_L,Équipement médical,-0.4687067867889752,85
+regle_L,Pharmacie,-0.15390314195273389,85
+regle_L,Chimie,0.36241263914896843,85
+regle_L,Machines,0.03547692279134629,85
+regle_L,Pétrole et gaz,-1.5268704369554709,85
+regle_L,Services aux collectivités,-1.5169875495495453,85
+regle_L,Télécommunications,1.670726218575136,65
+regle_L,Services aux entreprises,-0.31487409875362604,85
+regle_L,Ordinateurs,2.6627016728697113,85
+regle_L,Logiciels,-0.08638822390624122,85
+regle_L,Équipement électronique,0.12166738340229402,85
+regle_L,Instruments de mesure,-0.1621709908849724,62
+regle_L,Transport,-0.538372117867172,85
+regle_L,Commerce de gros,0.055588649809554413,64
+regle_L,Commerce de détail,0.9344308638798904,85
+regle_L,Banques,-0.891596097915923,85
+regle_L,Assurance,0.22440907215730954,85
+regle_L,Services financiers,0.9378444396241755,85
+regle_L,Biens de consommation non durables (grand secteur : moins de 10 membres dans le secteur fin),-0.843824457751009,85
+regle_L,Biens de consommation durables (grand secteur : moins de 10 membres dans le secteur fin),-0.018727658667010955,85
+regle_L,Industrie manufacturière (grand secteur : moins de 10 membres dans le secteur fin),0.1694327346614972,85
+regle_L,Énergie (grand secteur : moins de 10 membres dans le secteur fin),-0.0037645939259400734,33
+regle_L,Commerce (grand secteur : moins de 10 membres dans le secteur fin),-0.09283374870429052,82
+regle_L,Santé (grand secteur : moins de 10 membres dans le secteur fin),-0.09102089588616376,85
+regle_L,Finance (grand secteur : moins de 10 membres dans le secteur fin),-0.019293603357218445,85
+regle_L,Autres (grand secteur : moins de 10 membres dans le secteur fin),0.06632118367010648,85
+regle_L,Équipement technologique (grand secteur : moins de 10 membres dans le secteur fin),0.01820849128616609,23
+regle_L,Chimie (grand secteur : moins de 10 membres dans le secteur fin),0.05428793845113101,21
+regle_L,Restaurants et hôtels,0.020552299274332615,19
+regle_L,Télécommunications (grand secteur : moins de 10 membres dans le secteur fin),0.05347780044561197,20
+regle_S,Produits alimentaires,-0.2405632634061996,85
+regle_S,Biens de consommation,-0.42003312003106513,64
+regle_S,Équipement médical,-0.4196686016060828,85
+regle_S,Pharmacie,-0.16156999374342604,85
+regle_S,Chimie,0.40785948542356715,85
+regle_S,Machines,0.0762110718029013,85
+regle_S,Pétrole et gaz,-1.6201507300599376,85
+regle_S,Services aux collectivités,-1.5339912137094542,85
+regle_S,Télécommunications,1.5472537512919975,65
+regle_S,Services aux entreprises,-0.5183181316333189,85
+regle_S,Ordinateurs,3.0678024415328684,85
+regle_S,Logiciels,0.023144448925737936,85
+regle_S,Équipement électronique,0.14119610532451454,85
+regle_S,Instruments de mesure,-0.1450817526876977,62
+regle_S,Transport,-0.5341276730800346,85
+regle_S,Commerce de gros,0.08934951980800684,64
+regle_S,Commerce de détail,1.0542090010066307,85
+regle_S,Banques,-0.9581727007674319,85
+regle_S,Assurance,0.2634663656082758,85
+regle_S,Services financiers,0.6998728914918892,85
+regle_S,Biens de consommation non durables (grand secteur : moins de 10 membres dans le secteur fin),-0.8805261030468078,85
+regle_S,Biens de consommation durables (grand secteur : moins de 10 membres dans le secteur fin),0.015566583028692993,85
+regle_S,Industrie manufacturière (grand secteur : moins de 10 membres dans le secteur fin),0.28220389544803814,85
+regle_S,Énergie (grand secteur : moins de 10 membres dans le secteur fin),-0.004018510211665289,33
+regle_S,Commerce (grand secteur : moins de 10 membres dans le secteur fin),-0.21619925223890177,82
+regle_S,Santé (grand secteur : moins de 10 membres dans le secteur fin),-0.08716742677768022,85
+regle_S,Finance (grand secteur : moins de 10 membres dans le secteur fin),-0.016250020704099057,85
+regle_S,Autres (grand secteur : moins de 10 membres dans le secteur fin),0.018864889414844294,85
+regle_S,Équipement technologique (grand secteur : moins de 10 membres dans le secteur fin),0.026469577867531305,23
+regle_S,Chimie (grand secteur : moins de 10 membres dans le secteur fin),0.04793091541148993,21
+regle_S,Restaurants et hôtels,-0.028332235008670725,19
+regle_S,Télécommunications (grand secteur : moins de 10 membres dans le secteur fin),0.022769785325487922,20
+B_GNN,Produits alimentaires,-0.26464569179312225,85
+B_GNN,Biens de consommation,-0.36682861011192475,64
+B_GNN,Équipement médical,-0.23280202943187084,85
+B_GNN,Pharmacie,0.4669674715446495,85
+B_GNN,Chimie,0.1466841038676749,85
+B_GNN,Machines,-0.022230694133152075,85
+B_GNN,Pétrole et gaz,-2.005774275556985,85
+B_GNN,Services aux collectivités,-1.7023761866632887,85
+B_GNN,Télécommunications,1.806559978966498,65
+B_GNN,Services aux entreprises,0.17588157084438122,85
+B_GNN,Ordinateurs,2.3292876128003077,85
+B_GNN,Logiciels,-0.056561204616210545,85
+B_GNN,Équipement électronique,0.27408311805924235,85
+B_GNN,Instruments de mesure,-0.2631201690531569,62
+B_GNN,Transport,-0.5718018881468426,85
+B_GNN,Commerce de gros,0.04048251749965171,64
+B_GNN,Commerce de détail,0.2937880373496227,85
+B_GNN,Banques,-0.48303871136882387,85
+B_GNN,Assurance,-0.2261543170807928,85
+B_GNN,Services financiers,1.1369189893984157,85
+B_GNN,Biens de consommation non durables (grand secteur : moins de 10 membres dans le secteur fin),-0.30258878635309816,85
+B_GNN,Biens de consommation durables (grand secteur : moins de 10 membres dans le secteur fin),-0.12447325094609311,85
+B_GNN,Industrie manufacturière (grand secteur : moins de 10 membres dans le secteur fin),-0.4027513421685161,85
+B_GNN,Énergie (grand secteur : moins de 10 membres dans le secteur fin),-0.005210445797830618,33
+B_GNN,Commerce (grand secteur : moins de 10 membres dans le secteur fin),-0.0069803817735084005,82
+B_GNN,Santé (grand secteur : moins de 10 membres dans le secteur fin),-0.08426632014885149,85
+B_GNN,Finance (grand secteur : moins de 10 membres dans le secteur fin),-0.009443746371281307,85
+B_GNN,Autres (grand secteur : moins de 10 membres dans le secteur fin),0.1861333463340464,85
+B_GNN,Équipement technologique (grand secteur : moins de 10 membres dans le secteur fin),-0.07112568126270216,23
+B_GNN,Chimie (grand secteur : moins de 10 membres dans le secteur fin),0.1183266279581182,21
+B_GNN,Restaurants et hôtels,0.025238245888186187,19
+B_GNN,Télécommunications (grand secteur : moins de 10 membres dans le secteur fin),0.20182211226725655,20
+libre_long_GNN,Produits alimentaires,-0.6502599720808585,85
+libre_long_GNN,Biens de consommation,-0.5943023329645252,64
+libre_long_GNN,Équipement médical,-0.6137799797116412,85
+libre_long_GNN,Pharmacie,-0.6486985741509227,85
+libre_long_GNN,Chimie,-0.09672375676141938,85
+libre_long_GNN,Machines,-0.4015366037309562,85
+libre_long_GNN,Pétrole et gaz,-3.1817052625488564,85
+libre_long_GNN,Services aux collectivités,-2.201250084026282,85
+libre_long_GNN,Télécommunications,3.268771385183966,65
+libre_long_GNN,Services aux entreprises,-0.6679419682317909,85
+libre_long_GNN,Ordinateurs,1.9867672515782462,85
+libre_long_GNN,Logiciels,-2.7618695784685525,85
+libre_long_GNN,Équipement électronique,-0.5636572151787956,85
+libre_long_GNN,Instruments de mesure,-0.4472566213368908,62
+libre_long_GNN,Transport,-1.2294422923213968,85
+libre_long_GNN,Commerce de gros,0.003108915779151255,64
+libre_long_GNN,Commerce de détail,-0.6761468149931781,85
+libre_long_GNN,Banques,-3.012298501031562,85
+libre_long_GNN,Assurance,-0.7076303766642237,85
+libre_long_GNN,Services financiers,1.0545913770909372,85
+libre_long_GNN,Biens de consommation non durables (grand secteur : moins de 10 membres dans le secteur fin),-1.3970663898981053,85
+libre_long_GNN,Biens de consommation durables (grand secteur : moins de 10 membres dans le secteur fin),-0.38485802152516324,85
+libre_long_GNN,Industrie manufacturière (grand secteur : moins de 10 membres dans le secteur fin),-1.260862199393323,85
+libre_long_GNN,Énergie (grand secteur : moins de 10 membres dans le secteur fin),-0.007187146343802762,33
+libre_long_GNN,Commerce (grand secteur : moins de 10 membres dans le secteur fin),0.13868337189681404,82
+libre_long_GNN,Santé (grand secteur : moins de 10 membres dans le secteur fin),-0.1261325182968338,85
+libre_long_GNN,Finance (grand secteur : moins de 10 membres dans le secteur fin),-0.031333569548710735,85
+libre_long_GNN,Autres (grand secteur : moins de 10 membres dans le secteur fin),-0.17003671597749573,85
+libre_long_GNN,Équipement technologique (grand secteur : moins de 10 membres dans le secteur fin),-0.1498716979285515,23
+libre_long_GNN,Chimie (grand secteur : moins de 10 membres dans le secteur fin),0.11261721338093357,21
+libre_long_GNN,Restaurants et hôtels,-0.16588491719233103,19
+libre_long_GNN,Télécommunications (grand secteur : moins de 10 membres dans le secteur fin),0.3390851573289529,20

@@ -1,0 +1,20 @@
+........................................................................ [ 24%]
+........................................................................ [ 48%]
+........................................................................ [ 73%]
+........................................................................ [ 97%]
+.......                                                                  [100%]
+=============================== warnings summary ===============================
+tests/integration/test_bout_en_bout.py::test_scoreur_ppo_derouler
+tests/integration/test_chaine_synthetique.py::test_agreger_deux_graines
+tests/integration/test_chaine_synthetique.py::test_agreger_limites
+  /Users/gabrielmariebrisson/Documents/invest_graphe/ig/scoreur.py:365: RuntimeWarning: Mean of empty slice
+    note = np.nanmean(z, 0)
+
+tests/integration/test_bout_en_bout.py::test_scoreur_ppo_derouler
+tests/integration/test_chaine_synthetique.py::test_agreger_deux_graines
+tests/integration/test_chaine_synthetique.py::test_agreger_limites
+  /Users/gabrielmariebrisson/Documents/invest_graphe/.venv/lib/python3.12/site-packages/numpy/lib/_nanfunctions_impl.py:1997: RuntimeWarning: Degrees of freedom <= 0 for slice.
+    var = nanvar(a, axis=axis, dtype=dtype, out=out, ddof=ddof,
+
+-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html
+295 passed, 6 warnings in 16.48s

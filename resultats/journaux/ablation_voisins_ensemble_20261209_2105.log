@@ -1,0 +1,25 @@
+                variante                          mesure  excedent_an      ir      ic
+            sans_gnn_d32         graine 0 (standardisée)       0.0078  0.3273  0.0083
+            sans_gnn_d32         graine 1 (standardisée)       0.0237  1.0155  0.0110
+            sans_gnn_d32         graine 2 (standardisée)       0.0220  0.9859  0.0158
+            sans_gnn_d32            COMBINÉE (3 graines)       0.0183  0.8711  0.0117
+            sans_gnn_d32    HASARD (20 mélanges) moyenne      -0.0048 -0.2949  0.0009
+            sans_gnn_d32 HASARD (20 mélanges) écart-type       0.0075  0.4415  0.0048
+             m_d32_lin50         graine 0 (standardisée)       0.0211  0.7728  0.0077
+             m_d32_lin50         graine 1 (standardisée)       0.0144  0.5577  0.0115
+             m_d32_lin50         graine 2 (standardisée)       0.0304  1.3422  0.0083
+             m_d32_lin50            COMBINÉE (3 graines)       0.0226  0.9870  0.0095
+             m_d32_lin50    HASARD (20 mélanges) moyenne      -0.0053 -0.3211 -0.0006
+             m_d32_lin50 HASARD (20 mélanges) écart-type       0.0071  0.4270  0.0053
+      m_d32_sans_voisins         graine 0 (standardisée)       0.0154  0.6124  0.0086
+      m_d32_sans_voisins         graine 1 (standardisée)       0.0240  1.0171  0.0123
+      m_d32_sans_voisins         graine 2 (standardisée)       0.0241  1.0372  0.0134
+      m_d32_sans_voisins            COMBINÉE (3 graines)       0.0213  0.9398  0.0107
+      m_d32_sans_voisins    HASARD (20 mélanges) moyenne      -0.0040 -0.2482 -0.0002
+      m_d32_sans_voisins HASARD (20 mélanges) écart-type       0.0055  0.3455  0.0041
+m_d32_sans_retour_saison         graine 0 (standardisée)       0.0002  0.0074  0.0098
+m_d32_sans_retour_saison         graine 1 (standardisée)       0.0269  1.1412  0.0130
+m_d32_sans_retour_saison         graine 2 (standardisée)       0.0178  0.7717  0.0126
+m_d32_sans_retour_saison            COMBINÉE (3 graines)       0.0126  0.5632  0.0099
+m_d32_sans_retour_saison    HASARD (20 mélanges) moyenne      -0.0074 -0.4131 -0.0003
+m_d32_sans_retour_saison HASARD (20 mélanges) écart-type       0.0077  0.4099  0.0060

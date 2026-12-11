@@ -1,0 +1,31 @@
+scoreur 1 époque : 495 s ; mois notés 2013-06 → 2022-11 (114)
+PPO 1 itération, 1 époque : 39 s
+[
+ {
+  "perte_pi": -0.0011170340532606299,
+  "perte_v": 0.060206860303878784,
+  "kl": 0.0059141040229323235,
+  "clip": 0.08759469708258455,
+  "minibatchs": 11,
+  "arret_kl": false,
+  "iteration": 0,
+  "recompense_moy": -0.00016757813671548639,
+  "frais_moy": 8.459168841443874e-05,
+  "rotation_moy": 0.11882526452222239,
+  "std_delta": 0.22314701974391937,
+  "transitions": 664
+ }
+]
+2018-02 r=0.0006 rp=-0.0343 bench=-0.0349 frais=0.00006 rot=0.081 c=0.003 lignes=499
+2018-03 r=-0.0026 rp=-0.0293 bench=-0.0268 frais=0.00008 rot=0.121 c=0.003 lignes=499
+2018-04 r=0.0013 rp=0.0050 bench=0.0037 frais=0.00009 rot=0.115 c=0.004 lignes=493
+2018-05 r=0.0009 rp=0.0330 bench=0.0321 frais=0.00009 rot=0.126 c=0.001 lignes=493
+2018-06 r=-0.0018 rp=-0.0076 bench=-0.0058 frais=0.00008 rot=0.115 c=0.003 lignes=493
+2018-07 r=0.0017 rp=0.0467 bench=0.0449 frais=0.00009 rot=0.118 c=0.002 lignes=492
+2018-08 r=0.0004 rp=0.0305 bench=0.0301 frais=0.00009 rot=0.130 c=0.002 lignes=492
+2018-09 r=0.0012 rp=0.0134 bench=0.0121 frais=0.00009 rot=0.127 c=0.002 lignes=493
+2018-10 r=0.0010 rp=-0.0685 bench=-0.0695 frais=0.00009 rot=0.126 c=0.002 lignes=492
+2018-11 r=-0.0026 rp=0.0312 bench=0.0338 frais=0.00009 rot=0.125 c=0.003 lignes=492
+2018-12 r=0.0047 rp=-0.1153 bench=-0.1194 frais=0.00008 rot=0.110 c=0.002 lignes=492
+2019-01 r=-0.0037 rp=0.0942 bench=0.0983 frais=0.00008 rot=0.112 c=0.005 lignes=493
+1240 Ko ; banc_essai.html régénéré

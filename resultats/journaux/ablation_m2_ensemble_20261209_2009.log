@@ -1,0 +1,25 @@
+      variante                          mesure  excedent_an      ir      ic
+   m_mixte_rot         graine 0 (standardisée)       0.0180  0.6885  0.0106
+   m_mixte_rot         graine 1 (standardisée)       0.0093  0.3177  0.0058
+   m_mixte_rot         graine 2 (standardisée)       0.0065  0.2287  0.0039
+   m_mixte_rot            COMBINÉE (3 graines)       0.0128  0.5026  0.0068
+   m_mixte_rot    HASARD (20 mélanges) moyenne      -0.0043 -0.1614  0.0019
+   m_mixte_rot HASARD (20 mélanges) écart-type       0.0103  0.3821  0.0046
+     m_ir_h136         graine 0 (standardisée)      -0.0080 -0.4148 -0.0024
+     m_ir_h136         graine 1 (standardisée)       0.0014  0.0707 -0.0015
+     m_ir_h136         graine 2 (standardisée)      -0.0025 -0.1345 -0.0004
+     m_ir_h136            COMBINÉE (3 graines)      -0.0035 -0.1959 -0.0017
+     m_ir_h136    HASARD (20 mélanges) moyenne      -0.0060 -0.4537 -0.0005
+     m_ir_h136 HASARD (20 mélanges) écart-type       0.0031  0.2339  0.0059
+m_d32_decroiss         graine 0 (standardisée)       0.0184  0.8621  0.0151
+m_d32_decroiss         graine 1 (standardisée)       0.0159  0.7288  0.0026
+m_d32_decroiss         graine 2 (standardisée)       0.0098  0.5344  0.0106
+m_d32_decroiss            COMBINÉE (3 graines)       0.0161  0.8047  0.0090
+m_d32_decroiss    HASARD (20 mélanges) moyenne      -0.0035 -0.2178 -0.0006
+m_d32_decroiss HASARD (20 mélanges) écart-type       0.0049  0.3024  0.0044
+   m_d32_lin50         graine 0 (standardisée)       0.0243  0.8433  0.0143
+   m_d32_lin50         graine 1 (standardisée)       0.0081  0.3147  0.0144
+   m_d32_lin50         graine 2 (standardisée)       0.0261  1.0921  0.0186
+   m_d32_lin50            COMBINÉE (3 graines)       0.0214  0.8822  0.0175
+   m_d32_lin50    HASARD (20 mélanges) moyenne      -0.0069 -0.3568 -0.0005
+   m_d32_lin50 HASARD (20 mélanges) écart-type       0.0062  0.3166  0.0060

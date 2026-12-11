@@ -1,0 +1,27 @@
+== panneau
+   symboles fusionnés (même titre) : {'AET-201811': 'AET', 'ANDV-201809': 'ANDV', 'COL-201811': 'COL', 'ESRX-201812': 'ESRX', 'EVHC-201810': 'EVHC', 'GGP-201808': 'GGP', 'PX-201810': 'PX', 'SCG-201812': 'SCG', 'XL-201809': 'XL'}
+  comptes : 0 / 763
+  comptes : 100 / 763
+  comptes : 200 / 763
+  comptes : 400 / 763
+  comptes : 500 / 763
+  comptes : 600 / 763
+  comptes : 700 / 763
+   absences 2010–2022 (membres-mois) : {'aucune_serie_de_cours': 4391, 'cours_pas_encore_valide': 296, 'capitalisation_impossible': 181, 'pas_de_cik': 128, 'classe_fusionnee:GOOGL': 102, 'classe_fusionnee:T:WBD': 92, 'classe_fusionnee:NWSA': 88, 'classe_fusionnee:UAA': 74, 'classe_fusionnee:FOXA': 44, 'cours_manquant_a_la_decision': 13, 'classe_fusionnee:CMCSA': 3, 'classe_fusionnee:GOOG': 3}
+   contrôle : 0 CIK en double (doit être 0) ; 544 classe-mois fusionnées
+   contrôle flottant : 0 entreprises-mois avec poids / capitalisation < 0,3 (doit être 0)
+   gérants passifs déduits des 13F par trimestre : médiane 118, 626 distincts au total
+   zones métropolitaines du siège : 128 ; entreprises-mois rattachées : 79.5 %
+   dirigeants communs : 104644 entreprises-mois reliées ; 10 « personnes » liées à plus de 5 membres écartées
+   arêtes événement : 867 événements entre membres ; 1972 entreprises-mois reliées
+   FNSPID : 1880114 articles-symboles rattachés ; co-mentions : 62819 entreprises-mois ; fin 2024-01-09
+   places de voisins : 30 (liens nommés : k = 30 ; max utilisé par type : [5, 5, 5, 5, 18, 8, 5, 5, 28, 6, 30, 5])
+   colonnes retirées : {'carburant_couts': 'vide à 100 %', 'part_ventes_etat': 'vide à 98 %', 'couverture_matieres_ca': 'vide à 93 %', 'osap_Mom6m': 'redondante avec mom_6_1 (0.96)', 'osap_Mom12m': 'redondante avec mom_12_1 (0.96)', 'osap_RealizedVol': 'redondante avec vol_1m (0.97)', 'osap_IdioVolAHT': 'redondante avec idio_12m (0.97)', 'osap_MaxRet': 'redondante avec max_1m (0.96)', 'osap_High52': 'redondante avec haut_52s (0.96)', 'fcf_ev_avant_sbc': 'redondante avec fcf_ev (0.99)', 'osap_VolMkt': 'redondante avec osap_zerotrade6M (-0.95)', 'osap_zerotrade12M': 'redondante avec osap_zerotrade6M (0.97)', 'osap_Leverage': 'redondante avec osap_AM (0.96)', 'osap_PriceDelaySlope': 'redondante avec osap_PriceDelayTstat (1.00)', 'osap_HerfAsset': 'redondante avec osap_Herf (0.95)', 'valeur_brevets_capitalisation': 'redondante avec brevets_12m (0.98)', 'acheteurs_inities_6m': 'redondante avec achats_inities_6m (0.98)'}
+   nœuds État : entreprises-mois reliées : 23114
+   nœuds banque : 26 ; entreprises-mois reliées : 56524 ; mois avec Y-9C connu : 225
+   panneau : 334 mois, 897 entités, 321 attributs
+   tiingo : {'valide': 142, 'rejete': 46, 'rejete_autre_societe': 13, 'rejete_homonyme': 7}
+   source_cap : {'actions': 95691, 'flottant': 724, 'aucune': 42738, 'splits_corriges': 120, 'corrige_historique': 16, 'saut_confirme': 135, 'classe_crsp': 83157, 'classe_part_crsp': 3555, 'classe_crsp_prolonge': 62, 'crsp_trimestres_rejetes': 140, 'classes_fusionnees_mois': 544, 'classes_sec': 2817, 'cik_en_double': 0, 'flottant_corrige_ou_inconnu': 8455, 'alerte_poids_sur_cap_inf_0_3': 0}
+   couverture_aretes : {'clients': 0.04498658422771815, 'fournisseurs': 0.02795438637424172, 'contrats': 0.047276014932337844, 'actionnaires': 0.9662199603359776, 'amont_vtnic': 0.7925440387307513, 'aval_vtnic': 0.7774512949136724, 'dirigeants_communs': 0.7629783014465702, 'evenements': 0.014378208119458703, 'co_mentions': 0.45802467335510966, 'tnic': 0.816021640223985, 'technologie': 0.41883457769482035, 'ville': 0.9646013182454503, 'metro': 0.7946803546430238, 'secteur': 0.9985271815212319}
+   secteur_repli_sic_actuel : 37600
+   terminé en 498 s

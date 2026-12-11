@@ -1,0 +1,94 @@
+  1993/test.jsonl : 22 10-K du panneau
+  1993/train.jsonl : 153 10-K du panneau
+  1993/validate.jsonl : 11 10-K du panneau
+  1994/test.jsonl : 26 10-K du panneau
+  1994/train.jsonl : 269 10-K du panneau
+  1994/validate.jsonl : 29 10-K du panneau
+  1995/test.jsonl : 35 10-K du panneau
+  1995/train.jsonl : 303 10-K du panneau
+  1995/validate.jsonl : 41 10-K du panneau
+  1996/test.jsonl : 46 10-K du panneau
+  1996/train.jsonl : 402 10-K du panneau
+  1996/validate.jsonl : 54 10-K du panneau
+  1997/test.jsonl : 54 10-K du panneau
+  1997/train.jsonl : 420 10-K du panneau
+  1997/validate.jsonl : 55 10-K du panneau
+  1998/test.jsonl : 53 10-K du panneau
+  1998/train.jsonl : 463 10-K du panneau
+  1998/validate.jsonl : 44 10-K du panneau
+  1999/test.jsonl : 59 10-K du panneau
+  1999/train.jsonl : 469 10-K du panneau
+  1999/validate.jsonl : 62 10-K du panneau
+  2000/test.jsonl : 54 10-K du panneau
+  2000/train.jsonl : 480 10-K du panneau
+  2000/validate.jsonl : 72 10-K du panneau
+  2001/test.jsonl : 54 10-K du panneau
+  2001/train.jsonl : 522 10-K du panneau
+  2001/validate.jsonl : 56 10-K du panneau
+  2002/test.jsonl : 61 10-K du panneau
+  2002/train.jsonl : 516 10-K du panneau
+  2002/validate.jsonl : 62 10-K du panneau
+  2003/test.jsonl : 49 10-K du panneau
+  2003/train.jsonl : 537 10-K du panneau
+  2003/validate.jsonl : 57 10-K du panneau
+  2004/test.jsonl : 57 10-K du panneau
+  2004/train.jsonl : 536 10-K du panneau
+  2004/validate.jsonl : 62 10-K du panneau
+  2005/test.jsonl : 65 10-K du panneau
+  2005/train.jsonl : 532 10-K du panneau
+  2005/validate.jsonl : 69 10-K du panneau
+  2006/test.jsonl : 69 10-K du panneau
+  2006/train.jsonl : 558 10-K du panneau
+  2006/validate.jsonl : 54 10-K du panneau
+  2007/test.jsonl : 61 10-K du panneau
+  2007/train.jsonl : 547 10-K du panneau
+  2007/validate.jsonl : 85 10-K du panneau
+  2008/test.jsonl : 73 10-K du panneau
+  2008/train.jsonl : 533 10-K du panneau
+  2008/validate.jsonl : 88 10-K du panneau
+  2009/test.jsonl : 70 10-K du panneau
+  2009/train.jsonl : 569 10-K du panneau
+  2009/validate.jsonl : 70 10-K du panneau
+  2010/test.jsonl : 70 10-K du panneau
+  2010/train.jsonl : 591 10-K du panneau
+  2010/validate.jsonl : 58 10-K du panneau
+  2011/test.jsonl : 81 10-K du panneau
+  2011/train.jsonl : 570 10-K du panneau
+  2011/validate.jsonl : 70 10-K du panneau
+  2012/test.jsonl : 73 10-K du panneau
+  2012/train.jsonl : 564 10-K du panneau
+  2012/validate.jsonl : 85 10-K du panneau
+  2013/test.jsonl : 85 10-K du panneau
+  2013/train.jsonl : 568 10-K du panneau
+  2013/validate.jsonl : 71 10-K du panneau
+  2014/test.jsonl : 64 10-K du panneau
+  2014/train.jsonl : 583 10-K du panneau
+  2014/validate.jsonl : 67 10-K du panneau
+  2015/test.jsonl : 77 10-K du panneau
+  2015/train.jsonl : 568 10-K du panneau
+  2015/validate.jsonl : 69 10-K du panneau
+  2016/test.jsonl : 69 10-K du panneau
+  2016/train.jsonl : 553 10-K du panneau
+  2016/validate.jsonl : 84 10-K du panneau
+  2017/test.jsonl : 66 10-K du panneau
+  2017/train.jsonl : 568 10-K du panneau
+  2017/validate.jsonl : 61 10-K du panneau
+  2018/test.jsonl : 88 10-K du panneau
+  2018/train.jsonl : 539 10-K du panneau
+  2018/validate.jsonl : 60 10-K du panneau
+  2019/test.jsonl : 57 10-K du panneau
+  2019/train.jsonl : 543 10-K du panneau
+  2019/validate.jsonl : 70 10-K du panneau
+  2020/test.jsonl : 59 10-K du panneau
+  2020/train.jsonl : 515 10-K du panneau
+  2020/validate.jsonl : 73 10-K du panneau
+total : 16379 paires d'années, 857 sociétés ; dates de dépôt trouvées : 100 %
+        sim_tout      sim_1    sim_1a      sim_7
+count  16050.000  15083.000  9294.000  15590.000
+mean       0.983      0.974     0.985      0.966
+std        0.049      0.070     0.065      0.099
+min        0.004      0.016     0.017      0.132
+25%        0.988      0.981     0.991      0.981
+50%        0.994      0.992     0.996      0.991
+75%        0.997      0.996     0.998      0.996
+max        1.000      1.000     1.000      1.000

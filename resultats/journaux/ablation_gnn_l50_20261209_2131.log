@@ -1,0 +1,8 @@
+m_gnn_d32_lin50    graine 0 : excédent +2.08 %/an, IR +0.86, IC +0.0119 (320 s)
+m_gnn_d32_lin50    graine 1 : excédent +1.98 %/an, IR +0.69, IC +0.0004 (316 s)
+m_gnn_d32_lin50    graine 2 : excédent +1.26 %/an, IR +0.51, IC +0.0046 (343 s)
+
+                 excedent_an  excedent_sd      ir   ir_sd      ic  graines
+variante                                                                  
+m_gnn_d32_lin50       0.0177       0.0045  0.6886  0.1746  0.0056        3
+FIN 0

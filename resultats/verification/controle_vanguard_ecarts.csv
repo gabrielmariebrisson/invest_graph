@@ -1,0 +1,6 @@
+mois,ecart_total_avant,ecart_total_apres,source
+2019-09,0.0320,0.0265,cmp2.py (rapport_20261211/scripts) sur controle_vanguard.csv
+2020-03,0.0298,0.0252,idem
+2020-06,0.0338,0.0275,idem
+2020-09,0.0338,0.0255,idem
+2020-12,0.0339,0.0252,idem

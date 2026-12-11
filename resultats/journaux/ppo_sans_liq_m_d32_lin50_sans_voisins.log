@@ -1,0 +1,31 @@
+2013-2016 graine 0 : PPO IR 1.19 (m moyen 1.16, liquidités 0.0 %) — 27 s
+2013-2016 graine 1 : PPO IR 0.83 (m moyen 1.08, liquidités 0.0 %) — 27 s
+2013-2016 graine 2 : PPO IR 0.87 (m moyen 1.16, liquidités 0.0 %) — 28 s
+2013-2016 graine 3 : PPO IR 0.96 (m moyen 1.18, liquidités 0.0 %) — 26 s
+2013-2016 graine 4 : PPO IR 0.92 (m moyen 1.23, liquidités 0.0 %) — 27 s
+2013-2016 graine 5 : PPO IR 0.82 (m moyen 1.15, liquidités 0.0 %) — 27 s
+2013-2016 graine 6 : PPO IR 0.91 (m moyen 1.24, liquidités 0.0 %) — 28 s
+2013-2016 graine 7 : PPO IR 1.12 (m moyen 1.18, liquidités 0.0 %) — 29 s
+2013-2016 graine 8 : PPO IR 0.87 (m moyen 1.17, liquidités 0.0 %) — 34 s
+2013-2016 graine 9 : PPO IR 0.84 (m moyen 1.18, liquidités 0.0 %) — 32 s
+2017-2020 graine 0 : PPO IR 0.61 (m moyen 0.64, liquidités 0.0 %) — 29 s
+2017-2020 graine 1 : PPO IR 0.73 (m moyen 0.65, liquidités 0.0 %) — 30 s
+2017-2020 graine 2 : PPO IR 0.60 (m moyen 0.68, liquidités 0.0 %) — 29 s
+2017-2020 graine 3 : PPO IR 0.63 (m moyen 0.60, liquidités 0.0 %) — 28 s
+2017-2020 graine 4 : PPO IR 0.67 (m moyen 0.63, liquidités 0.0 %) — 27 s
+2017-2020 graine 5 : PPO IR 0.56 (m moyen 0.66, liquidités 0.0 %) — 28 s
+2017-2020 graine 6 : PPO IR 0.82 (m moyen 0.76, liquidités 0.0 %) — 29 s
+2017-2020 graine 7 : PPO IR 0.52 (m moyen 0.65, liquidités 0.0 %) — 28 s
+2017-2020 graine 8 : PPO IR 0.70 (m moyen 0.62, liquidités 0.0 %) — 28 s
+2017-2020 graine 9 : PPO IR 0.67 (m moyen 0.61, liquidités 0.0 %) — 27 s
+                      excedent_an     ir  perte_max_relative  m_moy  c_moy
+bloc      regle                                                           
+2013-2016 indice            0.001  0.399              -0.003  0.000    0.0
+          ppo               0.019  0.932              -0.027  1.172    0.0
+          scoreur           0.016  0.956              -0.021  1.000    0.0
+          volatilite        0.015  1.008              -0.016  0.892    0.0
+2017-2020 indice           -0.001 -0.246              -0.005  0.000    0.0
+          ppo               0.014  0.649              -0.035  0.649    0.0
+          scoreur           0.028  1.105              -0.032  1.000    0.0
+          volatilite        0.025  1.165              -0.026  0.854    0.0
+PPO réduits finaux enregistrés dans /root/invest_graphe/resultats/verification/final_scores_m_d32_lin50_sans_voisins (validation non lue)

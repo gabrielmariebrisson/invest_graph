@@ -1,0 +1,302 @@
+87 symboles à demander (~1.8 h)
+  1/87 ADT-201604 vide
+  2/87 ALTR-201512 vide
+  3/87 APC vide
+  4/87 APOL-201702 vide
+  5/87 AYE-201102 1046
+  6/87 BEAM-201404 vide
+  7/87 BMC-201309 vide
+  8/87 BRCM-201601 16
+  9/87 BTUUQ-201704 vide
+  10/87 CA vide
+  11/87 CA-201811 vide
+  12/87 CAM-201604 vide
+  13/87 CB-201601 4558
+  14/87 CBE-201211 vide
+  15/87 CBS 404
+  16/87 CCE vide
+  17/87 CEG-201203 vide
+  18/87 CEPH-201110 vide
+  19/87 CHK 3307
+  20/87 CSRA-201804 vide
+  21/87 CVC-201606 105
+  22/87 CVH-201305 1596
+  23/87 DD-201708 4971
+  24/87 DELL-201310 vide
+  25/87 DF vide
+  26/87 DNB vide
+  27/87 DOW-201708 vide
+  28/87 DTV-201507 vide
+  29/87 EKDKQ-201309 vide
+  30/87 EMC-201609 vide
+  31/87 EP-201205 316
+  32/87 ESV 404
+Traceback (most recent call last):
+  File "/Users/gabrielmariebrisson/Documents/invest_graphe/.venv/lib/python3.12/site-packages/urllib3/connection.py", line 239, in _new_conn
+    sock = connection.create_connection(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/gabrielmariebrisson/Documents/invest_graphe/.venv/lib/python3.12/site-packages/urllib3/util/connection.py", line 60, in create_connection
+    for res in socket.getaddrinfo(host, port, family, socket.SOCK_STREAM):
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/anaconda3/lib/python3.12/socket.py", line 963, in getaddrinfo
+    for res in _socket.getaddrinfo(host, port, family, type, proto, flags):
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+socket.gaierror: [Errno 8] nodename nor servname provided, or not known
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/Users/gabrielmariebrisson/Documents/invest_graphe/.venv/lib/python3.12/site-packages/urllib3/connectionpool.py", line 793, in urlopen
+    response = self._make_request(
+               ^^^^^^^^^^^^^^^^^^^
+  File "/Users/gabrielmariebrisson/Documents/invest_graphe/.venv/lib/python3.12/site-packages/urllib3/connectionpool.py", line 494, in _make_request
+    raise new_e
+  File "/Users/gabrielmariebrisson/Documents/invest_graphe/.venv/lib/python3.12/site-packages/urllib3/connectionpool.py", line 470, in _make_request
+    self._validate_conn(conn)
+  File "/Users/gabrielmariebrisson/Documents/invest_graphe/.venv/lib/python3.12/site-packages/urllib3/connectionpool.py", line 1125, in _validate_conn
+    conn.connect()
+  File "/Users/gabrielmariebrisson/Documents/invest_graphe/.venv/lib/python3.12/site-packages/urllib3/connection.py", line 827, in connect
+    self.sock = sock = self._new_conn()
+                       ^^^^^^^^^^^^^^^^
+  File "/Users/gabrielmariebrisson/Documents/invest_graphe/.venv/lib/python3.12/site-packages/urllib3/connection.py", line 246, in _new_conn
+    raise NameResolutionError(self.host, self, e) from e
+urllib3.exceptions.NameResolutionError: HTTPSConnection(host='api.tiingo.com', port=443): Failed to resolve 'api.tiingo.com' ([Errno 8] nodename nor servname provided, or not known)
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/Users/gabrielmariebrisson/Documents/invest_graphe/.venv/lib/python3.12/site-packages/requests/adapters.py", line 696, in send
+    resp = conn.urlopen(
+           ^^^^^^^^^^^^^
+  File "/Users/gabrielmariebrisson/Documents/invest_graphe/.venv/lib/python3.12/site-packages/urllib3/connectionpool.py", line 847, in urlopen
+    retries = retries.increment(
+              ^^^^^^^^^^^^^^^^^^
+  File "/Users/gabrielmariebrisson/Documents/invest_graphe/.venv/lib/python3.12/site-packages/urllib3/util/retry.py", line 555, in increment
+    raise MaxRetryError(_pool, url, reason) from reason  # type: ignore[arg-type]
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+urllib3.exceptions.MaxRetryError: HTTPSConnectionPool(host='api.tiingo.com', port=443): Max retries exceeded with url: /tiingo/daily/FRC/prices?startDate=2017-11-28&endDate=2023-03-20 (Caused by NameResolutionError("HTTPSConnection(host='api.tiingo.com', port=443): Failed to resolve 'api.tiingo.com' ([Errno 8] nodename nor servname provided, or not known)"))
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/Users/gabrielmariebrisson/Documents/invest_graphe/scripts/telecharger_tiingo_complement.py", line 66, in <module>
+    main()
+  File "/Users/gabrielmariebrisson/Documents/invest_graphe/scripts/telecharger_tiingo_complement.py", line 47, in main
+    r = requests.get("https://api.tiingo.com/tiingo/daily/%s/prices" % b, timeout=60,
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/gabrielmariebrisson/Documents/invest_graphe/.venv/lib/python3.12/site-packages/requests/api.py", line 87, in get
+    return request("get", url, params=params, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/gabrielmariebrisson/Documents/invest_graphe/.venv/lib/python3.12/site-packages/requests/api.py", line 71, in request
+    return session.request(method=method, url=url, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/gabrielmariebrisson/Documents/invest_graphe/.venv/lib/python3.12/site-packages/requests/sessions.py", line 651, in request
+    resp = self.send(prep, **send_kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/gabrielmariebrisson/Documents/invest_graphe/.venv/lib/python3.12/site-packages/requests/sessions.py", line 784, in send
+    r = adapter.send(request, **kwargs)
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/gabrielmariebrisson/Documents/invest_graphe/.venv/lib/python3.12/site-packages/requests/adapters.py", line 729, in send
+    raise ConnectionError(e, request=request)
+requests.exceptions.ConnectionError: HTTPSConnectionPool(host='api.tiingo.com', port=443): Max retries exceeded with url: /tiingo/daily/FRC/prices?startDate=2017-11-28&endDate=2023-03-20 (Caused by NameResolutionError("HTTPSConnection(host='api.tiingo.com', port=443): Failed to resolve 'api.tiingo.com' ([Errno 8] nodename nor servname provided, or not known)"))
+84 symboles à demander (~1.8 h)
+  1/84 ADT-201604 vide
+  2/84 ALTR-201512 vide
+  3/84 APC vide
+  4/84 APOL-201702 vide
+  5/84 AYE-201102 1046
+  6/84 BEAM-201404 vide
+  7/84 BMC-201309 vide
+  8/84 BRCM-201601 16
+  9/84 BTUUQ-201704 vide
+  10/84 CA vide
+  11/84 CA-201811 vide
+  12/84 CAM-201604 vide
+  13/84 CBE-201211 vide
+  14/84 CBS 404
+  15/84 CCE vide
+  16/84 CEG-201203 vide
+  17/84 CEPH-201110 vide
+  18/84 CSRA-201804 vide
+  19/84 CVC-201606 105
+  20/84 CVH-201305 1596
+  21/84 DELL-201310 vide
+  22/84 DF vide
+  23/84 DNB vide
+  24/84 DOW-201708 vide
+  25/84 DTV-201507 vide
+  26/84 EKDKQ-201309 vide
+  27/84 EMC-201609 vide
+  28/84 EP-201205 316
+  29/84 ESV 404
+  30/84 FRC 404
+  31/84 FTR vide
+  32/84 GENZ-201104 805
+  33/84 GR-201207 vide
+  34/84 HAR-201703 299
+  35/84 HNZ-201306 3116
+  36/84 HOT-201609 179
+  37/84 INFO vide
+  38/84 JCI-201609 4721
+  39/84 KG-201102 vide
+  40/84 LIFE-201402 vide
+  41/84 LLL 3929
+  42/84 LLTC-201703 298
+  43/84 LXK-201611 vide
+  44/84 MEE-201106 vide
+  45/84 MHS-201203 1318
+  46/84 MI-201107 vide
+  47/84 MMI-201205 vide
+  48/84 MOLX-201312 vide
+  49/84 MON-201806 vide
+  50/84 MWW-201610 780
+  51/84 NFX vide
+  52/84 NOVL-201104 vide
+Traceback (most recent call last):
+  File "/Users/gabrielmariebrisson/Documents/invest_graphe/.venv/lib/python3.12/site-packages/urllib3/connectionpool.py", line 793, in urlopen
+    response = self._make_request(
+               ^^^^^^^^^^^^^^^^^^^
+  File "/Users/gabrielmariebrisson/Documents/invest_graphe/.venv/lib/python3.12/site-packages/urllib3/connectionpool.py", line 494, in _make_request
+    raise new_e
+  File "/Users/gabrielmariebrisson/Documents/invest_graphe/.venv/lib/python3.12/site-packages/urllib3/connectionpool.py", line 470, in _make_request
+    self._validate_conn(conn)
+  File "/Users/gabrielmariebrisson/Documents/invest_graphe/.venv/lib/python3.12/site-packages/urllib3/connectionpool.py", line 1125, in _validate_conn
+    conn.connect()
+  File "/Users/gabrielmariebrisson/Documents/invest_graphe/.venv/lib/python3.12/site-packages/urllib3/connection.py", line 878, in connect
+    wrapped_socket, is_verified = _ssl_wrap_socket_and_match_hostname(
+                                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/gabrielmariebrisson/Documents/invest_graphe/.venv/lib/python3.12/site-packages/urllib3/connection.py", line 1080, in _ssl_wrap_socket_and_match_hostname
+    ssl_sock = ssl_wrap_socket(
+               ^^^^^^^^^^^^^^^^
+  File "/Users/gabrielmariebrisson/Documents/invest_graphe/.venv/lib/python3.12/site-packages/urllib3/util/ssl_.py", line 437, in ssl_wrap_socket
+    ssl_sock = _ssl_wrap_socket_impl(sock, context, tls_in_tls, server_hostname)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/gabrielmariebrisson/Documents/invest_graphe/.venv/lib/python3.12/site-packages/urllib3/util/ssl_.py", line 481, in _ssl_wrap_socket_impl
+    return ssl_context.wrap_socket(sock, server_hostname=server_hostname)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/anaconda3/lib/python3.12/ssl.py", line 455, in wrap_socket
+    return self.sslsocket_class._create(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/anaconda3/lib/python3.12/ssl.py", line 1042, in _create
+    self.do_handshake()
+  File "/opt/anaconda3/lib/python3.12/ssl.py", line 1320, in do_handshake
+    self._sslobj.do_handshake()
+ConnectionResetError: [Errno 54] Connection reset by peer
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/Users/gabrielmariebrisson/Documents/invest_graphe/.venv/lib/python3.12/site-packages/requests/adapters.py", line 696, in send
+    resp = conn.urlopen(
+           ^^^^^^^^^^^^^
+  File "/Users/gabrielmariebrisson/Documents/invest_graphe/.venv/lib/python3.12/site-packages/urllib3/connectionpool.py", line 847, in urlopen
+    retries = retries.increment(
+              ^^^^^^^^^^^^^^^^^^
+  File "/Users/gabrielmariebrisson/Documents/invest_graphe/.venv/lib/python3.12/site-packages/urllib3/util/retry.py", line 510, in increment
+    raise reraise(type(error), error, _stacktrace)
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/gabrielmariebrisson/Documents/invest_graphe/.venv/lib/python3.12/site-packages/urllib3/util/util.py", line 38, in reraise
+    raise value.with_traceback(tb)
+  File "/Users/gabrielmariebrisson/Documents/invest_graphe/.venv/lib/python3.12/site-packages/urllib3/connectionpool.py", line 793, in urlopen
+    response = self._make_request(
+               ^^^^^^^^^^^^^^^^^^^
+  File "/Users/gabrielmariebrisson/Documents/invest_graphe/.venv/lib/python3.12/site-packages/urllib3/connectionpool.py", line 494, in _make_request
+    raise new_e
+  File "/Users/gabrielmariebrisson/Documents/invest_graphe/.venv/lib/python3.12/site-packages/urllib3/connectionpool.py", line 470, in _make_request
+    self._validate_conn(conn)
+  File "/Users/gabrielmariebrisson/Documents/invest_graphe/.venv/lib/python3.12/site-packages/urllib3/connectionpool.py", line 1125, in _validate_conn
+    conn.connect()
+  File "/Users/gabrielmariebrisson/Documents/invest_graphe/.venv/lib/python3.12/site-packages/urllib3/connection.py", line 878, in connect
+    wrapped_socket, is_verified = _ssl_wrap_socket_and_match_hostname(
+                                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/gabrielmariebrisson/Documents/invest_graphe/.venv/lib/python3.12/site-packages/urllib3/connection.py", line 1080, in _ssl_wrap_socket_and_match_hostname
+    ssl_sock = ssl_wrap_socket(
+               ^^^^^^^^^^^^^^^^
+  File "/Users/gabrielmariebrisson/Documents/invest_graphe/.venv/lib/python3.12/site-packages/urllib3/util/ssl_.py", line 437, in ssl_wrap_socket
+    ssl_sock = _ssl_wrap_socket_impl(sock, context, tls_in_tls, server_hostname)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/gabrielmariebrisson/Documents/invest_graphe/.venv/lib/python3.12/site-packages/urllib3/util/ssl_.py", line 481, in _ssl_wrap_socket_impl
+    return ssl_context.wrap_socket(sock, server_hostname=server_hostname)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/anaconda3/lib/python3.12/ssl.py", line 455, in wrap_socket
+    return self.sslsocket_class._create(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/anaconda3/lib/python3.12/ssl.py", line 1042, in _create
+    self.do_handshake()
+  File "/opt/anaconda3/lib/python3.12/ssl.py", line 1320, in do_handshake
+    self._sslobj.do_handshake()
+urllib3.exceptions.ProtocolError: ('Connection aborted.', ConnectionResetError(54, 'Connection reset by peer'))
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/Users/gabrielmariebrisson/Documents/invest_graphe/scripts/telecharger_tiingo_complement.py", line 66, in <module>
+    main()
+  File "/Users/gabrielmariebrisson/Documents/invest_graphe/scripts/telecharger_tiingo_complement.py", line 47, in main
+    r = requests.get("https://api.tiingo.com/tiingo/daily/%s/prices" % b, timeout=60,
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/gabrielmariebrisson/Documents/invest_graphe/.venv/lib/python3.12/site-packages/requests/api.py", line 87, in get
+    return request("get", url, params=params, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/gabrielmariebrisson/Documents/invest_graphe/.venv/lib/python3.12/site-packages/requests/api.py", line 71, in request
+    return session.request(method=method, url=url, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/gabrielmariebrisson/Documents/invest_graphe/.venv/lib/python3.12/site-packages/requests/sessions.py", line 651, in request
+    resp = self.send(prep, **send_kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/gabrielmariebrisson/Documents/invest_graphe/.venv/lib/python3.12/site-packages/requests/sessions.py", line 784, in send
+    r = adapter.send(request, **kwargs)
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/gabrielmariebrisson/Documents/invest_graphe/.venv/lib/python3.12/site-packages/requests/adapters.py", line 711, in send
+    raise ConnectionError(err, request=request)
+requests.exceptions.ConnectionError: ('Connection aborted.', ConnectionResetError(54, 'Connection reset by peer'))
+82 symboles à demander (~1.7 h)
+  1/82 ADT-201604 vide
+47 symboles à demander (~1.0 h)
+  1/47 AYE-201102 1046
+  2/47 BRCM-201601 16
+  3/47 CBS 404
+  4/47 CVC-201606 105
+  5/47 CVH-201305 1596
+  6/47 EP-201205 316
+  7/47 ESV 404
+  8/47 FRC 404
+  9/47 GENZ-201104 805
+  10/47 HAR-201703 299
+  11/47 HNZ-201306 3116
+  12/47 HOT-201609 179
+  13/47 LLTC-201703 298
+  14/47 MHS-201203 1318
+  15/47 MWW-201610 780
+  16/47 NSM-201109 vide
+  17/47 NVLS-201206 1368
+  18/47 NYX-201311 vide
+  19/47 PARA 1115
+  20/47 PCL-201602 vide
+  21/47 PCP-201601 16
+  22/47 PGN-201207 vide
+  23/47 PLD-201106 2261
+  24/47 PLL-201508 vide
+  25/47 POM-201603 vide
+  26/47 PTV-201011 vide
+  27/47 Q-201103 vide
+  28/47 QLGC-201608 vide
+  29/47 RSHCQ-201510 vide
+  30/47 S vide
+  31/47 SE-201702 vide
+  32/47 SHLD vide
+  33/47 SII-201008 vide
+  34/47 SIVB 1484
+  35/47 SNDK-201605 vide
+  36/47 SPLS-201709 vide
+  37/47 STI vide
+  38/47 STR-201609 vide
+  39/47 SUN-201210 11
+  40/47 SUNEQ-201712 vide
+  41/47 TE-201606 vide
+  42/47 TLAB-201312 vide
+  43/47 TSS 3196
+  44/47 VAR 3826
+  45/47 VIAC 275
+  46/47 WIN vide
+  47/47 WRK vide

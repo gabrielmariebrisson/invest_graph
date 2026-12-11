@@ -1,0 +1,321 @@
+methode,sens,rang,titre,secteur_ff,ecart_moyen_pts,poids_indice_moyen_pct,mois_membre
+GNN,sur,1,AAPL,Ordinateurs,2.519559353307809,3.9065794163998984,85
+GNN,sur,2,DIS,Autres (grand secteur : moins de 10 membres dans le secteur fin),0.8716917108754808,0.8519183941297637,85
+GNN,sur,3,HD,Commerce de détail,0.8613862621892924,0.8892591433784384,85
+GNN,sur,4,T,Télécommunications (grand secteur : moins de 10 membres dans le secteur fin),0.5380355724177976,1.0240343941278431,85
+GNN,sur,5,BLK,Services financiers,0.5182615702740413,0.3225290245644582,85
+GNN,sur,6,PFE,Pharmacie,0.40687185515511554,1.0719962872731434,85
+GNN,sur,7,GILD,Pharmacie,0.3985848544600749,0.4868834996456,85
+GNN,sur,8,LOW,Commerce de détail,0.3423641704558173,0.35492157445469225,85
+GNN,sur,9,BMY,Pharmacie,0.3032213216482738,0.4793882835224997,85
+GNN,sur,10,MS,Services financiers,0.2842564449950841,0.35682014756183533,85
+GNN,sur,11,MCD,Restaurants et hôtels,0.23798987401707794,0.5911363960154481,85
+GNN,sur,12,HPQ,Ordinateurs,0.23633169847011534,0.20831374111701825,85
+GNN,sur,13,GLW,Industrie manufacturière (grand secteur : moins de 10 membres dans le secteur fin),0.23041332725320324,0.13126753441141958,85
+GNN,sur,14,META,Logiciels,0.2281945771406101,1.1915796365804765,79
+GNN,sur,15,TXN,Équipement électronique,0.21492968458897121,0.38249117781437547,85
+GNN,sur,16,AMP,Services financiers,0.2072074424747114,0.10370851287193698,85
+GNN,sur,17,T:ESRX,Commerce de détail,0.206845372131531,0.2130746739722569,66
+GNN,sur,18,EBAY,Services aux entreprises,0.19699091255111945,0.23471933417891222,85
+GNN,sur,19,INTU,Logiciels,0.19251761733896733,0.1832311613760876,85
+GNN,sur,20,PAYX,Services aux entreprises,0.19056080825756408,0.09481949222875996,85
+GNN,sous,1,MSFT,Logiciels,-1.1352207706201651,2.911866072205319,85
+GNN,sous,2,BRK-B,Assurance,-0.8528103150468347,1.5562773471027314,85
+GNN,sous,3,XOM,Pétrole et gaz,-0.8435237060940909,1.7934960957105193,85
+GNN,sous,4,CVX,Pétrole et gaz,-0.6910673594150458,1.0714697152936519,85
+GNN,sous,5,IBM,Ordinateurs,-0.423252843682135,0.7895496732733638,85
+GNN,sous,6,JNJ,Pharmacie,-0.4205643601747076,1.5987227349887116,85
+GNN,sous,7,AMZN,Commerce de détail,-0.3802797265757084,1.973580183524877,85
+GNN,sous,8,JPM,Banques,-0.3769299732507818,1.4379951573544003,85
+GNN,sous,9,WMT,Commerce de détail,-0.37592728123391156,0.6578260482881954,85
+GNN,sous,10,MRK,Pharmacie,-0.30154331989813005,0.8758401858284217,85
+GNN,sous,11,KO,Biens de consommation non durables (grand secteur : moins de 10 membres dans le secteur fin),-0.2737299027675011,0.9657986055877501,85
+GNN,sous,12,BA,Industrie manufacturière (grand secteur : moins de 10 membres dans le secteur fin),-0.2620973320721381,0.6404454894483824,85
+GNN,sous,13,UNP,Transport,-0.2542357162891943,0.4796131428706006,85
+GNN,sous,14,RTX,Industrie manufacturière (grand secteur : moins de 10 membres dans le secteur fin),-0.24100337981028597,0.4872577673969135,85
+GNN,sous,15,GE,Industrie manufacturière (grand secteur : moins de 10 membres dans le secteur fin),-0.23586121969608256,1.0826837711450503,85
+GNN,sous,16,HON,Industrie manufacturière (grand secteur : moins de 10 membres dans le secteur fin),-0.22169634907232832,0.4706748643111165,85
+GNN,sous,17,ACN,Services aux entreprises,-0.22062178453025003,0.39553762188139885,85
+GNN,sous,18,PG,Chimie (grand secteur : moins de 10 membres dans le secteur fin),-0.21320194698817688,1.1908230487080371,85
+GNN,sous,19,TMO,Instruments de mesure,-0.20832369427484734,0.3538799509678163,85
+GNN,sous,20,NEE,Services aux collectivités,-0.20733147306820934,0.3175154792931133,85
+L,sur,1,AAPL,Ordinateurs,3.2806913968983618,3.9065794163998984,85
+L,sur,2,HD,Commerce de détail,1.3688051416905174,0.8892591433784384,85
+L,sur,3,DIS,Autres (grand secteur : moins de 10 membres dans le secteur fin),0.6318534787689228,0.8519183941297637,85
+L,sur,4,PFE,Pharmacie,0.5810317633747726,1.0719962872731434,85
+L,sur,5,BLK,Services financiers,0.5395436079003532,0.3225290245644582,85
+L,sur,6,LOW,Commerce de détail,0.4700790834784506,0.35492157445469225,85
+L,sur,7,GILD,Pharmacie,0.3396225037441237,0.4868834996456,85
+L,sur,8,GLW,Industrie manufacturière (grand secteur : moins de 10 membres dans le secteur fin),0.3371581664103054,0.13126753441141958,85
+L,sur,9,LMT,Industrie manufacturière (grand secteur : moins de 10 membres dans le secteur fin),0.3123911610096297,0.37565924793506955,85
+L,sur,10,T,Télécommunications (grand secteur : moins de 10 membres dans le secteur fin),0.26454098005984794,1.0240343941278431,85
+L,sur,11,ALL,Assurance,0.26047630688366546,0.14759174404810957,85
+L,sur,12,VLO,Pétrole et gaz,0.25833185138954373,0.15802243060857832,85
+L,sur,13,CMCSA,Télécommunications (grand secteur : moins de 10 membres dans le secteur fin),0.2570767563769926,0.7543467613494304,85
+L,sur,14,TRV,Assurance,0.25180807241378905,0.17402591562220515,85
+L,sur,15,T:TWX-201806,Télécommunications,0.23701935316742823,0.2580793814044994,60
+L,sur,16,LYB,Chimie,0.2288526380771638,0.1700755297056408,85
+L,sur,17,HPQ,Ordinateurs,0.22581670244783597,0.20831374111701825,85
+L,sur,18,MS,Services financiers,0.22334365791208216,0.35682014756183533,85
+L,sur,19,AMP,Services financiers,0.2008064405714727,0.10370851287193698,85
+L,sur,20,QCOM,Équipement électronique,0.19680668940305784,0.5057260358164043,85
+L,sous,1,XOM,Pétrole et gaz,-0.9532865200374502,1.7934960957105193,85
+L,sous,2,MSFT,Logiciels,-0.681159467557797,2.911866072205319,85
+L,sous,3,JNJ,Pharmacie,-0.6365902418844887,1.5987227349887116,85
+L,sous,4,CVX,Pétrole et gaz,-0.6356366877328024,1.0714697152936519,85
+L,sous,5,KO,Biens de consommation non durables (grand secteur : moins de 10 membres dans le secteur fin),-0.6150612605660033,0.9657986055877501,85
+L,sous,6,GOOGL,Logiciels,-0.539917506772418,2.202554543479518,83
+L,sous,7,BRK-B,Assurance,-0.5056099918646253,1.5562773471027314,85
+L,sous,8,IBM,Ordinateurs,-0.4405468428502454,0.7895496732733638,85
+L,sous,9,PEP,Biens de consommation non durables (grand secteur : moins de 10 membres dans le secteur fin),-0.41499593978493343,0.7814832440872973,85
+L,sous,10,WMT,Commerce de détail,-0.38390158264780316,0.6578260482881954,85
+L,sous,11,V,Services aux entreprises,-0.34719909341699645,0.8852170423402491,85
+L,sous,12,MA,Services aux entreprises,-0.33452755319149735,0.6589504565054081,85
+L,sous,13,MRK,Pharmacie,-0.3134823167353531,0.8758401858284217,85
+L,sous,14,INTC,Équipement électronique,-0.2951174883642992,0.8945035396585619,85
+L,sous,15,PG,Chimie (grand secteur : moins de 10 membres dans le secteur fin),-0.26154816132172914,1.1908230487080371,85
+L,sous,16,UNP,Transport,-0.2603261385212549,0.4796131428706006,85
+L,sous,17,USB,Banques,-0.2374958211912467,0.40190773720272643,85
+L,sous,18,RTX,Industrie manufacturière (grand secteur : moins de 10 membres dans le secteur fin),-0.23558151797376573,0.4872577673969135,85
+L,sous,19,VZ,Télécommunications (grand secteur : moins de 10 membres dans le secteur fin),-0.22486266374988667,0.977669449657834,85
+L,sous,20,COST,Commerce de détail,-0.2174045964914363,0.39198192979682217,85
+S,sur,1,AAPL,Ordinateurs,3.6808389036641334,3.9065794163998984,85
+S,sur,2,HD,Commerce de détail,1.368093338394348,0.8892591433784384,85
+S,sur,3,DIS,Autres (grand secteur : moins de 10 membres dans le secteur fin),0.6678036041962443,0.8519183941297637,85
+S,sur,4,PFE,Pharmacie,0.5648516227721059,1.0719962872731434,85
+S,sur,5,BLK,Services financiers,0.47809352466166005,0.3225290245644582,85
+S,sur,6,LOW,Commerce de détail,0.4663284726913499,0.35492157445469225,85
+S,sur,7,GILD,Pharmacie,0.37957974905884057,0.4868834996456,85
+S,sur,8,LMT,Industrie manufacturière (grand secteur : moins de 10 membres dans le secteur fin),0.3320053785913528,0.37565924793506955,85
+S,sur,9,GLW,Industrie manufacturière (grand secteur : moins de 10 membres dans le secteur fin),0.3203243853889804,0.13126753441141958,85
+S,sur,10,ALL,Assurance,0.27318406215858404,0.14759174404810957,85
+S,sur,11,HPQ,Ordinateurs,0.26578811598642604,0.20831374111701825,85
+S,sur,12,VLO,Pétrole et gaz,0.24991944536955973,0.15802243060857832,85
+S,sur,13,LYB,Chimie,0.2437725667805759,0.1700755297056408,85
+S,sur,14,TRV,Assurance,0.2363542942560574,0.17402591562220515,85
+S,sur,15,CMCSA,Télécommunications (grand secteur : moins de 10 membres dans le secteur fin),0.23450371145405444,0.7543467613494304,85
+S,sur,16,T,Télécommunications (grand secteur : moins de 10 membres dans le secteur fin),0.21822497238675642,1.0240343941278431,85
+S,sur,17,QCOM,Équipement électronique,0.21458877031955378,0.5057260358164043,85
+S,sur,18,T:TWX-201806,Télécommunications,0.213233010222127,0.2580793814044994,60
+S,sur,19,AMP,Services financiers,0.20795971492980764,0.10370851287193698,85
+S,sur,20,NOC,Équipement électronique,0.20696843091731398,0.20162127046063727,85
+S,sous,1,XOM,Pétrole et gaz,-0.9364886239981776,1.7934960957105193,85
+S,sous,2,MSFT,Logiciels,-0.7050278608461431,2.911866072205319,85
+S,sous,3,JNJ,Pharmacie,-0.6878634222318022,1.5987227349887116,85
+S,sous,4,KO,Biens de consommation non durables (grand secteur : moins de 10 membres dans le secteur fin),-0.6201929558668865,0.9657986055877501,85
+S,sous,5,CVX,Pétrole et gaz,-0.6138698369958021,1.0714697152936519,85
+S,sous,6,BRK-B,Assurance,-0.5773000019238926,1.5562773471027314,85
+S,sous,7,IBM,Ordinateurs,-0.42912519200201066,0.7895496732733638,85
+S,sous,8,V,Services aux entreprises,-0.42824777720491997,0.8852170423402491,85
+S,sous,9,PEP,Biens de consommation non durables (grand secteur : moins de 10 membres dans le secteur fin),-0.42773628314104284,0.7814832440872973,85
+S,sous,10,GOOGL,Logiciels,-0.4000555552279489,2.202554543479518,83
+S,sous,11,MA,Services aux entreprises,-0.36737864237354567,0.6589504565054081,85
+S,sous,12,WMT,Commerce de détail,-0.3596925404389079,0.6578260482881954,85
+S,sous,13,MRK,Pharmacie,-0.34054397852389107,0.8758401858284217,85
+S,sous,14,PG,Chimie (grand secteur : moins de 10 membres dans le secteur fin),-0.30422864032410024,1.1908230487080371,85
+S,sous,15,VZ,Télécommunications (grand secteur : moins de 10 membres dans le secteur fin),-0.2814853051237041,0.977669449657834,85
+S,sous,16,UNP,Transport,-0.2693341210554503,0.4796131428706006,85
+S,sous,17,INTC,Équipement électronique,-0.2634122713517517,0.8945035396585619,85
+S,sous,18,USB,Banques,-0.2405793309639542,0.40190773720272643,85
+S,sous,19,RTX,Industrie manufacturière (grand secteur : moins de 10 membres dans le secteur fin),-0.223305757975816,0.4872577673969135,85
+S,sous,20,JPM,Banques,-0.22137006043875138,1.4379951573544003,85
+regle_GNN,sur,1,AAPL,Ordinateurs,2.2615840362722732,3.9065794163998984,85
+regle_GNN,sur,2,DIS,Autres (grand secteur : moins de 10 membres dans le secteur fin),0.7272935160663726,0.8519183941297637,85
+regle_GNN,sur,3,HD,Commerce de détail,0.6666440201836034,0.8892591433784384,85
+regle_GNN,sur,4,BLK,Services financiers,0.42960533679901713,0.3225290245644582,85
+regle_GNN,sur,5,T,Télécommunications (grand secteur : moins de 10 membres dans le secteur fin),0.42259476899049575,1.0240343941278431,85
+regle_GNN,sur,6,PFE,Pharmacie,0.3160230930122208,1.0719962872731434,85
+regle_GNN,sur,7,GILD,Pharmacie,0.29032720345797186,0.4868834996456,85
+regle_GNN,sur,8,LOW,Commerce de détail,0.26893589864582956,0.35492157445469225,85
+regle_GNN,sur,9,MS,Services financiers,0.2517129823891253,0.35682014756183533,85
+regle_GNN,sur,10,BMY,Pharmacie,0.24472301425235593,0.4793882835224997,85
+regle_GNN,sur,11,META,Logiciels,0.21985276672595952,1.1915796365804765,79
+regle_GNN,sur,12,HPQ,Ordinateurs,0.2162511315327964,0.20831374111701825,85
+regle_GNN,sur,13,GLW,Industrie manufacturière (grand secteur : moins de 10 membres dans le secteur fin),0.18917031622288608,0.13126753441141958,85
+regle_GNN,sur,14,TXN,Équipement électronique,0.172105224214794,0.38249117781437547,85
+regle_GNN,sur,15,AMP,Services financiers,0.16917574179747263,0.10370851287193698,85
+regle_GNN,sur,16,INTU,Logiciels,0.1648148226619759,0.1832311613760876,85
+regle_GNN,sur,17,T:ESRX,Commerce de détail,0.16127295129114846,0.2130746739722569,66
+regle_GNN,sur,18,T:VIAB,Télécommunications,0.15765849718977312,0.09138111241888593,78
+regle_GNN,sur,19,K:TFCFA-201903,Télécommunications,0.15734152591200623,0.1685978772847313,57
+regle_GNN,sur,20,PAYX,Services aux entreprises,0.15612283820288558,0.09481949222875996,85
+regle_GNN,sous,1,MSFT,Logiciels,-0.880396881587745,2.911866072205319,85
+regle_GNN,sous,2,XOM,Pétrole et gaz,-0.7385714350123476,1.7934960957105193,85
+regle_GNN,sous,3,BRK-B,Assurance,-0.7146254378391294,1.5562773471027314,85
+regle_GNN,sous,4,CVX,Pétrole et gaz,-0.6303623514389232,1.0714697152936519,85
+regle_GNN,sous,5,IBM,Ordinateurs,-0.37319030295989225,0.7895496732733638,85
+regle_GNN,sous,6,JNJ,Pharmacie,-0.3378502545522901,1.5987227349887116,85
+regle_GNN,sous,7,WMT,Commerce de détail,-0.3212108352561639,0.6578260482881954,85
+regle_GNN,sous,8,JPM,Banques,-0.32030131261007144,1.4379951573544003,85
+regle_GNN,sous,9,AMZN,Commerce de détail,-0.24834003672561036,1.973580183524877,85
+regle_GNN,sous,10,PG,Chimie (grand secteur : moins de 10 membres dans le secteur fin),-0.24639820162966164,1.1908230487080371,85
+regle_GNN,sous,11,MRK,Pharmacie,-0.24493982304296338,0.8758401858284217,85
+regle_GNN,sous,12,KO,Biens de consommation non durables (grand secteur : moins de 10 membres dans le secteur fin),-0.24476266538310407,0.9657986055877501,85
+regle_GNN,sous,13,UNP,Transport,-0.2137279396309555,0.4796131428706006,85
+regle_GNN,sous,14,RTX,Industrie manufacturière (grand secteur : moins de 10 membres dans le secteur fin),-0.21363264360611395,0.4872577673969135,85
+regle_GNN,sous,15,BA,Industrie manufacturière (grand secteur : moins de 10 membres dans le secteur fin),-0.21181946615287853,0.6404454894483824,85
+regle_GNN,sous,16,HON,Industrie manufacturière (grand secteur : moins de 10 membres dans le secteur fin),-0.20027079112324292,0.4706748643111165,85
+regle_GNN,sous,17,ACN,Services aux entreprises,-0.18242720905784707,0.39553762188139885,85
+regle_GNN,sous,18,GE,Industrie manufacturière (grand secteur : moins de 10 membres dans le secteur fin),-0.18021283474898628,1.0826837711450503,85
+regle_GNN,sous,19,DUK,Services aux collectivités,-0.17557301274976078,0.2711903556989721,85
+regle_GNN,sous,20,NEE,Services aux collectivités,-0.17412363150691917,0.3175154792931133,85
+regle_L,sur,1,AAPL,Ordinateurs,2.8164280826995567,3.9065794163998984,85
+regle_L,sur,2,HD,Commerce de détail,0.9964383477304051,0.8892591433784384,85
+regle_L,sur,3,DIS,Autres (grand secteur : moins de 10 membres dans le secteur fin),0.5287823285138862,0.8519183941297637,85
+regle_L,sur,4,PFE,Pharmacie,0.47182138509743704,1.0719962872731434,85
+regle_L,sur,5,BLK,Services financiers,0.45033618273161113,0.3225290245644582,85
+regle_L,sur,6,LOW,Commerce de détail,0.3606267814826588,0.35492157445469225,85
+regle_L,sur,7,GLW,Industrie manufacturière (grand secteur : moins de 10 membres dans le secteur fin),0.26930905072050926,0.13126753441141958,85
+regle_L,sur,8,GILD,Pharmacie,0.2499546298490809,0.4868834996456,85
+regle_L,sur,9,LMT,Industrie manufacturière (grand secteur : moins de 10 membres dans le secteur fin),0.23232002796833595,0.37565924793506955,85
+regle_L,sur,10,CMCSA,Télécommunications (grand secteur : moins de 10 membres dans le secteur fin),0.22148040582954379,0.7543467613494304,85
+regle_L,sur,11,VLO,Pétrole et gaz,0.21738682071539536,0.15802243060857832,85
+regle_L,sur,12,T,Télécommunications (grand secteur : moins de 10 membres dans le secteur fin),0.21231564505657086,1.0240343941278431,85
+regle_L,sur,13,ALL,Assurance,0.21229484561607012,0.14759174404810957,85
+regle_L,sur,14,HPQ,Ordinateurs,0.20895072680192986,0.20831374111701825,85
+regle_L,sur,15,LYB,Chimie,0.20569070556335456,0.1700755297056408,85
+regle_L,sur,16,T:TWX-201806,Télécommunications,0.20525764685675152,0.2580793814044994,60
+regle_L,sur,17,TRV,Assurance,0.2042045657499057,0.17402591562220515,85
+regle_L,sur,18,MS,Services financiers,0.20308766648671014,0.35682014756183533,85
+regle_L,sur,19,QCOM,Équipement électronique,0.16938268653146418,0.5057260358164043,85
+regle_L,sur,20,AMP,Services financiers,0.16722777830707913,0.10370851287193698,85
+regle_L,sous,1,XOM,Pétrole et gaz,-0.8163831936248577,1.7934960957105193,85
+regle_L,sous,2,CVX,Pétrole et gaz,-0.571580546474891,1.0714697152936519,85
+regle_L,sous,3,JNJ,Pharmacie,-0.5337423962603289,1.5987227349887116,85
+regle_L,sous,4,KO,Biens de consommation non durables (grand secteur : moins de 10 membres dans le secteur fin),-0.5249862329457801,0.9657986055877501,85
+regle_L,sous,5,MSFT,Logiciels,-0.43854459702420673,2.911866072205319,85
+regle_L,sous,6,BRK-B,Assurance,-0.40498896279167995,1.5562773471027314,85
+regle_L,sous,7,IBM,Ordinateurs,-0.3855524064125062,0.7895496732733638,85
+regle_L,sous,8,GOOGL,Logiciels,-0.3676755081746741,2.202554543479518,83
+regle_L,sous,9,PEP,Biens de consommation non durables (grand secteur : moins de 10 membres dans le secteur fin),-0.34407358429577534,0.7814832440872973,85
+regle_L,sous,10,WMT,Commerce de détail,-0.32531123751448365,0.6578260482881954,85
+regle_L,sous,11,PG,Chimie (grand secteur : moins de 10 membres dans le secteur fin),-0.2749778328884393,1.1908230487080371,85
+regle_L,sous,12,MA,Services aux entreprises,-0.2705517838728012,0.6589504565054081,85
+regle_L,sous,13,V,Services aux entreprises,-0.2676835877926671,0.8852170423402491,85
+regle_L,sous,14,INTC,Équipement électronique,-0.26034056651816767,0.8945035396585619,85
+regle_L,sous,15,MRK,Pharmacie,-0.25093878955842247,0.8758401858284217,85
+regle_L,sous,16,UNP,Transport,-0.2191402025108573,0.4796131428706006,85
+regle_L,sous,17,RTX,Industrie manufacturière (grand secteur : moins de 10 membres dans le secteur fin),-0.20493023484397915,0.4872577673969135,85
+regle_L,sous,18,USB,Banques,-0.20159770684958114,0.40190773720272643,85
+regle_L,sous,19,CSCO,Ordinateurs,-0.19230135508699464,0.8242989056270928,85
+regle_L,sous,20,VZ,Télécommunications (grand secteur : moins de 10 membres dans le secteur fin),-0.19068740899134967,0.977669449657834,85
+regle_S,sur,1,AAPL,Ordinateurs,3.130567225642585,3.9065794163998984,85
+regle_S,sur,2,HD,Commerce de détail,0.9952935514753587,0.8892591433784384,85
+regle_S,sur,3,DIS,Autres (grand secteur : moins de 10 membres dans le secteur fin),0.5511538396359134,0.8519183941297637,85
+regle_S,sur,4,PFE,Pharmacie,0.44518644602281887,1.0719962872731434,85
+regle_S,sur,5,BLK,Services financiers,0.3992924675034002,0.3225290245644582,85
+regle_S,sur,6,LOW,Commerce de détail,0.352921809205066,0.35492157445469225,85
+regle_S,sur,7,GILD,Pharmacie,0.28196302523062144,0.4868834996456,85
+regle_S,sur,8,GLW,Industrie manufacturière (grand secteur : moins de 10 membres dans le secteur fin),0.2592118316531557,0.13126753441141958,85
+regle_S,sur,9,LMT,Industrie manufacturière (grand secteur : moins de 10 membres dans le secteur fin),0.24696372408480544,0.37565924793506955,85
+regle_S,sur,10,HPQ,Ordinateurs,0.2415856460707221,0.20831374111701825,85
+regle_S,sur,11,ALL,Assurance,0.22272619761292167,0.14759174404810957,85
+regle_S,sur,12,LYB,Chimie,0.22019941616078345,0.1700755297056408,85
+regle_S,sur,13,VLO,Pétrole et gaz,0.21187805941143126,0.15802243060857832,85
+regle_S,sur,14,CMCSA,Télécommunications (grand secteur : moins de 10 membres dans le secteur fin),0.19772486049982732,0.7543467613494304,85
+regle_S,sur,15,TRV,Assurance,0.19455999852723516,0.17402591562220515,85
+regle_S,sur,16,MS,Services financiers,0.18481814997250007,0.35682014756183533,85
+regle_S,sur,17,T:TWX-201806,Télécommunications,0.18383853707073886,0.2580793814044994,60
+regle_S,sur,18,QCOM,Équipement électronique,0.18352217777018068,0.5057260358164043,85
+regle_S,sur,19,AMP,Services financiers,0.1736534602086622,0.10370851287193698,85
+regle_S,sur,20,AMZN,Commerce de détail,0.1645321347453243,1.973580183524877,85
+regle_S,sous,1,XOM,Pétrole et gaz,-0.8063783014608581,1.7934960957105193,85
+regle_S,sous,2,JNJ,Pharmacie,-0.5725234526039443,1.5987227349887116,85
+regle_S,sous,3,CVX,Pétrole et gaz,-0.5623278389288942,1.0714697152936519,85
+regle_S,sous,4,KO,Biens de consommation non durables (grand secteur : moins de 10 membres dans le secteur fin),-0.5307922663712333,0.9657986055877501,85
+regle_S,sous,5,BRK-B,Assurance,-0.4676442264632948,1.5562773471027314,85
+regle_S,sous,6,MSFT,Logiciels,-0.45492781344967065,2.911866072205319,85
+regle_S,sous,7,IBM,Ordinateurs,-0.377027044996681,0.7895496732733638,85
+regle_S,sous,8,PEP,Biens de consommation non durables (grand secteur : moins de 10 membres dans le secteur fin),-0.35706382538606213,0.7814832440872973,85
+regle_S,sous,9,V,Services aux entreprises,-0.3464631977496418,0.8852170423402491,85
+regle_S,sous,10,PG,Chimie (grand secteur : moins de 10 membres dans le secteur fin),-0.30514741164800957,1.1908230487080371,85
+regle_S,sous,11,WMT,Commerce de détail,-0.3034157544819454,0.6578260482881954,85
+regle_S,sous,12,MA,Services aux entreprises,-0.3023536421402946,0.6589504565054081,85
+regle_S,sous,13,MRK,Pharmacie,-0.27376580527060634,0.8758401858284217,85
+regle_S,sous,14,GOOGL,Logiciels,-0.24723001402165798,2.202554543479518,83
+regle_S,sous,15,VZ,Télécommunications (grand secteur : moins de 10 membres dans le secteur fin),-0.24021265558299468,0.977669449657834,85
+regle_S,sous,16,INTC,Équipement électronique,-0.22743470214413364,0.8945035396585619,85
+regle_S,sous,17,UNP,Transport,-0.22646468619888133,0.4796131428706006,85
+regle_S,sous,18,USB,Banques,-0.20427034614625786,0.40190773720272643,85
+regle_S,sous,19,RTX,Industrie manufacturière (grand secteur : moins de 10 membres dans le secteur fin),-0.19732146062331818,0.4872577673969135,85
+regle_S,sous,20,COST,Commerce de détail,-0.18053629006569163,0.39198192979682217,85
+B_GNN,sur,1,AAPL,Ordinateurs,2.3652907042171103,3.9065794163998984,85
+B_GNN,sur,2,DIS,Autres (grand secteur : moins de 10 membres dans le secteur fin),0.7582795170388011,0.8519183941297637,85
+B_GNN,sur,3,HD,Commerce de détail,0.6850342875690377,0.8892591433784384,85
+B_GNN,sur,4,BLK,Services financiers,0.4548870709169414,0.3225290245644582,85
+B_GNN,sur,5,T,Télécommunications (grand secteur : moins de 10 membres dans le secteur fin),0.4397149957508199,1.0240343941278431,85
+B_GNN,sur,6,PFE,Pharmacie,0.3378432477313558,1.0719962872731434,85
+B_GNN,sur,7,GILD,Pharmacie,0.30642526784854357,0.4868834996456,85
+B_GNN,sur,8,LOW,Commerce de détail,0.2779905414272183,0.35492157445469225,85
+B_GNN,sur,9,MS,Services financiers,0.2646067224827237,0.35682014756183533,85
+B_GNN,sur,10,BMY,Pharmacie,0.2561993040464738,0.4793882835224997,85
+B_GNN,sur,11,HPQ,Ordinateurs,0.23014970497103548,0.20831374111701825,85
+B_GNN,sur,12,META,Logiciels,0.22027543108174555,1.1915796365804765,79
+B_GNN,sur,13,GLW,Industrie manufacturière (grand secteur : moins de 10 membres dans le secteur fin),0.19852880600757186,0.13126753441141958,85
+B_GNN,sur,14,AMP,Services financiers,0.18060221113756858,0.10370851287193698,85
+B_GNN,sur,15,TXN,Équipement électronique,0.1792525992933731,0.38249117781437547,85
+B_GNN,sur,16,INTU,Logiciels,0.17280760753068358,0.1832311613760876,85
+B_GNN,sur,17,T:ESRX,Commerce de détail,0.16906358830730936,0.2130746739722569,66
+B_GNN,sur,18,T:VIAB,Télécommunications,0.16804961839875038,0.09138111241888593,78
+B_GNN,sur,19,T:TWX-201806,Télécommunications,0.1675288484429106,0.2580793814044994,60
+B_GNN,sur,20,K:TFCFA-201903,Télécommunications,0.16480415709876137,0.1685978772847313,57
+B_GNN,sous,1,MSFT,Logiciels,-0.9110117772302272,2.911866072205319,85
+B_GNN,sous,2,XOM,Pétrole et gaz,-0.7676619929087225,1.7934960957105193,85
+B_GNN,sous,3,BRK-B,Assurance,-0.740764001217371,1.5562773471027314,85
+B_GNN,sous,4,CVX,Pétrole et gaz,-0.6505733155187263,1.0714697152936519,85
+B_GNN,sous,5,IBM,Ordinateurs,-0.38825335544292433,0.7895496732733638,85
+B_GNN,sous,6,JNJ,Pharmacie,-0.3566288844914544,1.5987227349887116,85
+B_GNN,sous,7,JPM,Banques,-0.3345668231043002,1.4379951573544003,85
+B_GNN,sous,8,WMT,Commerce de détail,-0.3330565797403414,0.6578260482881954,85
+B_GNN,sous,9,AMZN,Commerce de détail,-0.2619553310638615,1.973580183524877,85
+B_GNN,sous,10,MRK,Pharmacie,-0.2581143780381318,0.8758401858284217,85
+B_GNN,sous,11,PG,Chimie (grand secteur : moins de 10 membres dans le secteur fin),-0.2539653069806281,1.1908230487080371,85
+B_GNN,sous,12,KO,Biens de consommation non durables (grand secteur : moins de 10 membres dans le secteur fin),-0.2525969773873353,0.9657986055877501,85
+B_GNN,sous,13,RTX,Industrie manufacturière (grand secteur : moins de 10 membres dans le secteur fin),-0.22157547879094527,0.4872577673969135,85
+B_GNN,sous,14,UNP,Transport,-0.22138502657416517,0.4796131428706006,85
+B_GNN,sous,15,BA,Industrie manufacturière (grand secteur : moins de 10 membres dans le secteur fin),-0.2212018561542186,0.6404454894483824,85
+B_GNN,sous,16,HON,Industrie manufacturière (grand secteur : moins de 10 membres dans le secteur fin),-0.20781944282438394,0.4706748643111165,85
+B_GNN,sous,17,GE,Industrie manufacturière (grand secteur : moins de 10 membres dans le secteur fin),-0.19380615036887722,1.0826837711450503,85
+B_GNN,sous,18,ACN,Services aux entreprises,-0.18830911141617257,0.39553762188139885,85
+B_GNN,sous,19,USB,Banques,-0.18137066184187697,0.40190773720272643,85
+B_GNN,sous,20,CSCO,Ordinateurs,-0.1803505325424536,0.8242989056270928,85
+libre_long_GNN,sur,1,AAPL,Ordinateurs,1.763746611274399,3.9065794163998984,85
+libre_long_GNN,sur,2,HD,Commerce de détail,1.505239961556252,0.8892591433784384,85
+libre_long_GNN,sur,3,T,Télécommunications (grand secteur : moins de 10 membres dans le secteur fin),1.3197959998289457,1.0240343941278431,85
+libre_long_GNN,sur,4,DIS,Autres (grand secteur : moins de 10 membres dans le secteur fin),1.0376138535427504,0.8519183941297637,85
+libre_long_GNN,sur,5,BLK,Services financiers,0.8059691802066508,0.3225290245644582,85
+libre_long_GNN,sur,6,T:VIAB,Télécommunications,0.7191773039402175,0.09138111241888593,78
+libre_long_GNN,sur,7,GILD,Pharmacie,0.7021302107683391,0.4868834996456,85
+libre_long_GNN,sur,8,AMP,Services financiers,0.6827217477770607,0.10370851287193698,85
+libre_long_GNN,sur,9,T:LLL,Équipement électronique,0.5952055867330761,0.052488125780308016,72
+libre_long_GNN,sur,10,HPQ,Ordinateurs,0.5826932901016064,0.20831374111701825,85
+libre_long_GNN,sur,11,HIG,Assurance,0.5268821712052031,0.08929865572536148,85
+libre_long_GNN,sur,12,GLW,Industrie manufacturière (grand secteur : moins de 10 membres dans le secteur fin),0.4927044677132308,0.13126753441141958,85
+libre_long_GNN,sur,13,BMY,Pharmacie,0.4455821984619824,0.4793882835224997,85
+libre_long_GNN,sur,14,MS,Services financiers,0.42097813095371234,0.35682014756183533,85
+libre_long_GNN,sur,15,LYB,Chimie,0.36431964472989703,0.1700755297056408,85
+libre_long_GNN,sur,16,NTAP,Ordinateurs,0.31995605335426197,0.04772049723397129,85
+libre_long_GNN,sur,17,STX,Ordinateurs,0.3023527446275486,0.07321468561607511,85
+libre_long_GNN,sur,18,HRB,Services aux particuliers,0.2897564939861342,0.033650522130841076,82
+libre_long_GNN,sur,19,EBAY,Services aux entreprises,0.2892837917843742,0.23471933417891222,85
+libre_long_GNN,sur,20,PAYX,Services aux entreprises,0.28840786356070147,0.09481949222875996,85
+libre_long_GNN,sous,1,MSFT,Logiciels,-1.7960046169404356,2.911866072205319,85
+libre_long_GNN,sous,2,GOOGL,Logiciels,-1.3074245529007085,2.202554543479518,83
+libre_long_GNN,sous,3,AMZN,Commerce de détail,-1.2554654418088504,1.973580183524877,85
+libre_long_GNN,sous,4,XOM,Pétrole et gaz,-1.145253839589214,1.7934960957105193,85
+libre_long_GNN,sous,5,BRK-B,Assurance,-1.087685298123953,1.5562773471027314,85
+libre_long_GNN,sous,6,JNJ,Pharmacie,-1.0060982885762226,1.5987227349887116,85
+libre_long_GNN,sous,7,JPM,Banques,-0.6794245102086118,1.4379951573544003,85
+libre_long_GNN,sous,8,CVX,Pétrole et gaz,-0.6198017740880607,1.0714697152936519,85
+libre_long_GNN,sous,9,VZ,Télécommunications (grand secteur : moins de 10 membres dans le secteur fin),-0.6190448481250966,0.977669449657834,85
+libre_long_GNN,sous,10,MRK,Pharmacie,-0.5945527739598251,0.8758401858284217,85
+libre_long_GNN,sous,11,IBM,Ordinateurs,-0.5704118081210805,0.7895496732733638,85
+libre_long_GNN,sous,12,GE,Industrie manufacturière (grand secteur : moins de 10 membres dans le secteur fin),-0.5334560542994217,1.0826837711450503,85
+libre_long_GNN,sous,13,WFC,Banques,-0.5261801663013466,1.2790659031985874,85
+libre_long_GNN,sous,14,C,Banques,-0.4822000881348325,0.7683849532891992,85
+libre_long_GNN,sous,15,WMT,Commerce de détail,-0.4559337165786559,0.6578260482881954,85
+libre_long_GNN,sous,16,CSCO,Ordinateurs,-0.4545604461567296,0.8242989056270928,85
+libre_long_GNN,sous,17,V,Services aux entreprises,-0.45260573293293693,0.8852170423402491,85
+libre_long_GNN,sous,18,INTC,Équipement électronique,-0.43490996821847433,0.8945035396585619,85
+libre_long_GNN,sous,19,BA,Industrie manufacturière (grand secteur : moins de 10 membres dans le secteur fin),-0.4199553305318697,0.6404454894483824,85
+libre_long_GNN,sous,20,KO,Biens de consommation non durables (grand secteur : moins de 10 membres dans le secteur fin),-0.39721302233437716,0.9657986055877501,85

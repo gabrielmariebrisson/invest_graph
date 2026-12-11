@@ -1,0 +1,25 @@
+     variante                          mesure  excedent_an      ir      ic
+     sans_gnn         graine 0 (standardisée)       0.0131  0.4671  0.0158
+     sans_gnn         graine 1 (standardisée)       0.0183  0.7420  0.0082
+     sans_gnn         graine 2 (standardisée)       0.0097  0.4534  0.0085
+     sans_gnn            COMBINÉE (3 graines)       0.0132  0.5655  0.0117
+     sans_gnn    HASARD (20 mélanges) moyenne      -0.0053 -0.3309  0.0010
+     sans_gnn HASARD (20 mélanges) écart-type       0.0078  0.4549  0.0052
+ sans_gnn_d32         graine 0 (standardisée)       0.0179  0.7882  0.0164
+ sans_gnn_d32         graine 1 (standardisée)       0.0147  0.6211  0.0038
+ sans_gnn_d32         graine 2 (standardisée)       0.0110  0.5855  0.0147
+ sans_gnn_d32            COMBINÉE (3 graines)       0.0161  0.7750  0.0115
+ sans_gnn_d32    HASARD (20 mélanges) moyenne      -0.0056 -0.3331 -0.0014
+ sans_gnn_d32 HASARD (20 mélanges) écart-type       0.0071  0.4105  0.0053
+sans_gnn_f120         graine 0 (standardisée)       0.0134  0.5028  0.0176
+sans_gnn_f120         graine 1 (standardisée)       0.0208  0.9972  0.0065
+sans_gnn_f120         graine 2 (standardisée)       0.0105  0.5610  0.0056
+sans_gnn_f120            COMBINÉE (3 graines)       0.0134  0.6768  0.0103
+sans_gnn_f120    HASARD (20 mélanges) moyenne      -0.0034 -0.2290 -0.0002
+sans_gnn_f120 HASARD (20 mélanges) écart-type       0.0044  0.2859  0.0039
+  complet_d32         graine 0 (standardisée)       0.0113  0.5750  0.0109
+  complet_d32         graine 1 (standardisée)       0.0123  0.5605  0.0067
+  complet_d32         graine 2 (standardisée)       0.0053  0.2807  0.0068
+  complet_d32            COMBINÉE (3 graines)       0.0091  0.4685  0.0092
+  complet_d32    HASARD (20 mélanges) moyenne      -0.0048 -0.2994 -0.0011
+  complet_d32 HASARD (20 mélanges) écart-type       0.0053  0.3216  0.0052

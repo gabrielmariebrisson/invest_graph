@@ -1,0 +1,4 @@
+methode,blocs_gagnes,blocs,seuil,ecart_moyen_regle,ic80_bas,retenu,retenu_6_sur_8
+ppo_median,4,8,5,-0.0019073878747417616,-0.0189723785846342,False,False
+ensemble,3,8,5,-6.710462923208843e-05,-0.018669133749376444,False,False
+cusum,0,8,5,-0.040035419136722566,-0.08007083827344513,False,False

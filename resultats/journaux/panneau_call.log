@@ -1,0 +1,25 @@
+== panneau
+   symboles fusionnés (même titre) : {'AET-201811': 'AET', 'ANDV-201809': 'ANDV', 'COL-201811': 'COL', 'ESRX-201812': 'ESRX', 'EVHC-201810': 'EVHC', 'GGP-201808': 'GGP', 'PX-201810': 'PX', 'SCG-201812': 'SCG', 'XL-201809': 'XL'}
+  comptes : 0 / 759
+  comptes : 100 / 759
+  comptes : 200 / 759
+  comptes : 300 / 759
+  comptes : 400 / 759
+  comptes : 500 / 759
+  comptes : 600 / 759
+  comptes : 700 / 759
+   absences 2010–2022 (membres-mois) : {'aucune_serie_de_cours': 4825, 'cours_pas_encore_valide': 296, 'classe_fusionnee:GOOGL': 102, 'capitalisation_impossible': 96, 'classe_fusionnee:T:WBD': 92, 'classe_fusionnee:NWSA': 88, 'classe_fusionnee:UAA': 74, 'classe_fusionnee:FOXA': 44, 'pas_de_cik': 13, 'cours_manquant_a_la_decision': 10, 'classe_fusionnee:CMCSA': 3, 'classe_fusionnee:GOOG': 3}
+   contrôle : 0 CIK en double (doit être 0) ; 544 classe-mois fusionnées
+   contrôle flottant : 0 entreprises-mois avec poids / capitalisation < 0,3 (doit être 0)
+   gérants passifs déduits des 13F par trimestre : médiane 118, 626 distincts au total
+   zones métropolitaines du siège : 128 ; entreprises-mois rattachées : 79.4 %
+   dirigeants communs : 104383 entreprises-mois reliées ; 10 « personnes » liées à plus de 5 membres écartées
+   places de voisins : 28 (liens nommés : k = 30 ; max utilisé par type : [5, 5, 5, 5, 18, 8, 5, 5, 28, 5])
+   colonnes retirées : {'carburant_couts': 'vide à 100 %', 'part_ventes_etat': 'vide à 98 %', 'couverture_matieres_ca': 'vide à 93 %', 'osap_Mom6m': 'redondante avec mom_6_1 (0.96)', 'osap_Mom12m': 'redondante avec mom_12_1 (0.96)', 'osap_RealizedVol': 'redondante avec vol_1m (0.97)', 'osap_IdioVolAHT': 'redondante avec idio_12m (0.97)', 'osap_MaxRet': 'redondante avec max_1m (0.96)', 'osap_High52': 'redondante avec haut_52s (0.96)', 'fcf_ev_avant_sbc': 'redondante avec fcf_ev (0.99)', 'osap_VolMkt': 'redondante avec osap_zerotrade6M (-0.95)', 'osap_zerotrade12M': 'redondante avec osap_zerotrade6M (0.97)', 'osap_Leverage': 'redondante avec osap_AM (0.96)', 'osap_PriceDelaySlope': 'redondante avec osap_PriceDelayTstat (1.00)', 'osap_HerfAsset': 'redondante avec osap_Herf (0.95)', 'valeur_brevets_capitalisation': 'redondante avec brevets_12m (0.98)', 'acheteurs_inities_6m': 'redondante avec achats_inities_6m (0.98)'}
+   nœuds banque : 26 ; entreprises-mois reliées : 56498 ; mois avec Y-9C connu : 242
+   panneau : 334 mois, 892 entités, 272 attributs
+   tiingo : {'valide': 137, 'rejete': 37, 'rejete_autre_societe': 18, 'rejete_homonyme': 3}
+   source_cap : {'actions': 95434, 'flottant': 723, 'aucune': 42554, 'splits_corriges': 120, 'saut_confirme': 135, 'corrige_historique': 7, 'classe_crsp': 83157, 'classe_part_crsp': 3555, 'classe_crsp_prolonge': 62, 'crsp_trimestres_rejetes': 140, 'classes_fusionnees_mois': 544, 'classes_sec': 2817, 'cik_en_double': 0, 'flottant_corrige_ou_inconnu': 8419, 'alerte_poids_sur_cap_inf_0_3': 0}
+   couverture_aretes : {'clients': 0.045071369088491825, 'fournisseurs': 0.028007071164550673, 'contrats': 0.03512206524756381, 'actionnaires': 0.9680409660028928, 'amont_vtnic': 0.7940377226174997, 'aval_vtnic': 0.7789165339605827, 'dirigeants_communs': 0.7625096790217248, 'tnic': 0.8168948237322308, 'technologie': 0.41962394261253233, 'ville': 0.964541908337838, 'metro': 0.7943737490320978, 'secteur': 0.9985244057445907}
+   secteur_repli_sic_actuel : 37600
+   terminé en 443 s

@@ -1,0 +1,20 @@
+sans_gnn           graine 0 : excédent +1.63 %/an, IR +0.41, IC +0.0158 (205 s)
+sans_gnn           graine 1 : excédent +2.67 %/an, IR +0.73, IC +0.0082 (203 s)
+sans_gnn           graine 2 : excédent +1.31 %/an, IR +0.41, IC +0.0085 (204 s)
+sans_gnn_d32       graine 0 : excédent +1.95 %/an, IR +0.75, IC +0.0164 (89 s)
+sans_gnn_d32       graine 1 : excédent +1.80 %/an, IR +0.65, IC +0.0038 (95 s)
+sans_gnn_d32       graine 2 : excédent +1.11 %/an, IR +0.45, IC +0.0147 (97 s)
+sans_gnn_f120      graine 0 : excédent +1.79 %/an, IR +0.46, IC +0.0176 (252 s)
+sans_gnn_f120      graine 1 : excédent +3.07 %/an, IR +1.02, IC +0.0065 (276 s)
+sans_gnn_f120      graine 2 : excédent +1.63 %/an, IR +0.60, IC +0.0056 (284 s)
+complet_d32        graine 0 : excédent +1.00 %/an, IR +0.49, IC +0.0109 (687 s)
+complet_d32        graine 1 : excédent +1.23 %/an, IR +0.54, IC +0.0067 (626 s)
+complet_d32        graine 2 : excédent +0.70 %/an, IR +0.27, IC +0.0068 (657 s)
+
+               excedent_an  excedent_sd      ir   ir_sd      ic  graines
+variante                                                                
+sans_gnn            0.0187       0.0071  0.5190  0.1867  0.0108        3
+sans_gnn_d32        0.0162       0.0045  0.6166  0.1539  0.0116        3
+sans_gnn_f120       0.0216       0.0079  0.6947  0.2936  0.0099        3
+complet_d32         0.0098       0.0027  0.4328  0.1440  0.0081        3
+FIN 0

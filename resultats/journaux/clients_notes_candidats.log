@@ -1,0 +1,80 @@
+  2009q1 : 0 candidats
+  2009q2 : 0 candidats
+  2009q3 : 0 candidats
+  2009q4 : 9 candidats
+  2010q1 : 48 candidats
+  2010q2 : 6 candidats
+  2010q3 : 9 candidats
+  2010q4 : 9 candidats
+  2011q1 : 75 candidats
+  2011q2 : 13 candidats
+  2011q3 : 14 candidats
+  2011q4 : 14 candidats
+  2012q1 : 115 candidats
+  2012q2 : 11 candidats
+  2012q3 : 15 candidats
+  2012q4 : 16 candidats
+  2013q1 : 116 candidats
+  2013q2 : 19 candidats
+  2013q3 : 14 candidats
+  2013q4 : 27 candidats
+  2014q1 : 139 candidats
+  2014q2 : 18 candidats
+  2014q3 : 14 candidats
+  2014q4 : 20 candidats
+  2015q1 : 170 candidats
+  2015q2 : 17 candidats
+  2015q3 : 22 candidats
+  2015q4 : 15 candidats
+  2016q1 : 169 candidats
+  2016q2 : 22 candidats
+  2016q3 : 23 candidats
+  2016q4 : 20 candidats
+  2017q1 : 172 candidats
+  2017q2 : 14 candidats
+  2017q3 : 9 candidats
+  2017q4 : 18 candidats
+  2018q1 : 143 candidats
+  2018q2 : 14 candidats
+  2018q3 : 16 candidats
+  2018q4 : 22 candidats
+  2019q1 : 136 candidats
+  2019q2 : 16 candidats
+  2019q3 : 18 candidats
+  2019q4 : 22 candidats
+  2020q1 : 129 candidats
+  2020q2 : 6 candidats
+  2020q3 : 18 candidats
+  2020q4 : 18 candidats
+  2021q1 : 136 candidats
+  2021q2 : 7 candidats
+  2021q3 : 11 candidats
+  2021q4 : 10 candidats
+  2022q1 : 123 candidats
+  2022q2 : 7 candidats
+  2022q3 : 11 candidats
+  2022q4 : 13 candidats
+  2023q1 : 107 candidats
+  2023q2 : 7 candidats
+  2023q3 : 13 candidats
+  2023q4 : 10 candidats
+  2024q1 : 119 candidats
+  2024q2 : 7 candidats
+Traceback (most recent call last):
+  File "/Users/gabrielmariebrisson/Documents/invest_graphe/scripts/fino1_clients_texte.py", line 364, in <module>
+    candidats_notes()
+  File "/Users/gabrielmariebrisson/Documents/invest_graphe/scripts/fino1_clients_texte.py", line 195, in candidats_notes
+    for row in lecteur:
+  File "/opt/anaconda3/lib/python3.12/zipfile/__init__.py", line 1027, in read1
+    data = self._read1(n)
+           ^^^^^^^^^^^^^^
+  File "/opt/anaconda3/lib/python3.12/zipfile/__init__.py", line 1049, in _read1
+    data += self._read2(n - len(data))
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/anaconda3/lib/python3.12/zipfile/__init__.py", line 1081, in _read2
+    data = self._fileobj.read(n)
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/anaconda3/lib/python3.12/zipfile/__init__.py", line 800, in read
+    data = self._file.read(n)
+           ^^^^^^^^^^^^^^^^^^
+OSError: [Errno 6] Device not configured

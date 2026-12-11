@@ -1,0 +1,97 @@
+  1993/test.jsonl : 17
+  1993/train.jsonl : 117
+  1993/validate.jsonl : 125
+  1994/test.jsonl : 142
+  1994/train.jsonl : 330
+  1994/validate.jsonl : 354
+  1995/test.jsonl : 378
+  1995/train.jsonl : 605
+  1995/validate.jsonl : 631
+  1996/test.jsonl : 665
+  1996/train.jsonl : 969
+  1996/validate.jsonl : 1007
+  1997/test.jsonl : 1053
+  1997/train.jsonl : 1373
+  1997/validate.jsonl : 1412
+  1998/test.jsonl : 1456
+  1998/train.jsonl : 1794
+  1998/validate.jsonl : 1830
+  1999/test.jsonl : 1876
+  1999/train.jsonl : 2220
+  1999/validate.jsonl : 2271
+  2000/test.jsonl : 2313
+  2000/train.jsonl : 2674
+  2000/validate.jsonl : 2730
+  2001/test.jsonl : 2769
+  2001/train.jsonl : 3166
+  2001/validate.jsonl : 3209
+  2002/test.jsonl : 3252
+  2002/train.jsonl : 3653
+  2002/validate.jsonl : 3696
+  2003/test.jsonl : 3734
+  2003/train.jsonl : 4158
+  2003/validate.jsonl : 4202
+  2004/test.jsonl : 4245
+  2004/train.jsonl : 4664
+  2004/validate.jsonl : 4716
+  2005/test.jsonl : 4766
+  2005/train.jsonl : 5164
+  2005/validate.jsonl : 5216
+  2006/test.jsonl : 5268
+  2006/train.jsonl : 5660
+  2006/validate.jsonl : 5699
+  2007/test.jsonl : 5743
+  2007/train.jsonl : 6131
+  2007/validate.jsonl : 6188
+  2008/test.jsonl : 6232
+  2008/train.jsonl : 6600
+  2008/validate.jsonl : 6657
+  2009/test.jsonl : 6701
+  2009/train.jsonl : 7065
+  2009/validate.jsonl : 7112
+  2010/test.jsonl : 7153
+  2010/train.jsonl : 7542
+  2010/validate.jsonl : 7581
+  2011/test.jsonl : 7628
+  2011/train.jsonl : 7991
+  2011/validate.jsonl : 8031
+  2012/test.jsonl : 8076
+  2012/train.jsonl : 8433
+  2012/validate.jsonl : 8481
+  2013/test.jsonl : 8534
+  2013/train.jsonl : 8882
+  2013/validate.jsonl : 8916
+  2014/test.jsonl : 8959
+  2014/train.jsonl : 9300
+  2014/validate.jsonl : 9342
+  2015/test.jsonl : 9383
+  2015/train.jsonl : 9716
+  2015/validate.jsonl : 9761
+  2016/test.jsonl : 9802
+  2016/train.jsonl : 10123
+  2016/validate.jsonl : 10170
+  2017/test.jsonl : 10213
+  2017/train.jsonl : 10535
+  2017/validate.jsonl : 10569
+  2018/test.jsonl : 10616
+  2018/train.jsonl : 10927
+  2018/validate.jsonl : 10961
+  2019/test.jsonl : 10991
+  2019/train.jsonl : 11310
+  2019/validate.jsonl : 11352
+  2020/test.jsonl : 11391
+  2020/train.jsonl : 11664
+  2020/validate.jsonl : 11709
+10-K récents : 5302 à lire
+  500 / 5302, 468 trouvés
+  1000 / 5302, 920 trouvés
+  1500 / 5302, 1373 trouvés
+  2000 / 5302, 1800 trouvés
+  2500 / 5302, 2242 trouvés
+  3000 / 5302, 2686 trouvés
+  3500 / 5302, 3145 trouvés
+  4000 / 5302, 3585 trouvés
+  4500 / 5302, 4013 trouvés
+  5000 / 5302, 4476 trouvés
+recouvrement : 1033 sociétés-années, accord à 5 % près : 95 %
+total : 15427 sociétés-années, 872 sociétés ; années 1993 → 2026

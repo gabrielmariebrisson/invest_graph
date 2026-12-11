@@ -1,0 +1,7 @@
+m_l50_liens_p2     graine 0 : excédent +3.38 %/an, IR +1.18, IC +0.0111 (116 s)
+m_l50_liens_p2     graine 1 : excédent +4.12 %/an, IR +1.15, IC +0.0107 (116 s)
+m_l50_liens_p2     graine 2 : excédent +3.15 %/an, IR +1.15, IC +0.0139 (91 s)
+
+                excedent_an  excedent_sd      ir   ir_sd      ic  graines
+variante                                                                 
+m_l50_liens_p2       0.0355       0.0051  1.1619  0.0185  0.0119        3

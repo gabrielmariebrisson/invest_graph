@@ -1,0 +1,72 @@
+[
+ {
+  "controle": "verrou du test (aucun rendement de décision ≥ 2022-12)",
+  "ok": true,
+  "detail": "0 valeurs"
+ },
+ {
+  "controle": "DuPont 2014 : CA d'E. I. du Pont",
+  "ok": true,
+  "detail": "35.6 Md$"
+ },
+ {
+  "controle": "Baker Hughes 2014 : CA présent",
+  "ok": true,
+  "detail": "BKR 22.9 Md$"
+ },
+ {
+  "controle": "General Mills : CA 12 mois sans saut > ×2",
+  "ok": true,
+  "detail": "0 sauts"
+ },
+ {
+  "controle": "sauts de CA > ×2 dans le panneau ≤ 50 (100 avant correction)",
+  "ok": true,
+  "detail": "35"
+ },
+ {
+  "controle": "WestRock 2017 : membre avec capitalisation",
+  "ok": true,
+  "detail": "14.2 Md$"
+ },
+ {
+  "controle": "21st Century Fox membre 2013-2018",
+  "ok": true,
+  "detail": "55 mois"
+ },
+ {
+  "controle": "Regeneron : effectifs 2012",
+  "ok": true,
+  "detail": "[1950]"
+ },
+ {
+  "controle": "liens clients / fournisseurs du texte (D1) ≥ 1 000",
+  "ok": true,
+  "detail": "1038"
+ },
+ {
+  "controle": "contrats relus (Fino1 v3, partie confirmée)",
+  "ok": true,
+  "detail": "190"
+ },
+ {
+  "controle": "Lazy Prices présent",
+  "ok": true,
+  "detail": "['similarite_10k', 'similarite_10k_risques']"
+ },
+ {
+  "controle": "panneau : ≥ 330 mois, ≥ 900 entités",
+  "ok": true,
+  "detail": "334 × 937"
+ },
+ {
+  "controle": "entrées du modèle toutes finies (X, poids, nœuds annexes)",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "controle": "banc d'essai 1 époque : notes finies sur le panneau courant",
+  "ok": true,
+  "detail": "56066 notes finies"
+ }
+]

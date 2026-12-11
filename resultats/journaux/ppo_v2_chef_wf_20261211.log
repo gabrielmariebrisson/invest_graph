@@ -1,0 +1,20 @@
+2013 : 0 mois d'apprentissage passés (< 24), bloc sauté
+2014 : 4 mois d'apprentissage passés (< 24), bloc sauté
+2015 : 16 mois d'apprentissage passés (< 24), bloc sauté
+2016 : règle 1.98, cusum 1.87, scoreur 2.05 | PPO médian 1.96, ensemble 1.95
+2017 : règle 2.41, cusum 2.02, scoreur 2.41 | PPO médian 2.49, ensemble 2.50
+2018 : règle 1.58, cusum 1.01, scoreur 1.40 | PPO médian 1.66, ensemble 1.66
+2019 : règle 0.94, cusum 0.94, scoreur 0.90 | PPO médian 0.91, ensemble 0.91
+2020 : règle 1.42, cusum 1.67, scoreur 0.22 | PPO médian 1.38, ensemble 1.38
+methode  cusum  ensemble  indice  scoreur  volatilite  ppo_median
+bloc                                                             
+2016      1.87      1.95    2.58     2.05        1.98        1.96
+2017      2.02      2.50   -1.24     2.41        2.41        2.49
+2018      1.01      1.66   -0.12     1.40        1.58        1.66
+2019      0.94      0.91    0.27     0.90        0.94        0.91
+2020      1.67      1.38    0.43     0.22        1.42        1.38 
+    methode  blocs_gagnes  blocs  seuil  ecart_moyen_regle  ic80_bas  retenu  retenu_6_sur_8
+ppo_median             2      5      4              0.015    -0.013   False           False
+  ensemble             2      5      4              0.015    -0.012   False           False
+     cusum             1      5      4             -0.163    -0.338   False           False
+PPO v2 finaux enregistrés dans /Users/gabrielmariebrisson/Documents/invest_graphe/resultats/verification/final_scores_m_gnn_d32_lin50 (validation non lue)

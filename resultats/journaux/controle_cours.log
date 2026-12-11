@@ -1,0 +1,64 @@
+   01dec2024-28feb2025_form13f.zip
+   01dec2025-28feb2026_form13f.zip
+   01jan2024-29feb2024_form13f.zip
+   01jun2024-31aug2024_form13f.zip
+   01jun2025-31aug2025_form13f.zip
+   01jun2026-31aug2026_form13f.zip
+   01mar2024-31may2024_form13f.zip
+   01mar2025-31may2025_form13f.zip
+   01mar2026-31may2026_form13f.zip
+   01sep2024-30nov2024_form13f.zip
+   01sep2025-30nov2025_form13f.zip
+   2013q2_form13f.zip
+   2013q3_form13f.zip
+   2013q4_form13f.zip
+   2014q1_form13f.zip
+   2014q2_form13f.zip
+   2014q3_form13f.zip
+   2014q4_form13f.zip
+   2015q1_form13f.zip
+   2015q2_form13f.zip
+   2015q3_form13f.zip
+   2015q4_form13f.zip
+   2016q1_form13f.zip
+   2016q2_form13f.zip
+   2016q3_form13f.zip
+   2016q4_form13f.zip
+   2017q1_form13f.zip
+   2017q2_form13f.zip
+   2017q3_form13f.zip
+   2017q4_form13f.zip
+   2018q1_form13f.zip
+   2018q2_form13f.zip
+   2018q3_form13f.zip
+   2018q4_form13f.zip
+   2019q1_form13f.zip
+   2019q2_form13f.zip
+   2019q3_form13f.zip
+   2019q4_form13f.zip
+   2020q1_form13f.zip
+   2020q2_form13f.zip
+   2020q3_form13f.zip
+   2020q4_form13f.zip
+   2021q1_form13f.zip
+   2021q2_form13f.zip
+   2021q3_form13f.zip
+   2021q4_form13f.zip
+   2022q1_form13f.zip
+   2022q2_form13f.zip
+   2022q3_form13f.zip
+   2022q4_form13f.zip
+   2023q1_form13f.zip
+   2023q2_form13f.zip
+   2023q3_form13f.zip
+   2023q4_form13f.zip
+titres contrôlés : 666 ; avec écart > 20 % sur plus de 30 % des trimestres : 2
+ticker  trimestres  en_ecart  ratio_median premier_ecart dernier_ecart  part_ecart
+   PTC          15        15         7.493    2022-12-31    2026-06-30       1.000
+  SKYD           3         3         0.299    2025-12-31    2026-06-30       1.000
+  AVGO          49         6         1.000    2014-06-30    2015-12-31       0.122
+   RTX          64         3         1.000    2020-06-30    2026-03-31       0.047
+   APA          66         3         1.000    2021-12-31    2022-06-30       0.045
+   LHX          53         2         1.000    2024-12-31    2026-03-31       0.038
+    DD          35         1         1.000    2019-03-31    2019-03-31       0.029
+   AON          68         1         1.000    2022-06-30    2022-06-30       0.015

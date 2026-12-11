@@ -1,0 +1,29 @@
+sans_gnn           graine 0 : excédent +1.63 %/an, IR +0.41, IC +0.0158 (187 s)
+sans_gnn           graine 1 : excédent +2.67 %/an, IR +0.73, IC +0.0082 (198 s)
+sans_gnn           graine 2 : excédent +1.31 %/an, IR +0.41, IC +0.0085 (188 s)
+complet_blocs2     graine 0 : excédent +1.71 %/an, IR +0.61, IC +0.0002 (3916 s)
+complet_blocs2     graine 1 : excédent +0.87 %/an, IR +0.32, IC +0.0047 (3743 s)
+complet_blocs2     graine 2 : excédent +1.74 %/an, IR +0.64, IC +0.0052 (3355 s)
+
+                excedent_an  excedent_sd      ir   ir_sd      ic  graines
+variante                                                                 
+sans_gnn             0.0187       0.0071  0.5190  0.1867  0.0108        3
+complet_blocs2       0.0144       0.0049  0.5258  0.1802  0.0034        3
+    11632,59 real     11328,85 user      9074,75 sys
+          5667454976  maximum resident set size
+                   0  average shared memory size
+                   0  average unshared data size
+                   0  average unshared stack size
+          2087550544  page reclaims
+               20523  page faults
+                   0  swaps
+                   0  block input operations
+                   0  block output operations
+                   0  messages sent
+                   0  messages received
+                   0  signals received
+             6187922  voluntary context switches
+           108126369  involuntary context switches
+          3188453903  instructions retired
+          1665136262  cycles elapsed
+            64194240  peak memory footprint

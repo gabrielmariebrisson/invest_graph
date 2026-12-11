@@ -1,0 +1,74 @@
+== correspondance PERMNO
+  calibration n=11 k=0 : corr moyenne 0.8929
+  calibration n=11 k=1 : corr moyenne 1.0000
+  calibration n=11 k=2 : corr moyenne 0.8922
+  calibration n=12 k=0 : corr moyenne 0.9480
+  calibration n=12 k=1 : corr moyenne 0.9491
+  calibration n=12 k=2 : corr moyenne 0.8567
+définition retenue : momentum sur 11 mois, décalage 1
+ambiguïtés levées par le prix CRSP : 17
+{'ok': 721, 'faible': 71, 'aucun recouvrement': 46, 'ok_classe': 23, 'ok_prix': 17, 'ambigu': 5}
+  contrôle AAPL : PERMNO trouvé 14593.0 (attendu 14593), corr 1.0000, statut ok
+  contrôle MSFT : PERMNO trouvé 10107.0 (attendu 10107), corr 1.0000, statut ok
+   terminé en 18 s
+== contrôle des classes d'actions
+décalage d'unité estimé : 13.807 (sur [13.794142342717741, 13.806967751173648, 13.807424536386538])
+ticker  permno_momentum  permno_volume                                                                        candidats   verdict
+   ABX            19826          19826 19826(c=1.0000,écart=0.08);23505(c=0.8432,écart=4.75);23306(c=0.8292,écart=3.73) ok_volume
+   AOS            65402          65402 65402(c=1.0000,écart=0.08);19852(c=0.9934,écart=5.87);76050(c=0.9234,écart=2.61) ok_volume
+   BIO            61516          61516  61516(c=1.0000,écart=0.07);61508(c=0.9978,écart=nan);92212(c=0.9002,écart=7.21) ok_volume
+ BRK-B            83443          83443 83443(c=1.0000,écart=0.05);17778(c=0.9977,écart=1.69);92317(c=0.9423,écart=7.37) ok_volume
+   CMG            91068          91068 91068(c=1.0000,écart=0.15);91518(c=0.9875,écart=1.72);88448(c=0.9396,écart=7.22) ok_volume
+  DELL            18267          18267 18267(c=0.9977,écart=0.34);23636(c=0.9582,écart=5.87);21285(c=0.9471,écart=9.46)    ambigu
+  EQIX            89617          89617 89617(c=0.9961,écart=0.23);91830(c=0.9542,écart=3.78);87513(c=0.9420,écart=2.56)    ambigu
+   FCX            81774          81774 81774(c=1.0000,écart=0.11);75294(c=0.9872,écart=2.17);19462(c=0.9550,écart=7.77) ok_volume
+   FOX            18421          18421 18421(c=1.0000,écart=0.07);18420(c=0.9941,écart=1.30);17802(c=0.9535,écart=4.52) ok_volume
+  FOXA            18420          18420 18420(c=1.0000,écart=0.09);18421(c=0.9941,écart=1.34);17802(c=0.9600,écart=5.79) ok_volume
+   FTI            89004          89004 89004(c=1.0000,écart=0.09);16538(c=0.9997,écart=0.13);18107(c=0.9579,écart=7.84)    ambigu
+  GOOG            14542          14542 14542(c=1.0000,écart=0.09);90319(c=0.9994,écart=0.21);92190(c=0.9112,écart=5.29)    ambigu
+ GOOGL            90319          90319 90319(c=1.0000,écart=0.10);14542(c=0.9985,écart=0.31);92190(c=0.9112,écart=5.29)    ambigu
+   KDP            92618          92618 92618(c=1.0000,écart=0.06);17942(c=0.9918,écart=0.13);78008(c=0.9112,écart=3.85)    ambigu
+   LIN            77768          77768 77768(c=1.0000,écart=0.06);18143(c=0.9996,écart=0.27);92494(c=0.9245,écart=5.26)    ambigu
+    MI            16622          16622 16622(c=1.0000,écart=0.25);19462(c=0.9702,écart=3.83);91391(c=0.9598,écart=7.89)    ambigu
+   MKC            52090          52090 52090(c=1.0000,écart=0.05);89155(c=0.9973,écart=7.08);89737(c=0.8871,écart=1.94) ok_volume
+   NWS            13964          13964 13964(c=0.9999,écart=0.06);13963(c=0.9909,écart=1.61);19058(c=0.9535,écart=3.65) ok_volume
+  NWSA            13963          13963 13963(c=1.0000,écart=0.06);13964(c=0.9910,écart=1.63);17886(c=0.9479,écart=5.11) ok_volume
+  PARA            22253          22662 22253(c=0.9991,écart=3.48);23012(c=0.9986,écart=3.87);22662(c=0.9896,écart=2.92)    ambigu
+   PNR            62034          13586 62034(c=1.0000,écart=0.08);13586(c=0.9998,écart=0.06);17859(c=0.9239,écart=1.93)    ambigu
+   STZ            69796          69796 69796(c=1.0000,écart=0.07);64899(c=0.9891,écart=9.28);77708(c=0.9292,écart=1.17) ok_volume
+    UA            15980          15980 15980(c=1.0000,écart=0.10);90979(c=0.9964,écart=1.74);19005(c=0.9442,écart=6.60) ok_volume
+   UAA            90979          90979 90979(c=1.0000,écart=0.10);15980(c=0.9963,écart=1.19);19005(c=0.9460,écart=7.64) ok_volume
+  VTRS            69550          69550 69550(c=1.0000,écart=0.09);20057(c=0.9974,écart=0.11);92494(c=0.9214,écart=4.70)    ambigu
+   WEN            19828          19828 19828(c=0.9999,écart=0.07);89818(c=0.9843,écart=1.17);90873(c=0.9594,écart=4.51) ok_volume
+{'ok': 721, 'faible': 71, 'aucun recouvrement': 46, 'ok_prix': 17, 'ok_volume': 15, 'ambigu': 12, 'ok_classe': 1}
+   terminé en 28 s
+== panneau
+   symboles fusionnés (même titre) : {'AET-201811': 'AET', 'ANDV-201809': 'ANDV', 'COL-201811': 'COL', 'ESRX-201812': 'ESRX', 'EVHC-201810': 'EVHC', 'GGP-201808': 'GGP', 'PX-201810': 'PX', 'SCG-201812': 'SCG', 'XL-201809': 'XL'}
+  comptes : 0 / 802
+  comptes : 100 / 802
+  comptes : 200 / 802
+  comptes : 300 / 802
+  comptes : 400 / 802
+  comptes : 500 / 802
+  comptes : 600 / 802
+  comptes : 700 / 802
+  comptes : 800 / 802
+   absences 2010–2022 (membres-mois) : {'aucune_serie_de_cours': 1361, 'capitalisation_impossible': 174, 'cours_pas_encore_valide': 144, 'cours_manquant_a_la_decision': 107, 'classe_fusionnee:GOOGL': 102, 'pas_de_cik': 95, 'classe_fusionnee:T:WBD': 92, 'classe_fusionnee:NWSA': 88, 'classe_fusionnee:UAA': 74, 'classe_fusionnee:FOXA': 44, 'classe_fusionnee:CMCSA': 3, 'classe_fusionnee:GOOG': 3}
+   contrôle : 0 CIK en double (doit être 0) ; 544 classe-mois fusionnées
+   contrôle flottant : 0 entreprises-mois avec poids / capitalisation < 0,3 (doit être 0)
+   gérants passifs déduits des 13F par trimestre : médiane 116, 630 distincts au total
+   zones métropolitaines du siège : 118 ; entreprises-mois rattachées : 80.0 %
+   liens du texte (D1 / E14) : 1367 ({'texte_10k': 1038, 'texte_notes': 329})
+   dirigeants communs : 107230 entreprises-mois reliées ; 11 « personnes » liées à plus de 5 membres écartées
+   arêtes événement : 871 événements entre membres ; 2206 entreprises-mois reliées
+   FNSPID : 1907823 articles-symboles rattachés ; co-mentions : 64867 entreprises-mois ; fin 2024-01-09
+   places de voisins : 30 (liens nommés : k = 30 ; max utilisé par type : [5, 5, 5, 3, 19, 3, 5, 5, 28, 6, 30, 5])
+   colonnes retirées : {'engagements_achat_ca': 'vide à 91 %', 'carnet_ca': 'vide à 93 %', 'carburant_couts': 'vide à 100 %', 'part_non_annulable': 'vide à 91 %', 'part_ventes_etat': 'vide à 98 %', 'couverture_matieres_ca': 'vide à 94 %', 'osap_IdioVolAHT': 'redondante avec idio_12m (0.95)', 'fcf_ev_avant_sbc': 'redondante avec fcf_ev (0.99)', 'osap_VolMkt': 'redondante avec osap_zerotrade6M (-0.95)', 'osap_zerotrade12M': 'redondante avec osap_zerotrade6M (0.97)', 'osap_PriceDelayTstat': 'redondante avec osap_PriceDelaySlope (0.99)', 'osap_MomVol': 'redondante avec osap_Mom6m (0.97)', 'osap_Leverage': 'redondante avec osap_AM (0.96)', 'osap_HerfAsset': 'redondante avec osap_Herf (0.95)', 'valeur_brevets_capitalisation': 'redondante avec brevets_12m (0.98)', 'acheteurs_inities_6m': 'redondante avec achats_inities_6m (0.98)'}
+   nœuds État : entreprises-mois reliées : 34515
+   nœuds banque : 26 ; entreprises-mois reliées : 45102 ; mois avec Y-9C connu : 225
+   panneau : 334 mois, 937 entités, 398 attributs
+   tiingo : {'valide': 142, 'rejete': 46, 'rejete_autre_societe': 13, 'rejete_homonyme': 7}
+   source_cap : {'actions': 99222, 'flottant': 667, 'aucune': 45316, 'splits_corriges': 122, 'saut_confirme': 136, 'corrige_historique': 16, 'classe_crsp': 83565, 'classe_part_crsp': 2992, 'classe_crsp_prolonge': 62, 'crsp_trimestres_rejetes': 140, 'classes_fusionnees_mois': 544, 'classes_sec': 2807, 'cik_en_double': 0, 'flottant_meme_date': 93231, 'flottant_corrige_ou_inconnu': 2779, 'alerte_poids_sur_cap_inf_0_3': 0}
+   couverture_aretes : {'clients': 0.05850988097272054, 'fournisseurs': 0.03249757958881485, 'contrats': 0.020594851643032062, 'actionnaires': 0.9645908081325816, 'amont_vtnic': 0.7742966569850219, 'aval_vtnic': 0.7596175750327467, 'dirigeants_communs': 0.7633549746568711, 'evenements': 0.015704197277749302, 'co_mentions': 0.46177885984395467, 'tnic': 0.8103679025001423, 'technologie': 0.41142718833646563, 'ville': 0.9704994589669116, 'metro': 0.8002520075175124, 'secteur': 0.9996084628965203}
+   secteur_repli_sic_actuel : 37668
+   terminé en 560 s

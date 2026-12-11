@@ -1,0 +1,33 @@
+{
+ "etat": "TERMINE",
+ "objectif": "Réplicat S&P : flottant (10-K, date T2) divisé par la capitalisation ACTUELLE → sous-pondération après fusion/émission (FIS, GPN, RTX, CI…)",
+ "fichiers": [
+  "ig/donnees/panneau.py"
+ ],
+ "motif": "deux termes d'un ratio pris à des dates différentes (nombre d'actions changé entre-temps)",
+ "classe": "SILENCIEUX",
+ "cause": "ig/donnees/panneau.py:626-630 et 854 : f = flottant publié (fin T2 fiscal, actions d'alors) ramené au cours du jour / cap_firme (actions du dernier dépôt) ; après fusion les actions doublent → f ≈ 0,5 gardé 15 mois. Preuve Vanguard N-PORT 2019-09..2020-12 : notre poids / vrai poids ≈ f (IR 0,44→0,38, FIS 0,57→0,54, RTX 0,57→0,58) ; tranche f∈(0,6;0,8] rapport médian 0,79",
+ "tour": 1,
+ "tentatives": [
+  {
+   "tour": 1,
+   "hypothese_changement": "flottant / capitalisation au jour du flottant (actions bilan ±45 j, moyenne pondérée ±45 j, page de garde ≤120 j avant), borné [0,2;1,3] sinon ancien rapport | ig/donnees/panneau.py",
+   "resultat": "OK"
+  }
+ ],
+ "signatures": [
+  "rouge: tests/regression/test_flottant_meme_date.py:40: in test_flottant_apres_fusion | E   AssertionError: assert 0.57037752866745 >= 0.85",
+  "tour 1: OK"
+ ],
+ "mode": "complet",
+ "modes": [],
+ "deja_modifies": [],
+ "debut": "2026-12-11 07:49",
+ "historique": [
+  "07:49 CAUSE",
+  "07:49 TEST_ROUGE",
+  "07:50 CORRECTION",
+  "07:52 VERIFICATION",
+  "08:26 TERMINE"
+ ]
+}

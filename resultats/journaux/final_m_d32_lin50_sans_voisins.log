@@ -1,0 +1,33 @@
+entraînement final de m_d32_lin50_sans_voisins : 30 graines, réglages {'dim': 32, 'ridge': 0.001, 'epoques_suite': 15, 'melange_lineaire': 0.5}, modèle {'gnn': False}, sources retirées ['voisins_rendements']
+scoreur : 91 réentraînements × 30 graines, de 2013-06 à 2020-12
+  graine 0 terminée
+  graine 1 terminée
+  graine 2 terminée
+  graine 3 terminée
+  graine 4 terminée
+  graine 5 terminée
+  graine 6 terminée
+  graine 7 terminée
+  graine 8 terminée
+  graine 9 terminée
+  graine 10 terminée
+  graine 11 terminée
+  graine 12 terminée
+  graine 13 terminée
+  graine 14 terminée
+  graine 15 terminée
+  graine 16 terminée
+  graine 17 terminée
+  graine 18 terminée
+  graine 19 terminée
+  graine 20 terminée
+  graine 21 terminée
+  graine 22 terminée
+  graine 23 terminée
+  graine 24 terminée
+  graine 25 terminée
+  graine 26 terminée
+  graine 27 terminée
+  graine 28 terminée
+  graine 29 terminée
+écrit : donnees/derive/scores_m_d32_lin50_sans_voisins.npz — PPO : SCORES=scores_m_d32_lin50_sans_voisins SOURCES_SANS=voisins_rendements

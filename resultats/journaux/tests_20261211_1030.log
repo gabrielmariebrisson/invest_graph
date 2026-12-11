@@ -1,0 +1,43 @@
+........................................................................ [ 21%]
+........................................................................ [ 42%]
+........................................................................ [ 64%]
+........................................................................ [ 85%]
+................................................                         [100%]
+=============================== warnings summary ===============================
+tests/integration/test_bout_en_bout.py::test_scoreur_ppo_derouler
+tests/integration/test_chaine_synthetique.py::test_agreger_deux_graines
+tests/integration/test_chaine_synthetique.py::test_agreger_limites
+tests/test_construction_protocole.py::test_combiner_zscore_egal_agreger
+  /Users/gabrielmariebrisson/Documents/invest_graphe/ig/scoreur.py:390: RuntimeWarning: Mean of empty slice
+    note = np.nanmean(z, 0)
+
+tests/integration/test_bout_en_bout.py::test_scoreur_ppo_derouler
+tests/integration/test_chaine_synthetique.py::test_agreger_deux_graines
+tests/integration/test_chaine_synthetique.py::test_agreger_limites
+tests/test_construction_protocole.py::test_combiner_brut_moyenne_des_notes
+tests/test_construction_protocole.py::test_combiner_zscore_egal_agreger
+  /Users/gabrielmariebrisson/Documents/invest_graphe/.venv/lib/python3.12/site-packages/numpy/lib/_nanfunctions_impl.py:1997: RuntimeWarning: Degrees of freedom <= 0 for slice.
+    var = nanvar(a, axis=axis, dtype=dtype, out=out, ddof=ddof,
+
+tests/test_construction_protocole.py::test_risque_actif_debut_sans_historique
+  /Users/gabrielmariebrisson/Documents/invest_graphe/ig/construction.py:63: RuntimeWarning: Mean of empty slice
+    ok = np.isfinite(R).mean(0) >= 0.8
+
+tests/test_construction_protocole.py::test_risque_actif_debut_sans_historique
+  /Users/gabrielmariebrisson/Documents/invest_graphe/.venv/lib/python3.12/site-packages/numpy/_core/_methods.py:134: RuntimeWarning: invalid value encountered in divide
+    ret = um.true_divide(
+
+tests/test_construction_protocole.py::test_risque_actif_debut_sans_historique
+  /Users/gabrielmariebrisson/Documents/invest_graphe/ig/construction.py:64: RuntimeWarning: Mean of empty slice
+    R = np.where(np.isfinite(R), R, np.nanmean(np.where(np.isfinite(R), R, np.nan), 0))
+
+tests/test_construction_protocole.py::test_risque_actif_debut_sans_historique
+  /Users/gabrielmariebrisson/Documents/invest_graphe/ig/construction.py:67: RuntimeWarning: Mean of empty slice
+    X = R - R.mean(0)
+
+tests/test_construction_protocole.py::test_combiner_brut_moyenne_des_notes
+  /Users/gabrielmariebrisson/Documents/invest_graphe/ig/construction.py:125: RuntimeWarning: Mean of empty slice
+    return np.nanmean(b, 0).astype(np.float32), np.nanstd(b, 0).astype(np.float32)
+
+-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html
+336 passed, 14 warnings in 16.41s

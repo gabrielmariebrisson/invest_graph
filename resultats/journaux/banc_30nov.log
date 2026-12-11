@@ -1,0 +1,37 @@
+scoreur 1 époque : 479 s ; mois notés 2013-06 → 2022-11 (114)
+PPO 1 itération, 1 époque : 35 s
+[
+ {
+  "perte_pi": -0.00933845578269525,
+  "perte_v": 0.07467799938537857,
+  "kl": 0.0024316326122392306,
+  "clip": 0.02367424253713001,
+  "minibatchs": 11,
+  "arret_kl": false,
+  "iteration": 0,
+  "recompense_moy": -0.00023267933780865625,
+  "frais_moy": 8.438853756195558e-05,
+  "rotation_moy": 0.11889693361829437,
+  "std_delta": 0.22314918041229248,
+  "transitions": 664
+ }
+]
+2018-02 r=-0.0003 rp=-0.0351 bench=-0.0349 frais=0.00005 rot=0.082 c=0.001 lignes=499
+2018-03 r=-0.0027 rp=-0.0294 bench=-0.0268 frais=0.00009 rot=0.119 c=0.002 lignes=490
+2018-04 r=-0.0001 rp=0.0036 bench=0.0037 frais=0.00009 rot=0.132 c=0.002 lignes=491
+2018-05 r=-0.0008 rp=0.0313 bench=0.0321 frais=0.00008 rot=0.124 c=0.004 lignes=492
+2018-06 r=-0.0028 rp=-0.0086 bench=-0.0058 frais=0.00009 rot=0.137 c=0.002 lignes=492
+2018-07 r=0.0021 rp=0.0470 bench=0.0449 frais=0.00009 rot=0.131 c=0.002 lignes=492
+2018-08 r=-0.0017 rp=0.0283 bench=0.0301 frais=0.00008 rot=0.113 c=0.003 lignes=492
+2018-09 r=0.0006 rp=0.0127 bench=0.0121 frais=0.00008 rot=0.118 c=0.003 lignes=493
+2018-10 r=0.0047 rp=-0.0651 bench=-0.0695 frais=0.00008 rot=0.115 c=0.002 lignes=492
+2018-11 r=-0.0015 rp=0.0322 bench=0.0338 frais=0.00008 rot=0.109 c=0.003 lignes=492
+2018-12 r=0.0058 rp=-0.1143 bench=-0.1194 frais=0.00009 rot=0.125 c=0.001 lignes=492
+2019-01 r=-0.0018 rp=0.0964 bench=0.0983 frais=0.00009 rot=0.122 c=0.004 lignes=493
+Traceback (most recent call last):
+  File "/Users/gabrielmariebrisson/Documents/invest_graphe/scripts/exporter_verification.py", line 108, in <module>
+    main()
+  File "/Users/gabrielmariebrisson/Documents/invest_graphe/scripts/exporter_verification.py", line 50, in main
+    if j >= 0 and int(j) in sel and int(i) != int(j):
+       ^^^^^^
+ValueError: The truth value of an array with more than one element is ambiguous. Use a.any() or a.all()
